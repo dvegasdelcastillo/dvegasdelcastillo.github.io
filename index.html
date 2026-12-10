@@ -16,6 +16,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
   <link rel="stylesheet" href="CSS/styles.css">
   <script defer src="js/theme.js"></script>
+  <!-- Vega, Vega-Lite and vega-embed ("defer" keeps this order) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/home.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -55,6 +61,7 @@
             <a class="btn btn--ghost" href="https://www.linkedin.com/in/david-vegas" rel="me noopener" target="_blank">LinkedIn profile <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
           </div>
         </div>
+        <div class="hero__side">
         <div class="portrait">
           <div class="portrait__inner">
             <!-- Foto: guardar la imagen de LinkedIn como assets/images/david-vegas.jpg (cuadrada, 600x600 px o más, menos de 200 KB).
@@ -63,6 +70,14 @@
                  onerror="this.remove(); document.getElementById('portrait-initials').hidden = false;">
             <span id="portrait-initials" class="portrait__initials" aria-hidden="true" hidden>DV</span>
           </div>
+        </div>
+        <a class="now-card" href="project.html">
+          <span class="badge badge--progress">In progress</span>
+          <span class="now-card__label">Current data project</span>
+          <!-- TEXTO DE DAVID: título corto del proyecto -->
+          <span class="now-card__title author-text" data-label="Project title"></span>
+          <span class="tile__go">Open the project</span>
+        </a>
         </div>
       </div>
     </section>
@@ -91,17 +106,21 @@
         </div>
         <div class="bento">
           <a class="tile tile--feature" href="project.html">
+            <span class="tile__tags"><span class="badge">Coursework</span><span class="badge badge--progress">In progress</span></span>
             <span class="tile__title">Data science project</span>
             <!-- TEXTO DE DAVID: una línea que describa el proyecto -->
             <span class="tile__note author-text" data-label="One-line project description"></span>
             <span class="tile__go">Open the project</span>
           </a>
-          <a class="tile" href="portfolio.html">
+          <a class="tile tile--preview" href="portfolio.html">
+            <span class="tile__tags"><span class="badge">Coursework</span><span class="badge">PP434, LSE</span></span>
             <span class="tile__title">Portfolio</span>
-            <span class="tile__note">Ten coding challenges in automated data visualisation (PP434, LSE).</span>
+            <span class="tile__note">Ten coding challenges in automated data visualisation.</span>
+            <span id="home-preview" class="tile__chart" aria-hidden="true"></span>
             <span class="tile__go">Open the portfolio</span>
           </a>
           <a class="tile" href="#research">
+            <span class="tile__tags"><span class="badge">Research</span></span>
             <span class="tile__title">Research</span>
             <span class="tile__note">Impact evaluations and academic work.</span>
             <span class="tile__go">See publications</span>
@@ -126,7 +145,7 @@
              directivos y del Programa Nacional de Formación" (repositorio.minedu.gob.pe/handle/20.500.12799/11792). -->
         <ol class="pubs" reversed>
           <li class="pub">
-            <div class="pub__meta"><span class="pub__year">2025</span><span>Impact evaluation, Ministry of Education of Peru (OSEE)</span></div>
+            <div class="pub__meta"><span class="badge badge--done">Published</span><span class="pub__year">2025</span><span>Impact evaluation, Ministry of Education of Peru (OSEE)</span></div>
             <p class="pub__title" lang="es">Evaluación de impacto del cambio en el salario docente sobre los logros de aprendizaje: análisis de los concursos de ascenso de primera a segunda escala en la Carrera Pública Magisterial</p>
             <p class="pub__authors">Vegas Del Castillo, D. and Soberón, A.</p>
             <div class="pub__foot">
@@ -135,7 +154,7 @@
             </div>
           </li>
           <li class="pub">
-            <div class="pub__meta"><span class="pub__year">2025</span><span>Impact evaluation, Ministry of Education of Peru (OSEE)</span></div>
+            <div class="pub__meta"><span class="badge badge--done">Published</span><span class="pub__year">2025</span><span>Impact evaluation, Ministry of Education of Peru (OSEE)</span></div>
             <p class="pub__title" lang="es">Evaluación de impacto de la Estrategia de Supervisión a IIEE privadas: resultados sobre el efecto de la comunicación de la visita en los locales educativos</p>
             <p class="pub__authors">Palomino Huapaya, J. A. and Vegas Del Castillo, D.</p>
             <div class="pub__foot">
@@ -144,7 +163,7 @@
             </div>
           </li>
           <li class="pub">
-            <div class="pub__meta"><span class="pub__year">2023</span><span>Thesis, Pontificia Universidad Católica del Perú</span></div>
+            <div class="pub__meta"><span class="badge badge--done">Published</span><span class="pub__year">2023</span><span>Thesis, Pontificia Universidad Católica del Perú</span></div>
             <p class="pub__title" lang="es">Efectos del cambio en el salario mínimo sobre la duración del empleo en Lima Metropolitana. Un análisis sobre los años 2011, 2012 y 2016</p>
             <p class="pub__authors">Vegas Del Castillo, D.</p>
             <div class="pub__foot">
@@ -167,7 +186,7 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+    <footer class="site-footer">
     <div class="weave" aria-hidden="true"></div>
     <div class="wrap">
       <div class="footer-links">
@@ -177,6 +196,7 @@
         <a href="project.html">PP434 project</a>
       </div>
       <p>Portfolio and project built for PP434 Automated Data Visualisation for Policymaking, London School of Economics.</p>
+      <p>Built with HTML, CSS and Vega-Lite. Hosted on GitHub Pages.</p>
     </div>
   </footer>
 </body>

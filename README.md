@@ -17,6 +17,7 @@ Live site: https://dvegasdelcastillo.github.io
 index.html  portfolio.html  project.html
 CSS/styles.css            one stylesheet for all pages
 js/theme.js               dark (default) / light theme switch
+js/home.js                live chart preview on the home page
 js/charts.js              shared vegaEmbed helper and chart theme
 js/portfolio.js           list of portfolio charts (CC1–CC10)
 js/cc4-improved.js        CC4 improved chart with sector buttons
