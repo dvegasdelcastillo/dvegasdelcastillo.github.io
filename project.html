@@ -1,167 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project - David Vegas Del Castillo</title>
-    <link rel="stylesheet" href="CSS/styles.css">
-    <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project | David Vegas Del Castillo</title>
+  <meta name="description" content="PP434 data science project.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+  <link rel="stylesheet" href="CSS/styles.css">
+
+  <script defer src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/project.js"></script>
+  <script defer src="js/checks.js"></script>
 </head>
+<!--
+  Requisitos (syllabus 2025/26): archivo project.html; 5 a 8 gráficos, tablas o visualizaciones;
+  texto total máx. 800 palabras; cuatro temas: Aims, Data, Tools, Conclusions.
+  Todo el texto lo escribe David. checks.js cuenta las palabras de los bloques data-count="project"
+  y muestra el total en la consola (incluye pies de figura si se marcan con data-count="project").
+  Las figuras 6 a 8 son opcionales: borrar las que no se usen antes de entregar.
+-->
 <body>
-    <header>
-        <div class="container">
-            <div class="header-content">
-                <a href="index.html" class="logo">David Vegas Del Castillo</a>
-                <nav>
-                    <a href="index.html" class="nav-link">Home</a>
-                    <a href="portfolio.html" class="nav-link">Portfolio</a>
-                    <a href="project.html" class="nav-link active">Project</a>
-                </nav>
-            </div>
-        </div>
-    </header>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <main>
-        <section class="project-section">
-            <div class="container">
-                <div class="project-intro">
-                    <h1>Final Project</h1>
-                    <h2>Use of Time in Peru (2010-2024) and UK (2024)</h2>
-                    <p>An in-depth analysis of time use patterns across this two countries and years, examining how people allocate their time to different activities and how this has changed over time. This is an important issue because the use of time is one of the latest problems that people are facing after the pandemic. The effects and changes from years before and now are relevant in terms of policy making and proposing new public interventions.</p>
-                </div>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-name" href="index.html">David Vegas Del Castillo</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="project.html" aria-current="page">Project</a></li>
+          <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">Repository</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-                <!-- PROJECT OVERVIEW -->
-                <div class="project-overview">
-                    <div class="overview-card">
-                        <h3>📊 Data</h3>
-                        <p>Time use surveys from Peru (2010, 2024) and UK (2024), containing information on how individuals spend their time across various activities.</p>
-                    </div>
-                    <div class="overview-card">
-                        <h3>🎯 Objectives</h3>
-                        <p>Analyze temporal patterns, compare countries and years, identify demographic disparities, and visualize trends in work, care, and leisure time.</p>
-                    </div>
-                    <div class="overview-card">
-                        <h3>📈 Methods</h3>
-                        <p>Descriptive analysis, comparative visualizations, demographic breakdowns, and time allocation patterns using Vega-Lite.</p>
-                    </div>
-                </div>
+  <main id="main" class="page">
+    <div class="page-intro">
+      <h1>Project</h1>
+      <!-- TEXTO DE DAVID: título del proyecto (puede reemplazar al h1) -->
+      <p class="author-text lede" data-label="Project title"></p>
+    </div>
 
-                <!-- VISUALIZATION 1 -->
-                <div class="visualization-container">
-                    <div class="viz-header">
-                        <h2>Visualization 1: Time Allocation by Activity & Gender</h2>
-                        <p class="viz-desc">Comparative analysis of daily time distribution across Peru and UK, highlighting gender gaps in paid work, household chores, care responsibilities, personal time, and leisure</p>
-                    </div>
+    <section class="project-section" id="aims" aria-labelledby="aims-title">
+      <h2 id="aims-title">Aims</h2>
+      <!-- TEXTO DE DAVID: objetivo del proyecto y pregunta -->
+      <div class="prose author-text" data-count="project" data-label="Aims"></div>
+    </section>
 
-                <div class="viz-content">
-                    <div id="viz-project-1"></div>
-                </div>
+    <section class="project-section" id="data" aria-labelledby="data-title">
+      <h2 id="data-title">Data</h2>
+      <!-- TEXTO DE DAVID: fuentes, cómo se accedió a ellas, automatización y replicación -->
+      <div class="prose author-text" data-count="project" data-label="Data"></div>
+    </section>
 
-                <!-- ANALYSIS SECTION -->
-                <div class="viz-analysis">
-                    <h4>There are clear differences between genders within each country </h4>
-                    <div class="analysis-highlight">
-                        <strong>There is a clear gender gap (Peru (+1.21 hrs) | UK (+0.94 hrs)):</strong> In the case of UK, the information find for 2024 reveals people use more their time for paid work and also for leisure. But in the case of Perú people invest more hours in care and houshold. And if we look into que difference between gender, women in Peru dedicat more time in activities related to taking care of family or using it to help others, while the men have more freedom to decide in what to invest that time (like leisure). This pattern is similar in the case of UK but the gap is not tight than in the case of Peru. Besides that, it is clear that UK's people can invest more time in unpaid activities that are vinculated with activities that helps into mental health (leisure time). The most important finding is that Peruvian women have 75% less leisure time than Peruvian men, compared to only 13% less in the UK.
-                    </div>
-                 </div>
+    <section class="project-section" id="tools" aria-labelledby="tools-title">
+      <h2 id="tools-title">Tools</h2>
+      <!-- TEXTO DE DAVID: limpieza y análisis, herramientas, dificultades y cómo se resolvieron -->
+      <div class="prose author-text" data-count="project" data-label="Tools"></div>
+    </section>
 
-                <!-- VISUALIZATION 2 -->
-                <div class="visualization-container">
-                    <div class="viz-header">
-                        <h2>Visualization 2: Temporal Trends in Time Allocation (Peru 2010-2024)</h2>
-                        <p class="viz-desc">Evolution of daily time distribution across 14 years, showing how gender gaps in work and leisure have changed as Peru developed economically and socially</p>
-                    </div>
-                    <div class="viz-content">
-                        <div id="viz-project-2"></div>
-                    </div>
-                </div>
+    <!-- Figuras: se pueden mover junto a la sección que comentan. -->
+    <div class="figures">
+      <figure class="figure" id="figure-1">
+        <div id="fig-1" class="chart" data-label="Figure 1"></div>
+        <figcaption class="figure__caption">
+          <span data-label="Source line for figure 1"></span>
+          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+        </figcaption>
+      </figure>
+      <figure class="figure" id="figure-2">
+        <div id="fig-2" class="chart" data-label="Figure 2"></div>
+        <figcaption class="figure__caption">
+          <span data-label="Source line for figure 2"></span>
+          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+        </figcaption>
+      </figure>
+      <figure class="figure" id="figure-3">
+        <div id="fig-3" class="chart" data-label="Figure 3"></div>
+        <figcaption class="figure__caption">
+          <span data-label="Source line for figure 3"></span>
+          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+        </figcaption>
+      </figure>
+      <figure class="figure" id="figure-4">
+        <div id="fig-4" class="chart" data-label="Figure 4"></div>
+        <figcaption class="figure__caption">
+          <span data-label="Source line for figure 4"></span>
+          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+        </figcaption>
+      </figure>
+      <figure class="figure" id="figure-5">
+        <div id="fig-5" class="chart" data-label="Figure 5"></div>
+        <figcaption class="figure__caption">
+          <span data-label="Source line for figure 5"></span>
+          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+        </figcaption>
+      </figure>
+      <figure class="figure" id="figure-6">
+        <div id="fig-6" class="chart" data-optional data-label="Figure 6 (optional)"></div>
+        <figcaption class="figure__caption">
+          <span data-label="Source line for figure 6"></span>
+          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+        </figcaption>
+      </figure>
+      <figure class="figure" id="figure-7">
+        <div id="fig-7" class="chart" data-optional data-label="Figure 7 (optional)"></div>
+        <figcaption class="figure__caption">
+          <span data-label="Source line for figure 7"></span>
+          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+        </figcaption>
+      </figure>
+      <figure class="figure" id="figure-8">
+        <div id="fig-8" class="chart" data-optional data-label="Figure 8 (optional)"></div>
+        <figcaption class="figure__caption">
+          <span data-label="Source line for figure 8"></span>
+          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+        </figcaption>
+      </figure>
+    </div>
 
-                <!-- ANALYSIS SECTION -->
-                <div class="viz-analysis">
-                    <h4>The past of time in Peru represents a way of reducing the gender gap, but with some specs</h4>
-                    <div class="analysis-highlight">
-                        <strong>Over 14 years (2010-2024), Peru experienced economic growth and social change, but gender inequalities in time allocation have PERSISTED—and in some cases WORSENED:</strong> There is a clear pattern about reducing the gap in the leasure time, but in the case of using time in houshold work, there is a minimal improvement. In 2010, women use orund 2.8 hours per day, and it past oonly to 2.55 in 2024. There is a similar change in the case of men (1.5 passed to 1.34) but the gap is persistent.
-                    </div>
-                 </div>
+    <section class="project-section" id="conclusions" aria-labelledby="conclusions-title">
+      <h2 id="conclusions-title">Conclusions</h2>
+      <!-- TEXTO DE DAVID: qué se concluye -->
+      <div class="prose author-text" data-count="project" data-label="Conclusions"></div>
+    </section>
 
-                <!-- VISUALIZATION 3 -->
-                <div class="visualization-container">
-                    <div class="viz-header">
-                        <h2>Visualization 3: Gender Gaps in Unpaid Work - Decomposition Analysis</h2>
-                        <p class="viz-desc">Detailed breakdown of household and care work responsibilities by gender, revealing the structure of women's unpaid labor burden in Peru vs UK (2024)</p>
-                    </div>
+    <section class="replication" aria-labelledby="replication-title">
+      <h2 id="replication-title">Code, data and replication</h2>
+      <ul>
+        <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">Repository</a></li>
+        <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io#readme">Replication guide (README)</a></li>
+        <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/docs/codebook.md">Codebook</a></li>
+        <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/tree/main/notebooks">Notebooks</a></li>
+        <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/tree/main/data">Data</a></li>
+      </ul>
+    </section>
+  </main>
 
-                    <!-- MAIN CHART -->
-                    <div class="viz-content">
-                        <div id="viz-project-3"></div>
-                    </div>
-
-                <!-- VISUALIZATION 4 -->
-                <div class="visualization-container">
-                    <div class="viz-header">
-                        <h2>Visualization 4: Gender Gaps in Care Work</h2>
-                        <p class="viz-desc">Gender differences in care and domestic work across countries</p>
-                    </div>
-                    <div class="viz-content">
-                        <div id="viz-project-4"></div>
-                    </div>
-                </div>
-
-                <!-- VISUALIZATION 5 -->
-                <div class="visualization-container">
-                    <div class="viz-header">
-                        <h2>Visualization 5: Demographic Analysis</h2>
-                        <p class="viz-desc">Time use patterns by age groups and household composition</p>
-                    </div>
-                    <div class="viz-content">
-                        <div id="viz-project-5"></div>
-                    </div>
-                </div>
-
-                <!-- KEY FINDINGS -->
-                <div class="findings-section">
-                    <h2>Key Findings</h2>
-                    <div class="findings-grid">
-                        <div class="finding-card">
-                            <h3>💼 Work Time</h3>
-                            <p>Significant differences in paid work hours between Peru and UK, reflecting different labor market structures and economic development levels.</p>
-                        </div>
-                        <div class="finding-card">
-                            <h3>👨‍👩‍👧 Care Work</h3>
-                            <p>Persistent gender gaps in care and domestic work, with women dedicating substantially more time to unpaid care activities.</p>
-                        </div>
-                        <div class="finding-card">
-                            <h3>📚 Leisure Time</h3>
-                            <p>Leisure time patterns vary significantly by age and country, with implications for well-being and quality of life.</p>
-                        </div>
-                        <div class="finding-card">
-                            <h3>📊 Temporal Change</h3>
-                            <p>Notable shifts in time allocation over the 2010-2024 period in Peru, possibly reflecting economic and social changes.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2025-2026 David Vegas Del Castillo | PP434 - LSE</p>
-        <p>
-            <a href="https://www.linkedin.com/in/david-vegas/" target="_blank">ℹ️ LinkedIn</a> | 
-            <a href="https://github.com/dvegasdelcastillo" target="_blank">⚫ GitHub</a> | 
-            <a href="mailto:d.vegas-del-castillo@lse.ac.uk">📧 Email</a>
-        </p>
-    </footer>
-
-    <!-- CORRECTED: Load scripts in correct order with correct names -->
-    <!-- Step 1: Load Vega-Lite specifications FIRST (note: vega-specs.js with HYPHEN) -->
-    <script src="js/vega-specs.js"></script>
-    
-    <!-- Step 2: Load main.js for any global scripts -->
-    <script src="js/main.js"></script>
-    
-    <!-- Step 3: Finally load chart embedding (note: project-charts.js with HYPHEN, not "chats") -->
-    <script src="js/project-charts.js"></script>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>PP434 Automated Data Visualisation for Policymaking, London School of Economics.</p>
+      <!-- TEXTO DE DAVID: declaración de uso de IA -->
+      <p class="author-text" data-label="AI-use declaration"></p>
+    </div>
+  </footer>
 </body>
+</html>

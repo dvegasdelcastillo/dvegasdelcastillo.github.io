@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large microdata downloads (keep the scripts, not the zips)
+*.zip
+*.dta
+*.sav
+data/raw/**/microdata/
+
+# Editors and OS
+.vscode/
+.DS_Store
+Thumbs.db

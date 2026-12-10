@@ -1,114 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>David Vegas Del Castillo – MPP Candidate</title>
-    <link rel="stylesheet" href="CSS/styles.css">
-    <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>David Vegas Del Castillo | PP434 Data Science</title>
+  <meta name="description" content="Portfolio and project for PP434 Automated Data Visualisation for Policymaking (LSE).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+  <link rel="stylesheet" href="CSS/styles.css">
 </head>
 <body>
-    <header>
-        <div class="container">
-            <div class="header-content">
-                <a href="index.html" class="logo">David Vegas Del Castillo</a>
-                <nav>
-                    <a href="index.html" class="nav-link active">Home</a>
-                    <a href="portfolio.html" class="nav-link">Portfolio</a>
-                    <a href="project.html" class="nav-link">Project</a>
-                </nav>
-            </div>
-        </div>
-    </header>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <main>
-        <!-- HERO SECTION WITH BACKGROUND IMAGE -->
-        <section class="hero-section">
-            <div class="hero-background">
-                <img src="https://www.ytuqueplanes.com/imagenes//fotos/novedades/b-Macchupicchu-todo-lo-que-debes-conocer-antes-de-visitarlo.webp" alt="Machu Picchu" class="hero-image hero-watermark">
-                <div class="hero-overlay"></div>
-            </div>
-            
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1>David Vegas Del Castillo</h1>
-                    <p class="subtitle">Master of Public Policy | Data Visualisation | Policy Research</p>
-                    <p class="hero-description">
-                        I am an <a href="https://www.lse.ac.uk/study-at-lse/graduate/master-of-public-policy">MPP</a> student at the 
-                        <a href="https://www.lse.ac.uk/">London School of Economics and Political Science</a> with experience in impact evaluation and policy research. 
-                        This site showcases my journey in <a href="https://www.lse.ac.uk/resources/calendar2025-2026/courseGuides/PP/2025_PP434.htm">PP434: Automated Data Visualisation for Policymaking</a>.
-                    </p>
-                    
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/david-vegas/" target="_blank" rel="noopener noreferrer">ℹ️ LinkedIn</a>
-                        <a href="https://github.com/dvegasdelcastillo" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
-                        <a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io" target="_blank" rel="noopener noreferrer">📂 Repository</a>
-                    </div>
-                </div>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-name" href="index.html">David Vegas Del Castillo</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="project.html">Project</a></li>
+          <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">Repository</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-                <div class="hero-photo">
-                    <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/e6dd53e8-389e-43d3-8e74-6d61340b4e5f" alt="David Vegas Del Castillo" class="profile-photo">
-                </div>
-            </div>
-        </section>
+  <main id="main" class="page">
+    <div class="page-intro">
+      <h1>David Vegas Del Castillo</h1>
+      <!-- TEXTO DE DAVID: presentación breve (quién eres, qué encontrará el visitante). Libre, no calificado. -->
+      <p class="author-text" data-label="Short introduction"></p>
+    </div>
 
-        <!-- ABOUT SECTION -->
-        <section class="about-section">
-            <div class="container">
-                <div class="about-intro">
-                    <h2>About This Work</h2>
-                </div>
+    <ul class="entry-list">
+      <li>
+        <a href="project.html">Project</a>
+        <!-- TEXTO DE DAVID: una línea que describa el proyecto -->
+        <p class="author-text" data-label="One-line project description"></p>
+      </li>
+      <li>
+        <a href="portfolio.html">Portfolio</a>
+        <p>Ten coding challenges for PP434 Automated Data Visualisation for Policymaking, LSE.</p>
+      </li>
+      <li>
+        <a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">Repository</a>
+        <p>Code, data, chart specifications and replication guide.</p>
+      </li>
+    </ul>
+  </main>
 
-                <div class="about-grid">
-                    <div class="about-card">
-                        <h3>📊 Portfolio</h3>
-                        <p>10 weekly coding challenges demonstrating skills in data visualisation, web scraping, API integration, interactive dashboards, mapping, and machine learning applications.</p>
-                        <a href="portfolio.html" class="card-link">View Portfolio →</a>
-                    </div>
-
-                    <div class="about-card">
-                        <h3>🔍 Project</h3>
-                        <p>An in-depth analysis of time use patterns in Peru (2010, 2024) and UK (2024), featuring comprehensive data visualisations and evidence-based insights.</p>
-                        <a href="project.html" class="card-link">View Project →</a>
-                    </div>
-                </div>
-
-                <div class="skills-section">
-                    <h2>My skills & tools</h2>
-                    <div class="skills-grid">
-                        <div class="skill-card">
-                            <h4>Languages</h4>
-                            <p>Python, JavaScript, HTML, CSS, Stata</p>
-                        </div>
-                        <div class="skill-card">
-                            <h4>Data Tools</h4>
-                            <p>Vega-Lite, Google Colab, APIs, Web Scraping</p>
-                        </div>
-                        <div class="skill-card">
-                            <h4>Methods</h4>
-                            <p>Data Visualization, Impact Evaluation, Policy Analysis</p>
-                        </div>
-                        <div class="skill-card">
-                            <h4>Course</h4>
-                            <p>PP434 - Automated Data Visualisation for Policymaking</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2025-2026 David Vegas Del Castillo | PP434 - LSE</p>
-        <p>
-            <a href="https://www.linkedin.com/in/david-vegas/" target="_blank">ℹ️ LinkedIn</a> | 
-            <a href="https://github.com/dvegasdelcastillo" target="_blank">💻 GitHub</a> | 
-            <a href="mailto:d.vegas-del-castillo@lse.ac.uk">📧 Email</a>
-        </p>
-    </footer>
-
-    <script src="js/main.js"></script>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>PP434 Automated Data Visualisation for Policymaking, London School of Economics.</p>
+    </div>
+  </footer>
 </body>
 </html>
