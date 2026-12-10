@@ -45,6 +45,7 @@
             "format": "d",
             "grid": false,
             "labelOverlap": true,
+            "labelSeparation": 8,
             "tickCount": 8
           }
         },
