@@ -1,0 +1,87 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Peru: Key Macroeconomic Indicators",
+    "subtitle": [
+      "Latest vs Previous values",
+      "Source: Trading Economics (scraped via Python)",
+      "Data: tradingeconomics.com/peru/indicators"
+    ],
+    "anchor": "start",
+    "fontSize": 15,
+    "subtitleFontSize": 11
+  },
+  "width": "container",
+  "height": 300,
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc5/peru_indicators_scraped.json"
+  },
+  "mark": {
+    "type": "bar",
+    "opacity": 0.85
+  },
+  "encoding": {
+    "y": {
+      "field": "indicator",
+      "type": "nominal",
+      "title": null,
+      "sort": "-x",
+      "axis": {
+        "labelFontSize": 10,
+        "labelLimit": 200
+      }
+    },
+    "x": {
+      "field": "value",
+      "type": "quantitative",
+      "title": "Value",
+      "axis": {
+        "grid": true,
+        "gridOpacity": 0.2,
+        "labelFontSize": 9
+      },
+      "stack": null
+    },
+    "color": {
+      "field": "period",
+      "type": "nominal",
+      "title": null,
+      "scale": {
+        "domain": [
+          "Latest",
+          "Previous"
+        ],
+        "range": [
+          "#179FDB",
+          "#aaa"
+        ]
+      },
+      "legend": {
+        "orient": "top",
+        "labelFontSize": 10
+      }
+    },
+    "tooltip": [
+      {
+        "field": "indicator",
+        "title": "Indicator"
+      },
+      {
+        "field": "period",
+        "title": "Period"
+      },
+      {
+        "field": "value",
+        "format": ".2f",
+        "title": "Value"
+      }
+    ],
+    "yOffset": {
+      "field": "period"
+    }
+  },
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  }
+}

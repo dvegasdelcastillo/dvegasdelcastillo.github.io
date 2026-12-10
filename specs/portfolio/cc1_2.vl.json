@@ -1,0 +1,91 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Unemployment — 3 Countries",
+    "subtitle": [
+      "% rate",
+      "Source: STATCAN, FRED, ONS via ECO API"
+    ],
+    "anchor": "start",
+    "fontSize": 15,
+    "subtitleFontSize": 11
+  },
+  "width": "container",
+  "height": 295,
+  "encoding": {
+    "x": {
+      "field": "date",
+      "type": "temporal",
+      "title": null,
+      "axis": {
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "value",
+      "type": "quantitative",
+      "title": "Unemployment (%)",
+      "axis": {
+        "grid": false
+      }
+    },
+    "color": {
+      "field": "Country",
+      "title": null,
+      "legend": {
+        "orient": "top-left"
+      }
+    }
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "https://api.economicsobservatory.com/gbr/unem?vega"
+      },
+      "transform": [
+        {
+          "calculate": "'United Kingdom'",
+          "as": "Country"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#0063AF"
+      }
+    },
+    {
+      "data": {
+        "url": "https://api.economicsobservatory.com/can/unem?vega"
+      },
+      "transform": [
+        {
+          "calculate": "'Canada'",
+          "as": "Country"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#00A767"
+      }
+    },
+    {
+      "data": {
+        "url": "https://api.economicsobservatory.com/usa/unem?vega"
+      },
+      "transform": [
+        {
+          "calculate": "'United States'",
+          "as": "Country"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#E6224B"
+      }
+    }
+  ],
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  }
+}

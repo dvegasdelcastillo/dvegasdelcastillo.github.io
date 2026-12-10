@@ -1,0 +1,82 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "padding": 5,
+  "style": "cell",
+  "width": "container",
+  "height": 280,
+  "title": {
+    "text": [
+      "UK Gross Domestic Product (GDP)",
+      "1985–2024"
+    ],
+    "subtitle": [
+      "Annual GDP in current market prices (£ Billions)"
+    ],
+    "anchor": "start",
+    "fontSize": 15,
+    "subtitleFontSize": 11
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc1/uk-gdp-1985-2024.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "color": "#179FDB",
+        "point": true
+      },
+      "encoding": {
+        "x": {
+          "field": "Year",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              1985,
+              2025
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": "",
+            "format": "d",
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "GDP_Billions_GBP",
+          "type": "quantitative",
+          "axis": {
+            "title": "GDP (£ Billions)"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Year",
+            "type": "quantitative",
+            "title": "Year"
+          },
+          {
+            "field": "GDP_Billions_GBP",
+            "type": "quantitative",
+            "format": ".1f",
+            "title": "GDP (£B)"
+          },
+          {
+            "field": "GDP_Growth_Pct",
+            "type": "quantitative",
+            "format": ".2f",
+            "title": "Growth %"
+          }
+        ]
+      }
+    }
+  ],
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  }
+}

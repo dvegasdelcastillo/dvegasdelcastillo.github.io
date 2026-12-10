@@ -18,6 +18,7 @@ index.html  portfolio.html  project.html
 CSS/styles.css            one stylesheet for all pages
 js/charts.js              shared vegaEmbed helper and chart theme
 js/portfolio.js           list of portfolio charts (CC1–CC10)
+js/cc4-improved.js        CC4 improved chart with sector buttons
 js/project.js             list of project figures
 js/checks.js              development checks (console only)
 specs/portfolio/          Vega-Lite specs for the portfolio (ccN_*.vl.json)

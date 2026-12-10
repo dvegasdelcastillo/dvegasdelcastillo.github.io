@@ -1,0 +1,173 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": [
+      "Education Spending vs GDP Growth",
+      "(2006–2024 average)"
+    ],
+    "subtitle": [
+      "Selected countries",
+      "Source: World Bank WDI"
+    ],
+    "anchor": "start",
+    "fontSize": 15,
+    "subtitleFontSize": 11
+  },
+  "width": "container",
+  "height": 460,
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc3/educ_GDPg_mean06-24.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 140,
+        "opacity": 0.85
+      },
+      "encoding": {
+        "x": {
+          "field": "spending",
+          "type": "quantitative",
+          "title": "Public Education Spending (% of GDP)",
+          "scale": {
+            "domain": [
+              2,
+              8
+            ]
+          },
+          "axis": {
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "gdp_growth",
+          "type": "quantitative",
+          "title": "Avg. GDP Growth % (2006–2024)",
+          "scale": {
+            "domain": [
+              0,
+              5
+            ]
+          }
+        },
+        "color": {
+          "field": "region",
+          "type": "nominal",
+          "title": "Region"
+        },
+        "tooltip": [
+          {
+            "field": "countryname",
+            "title": "Country"
+          },
+          {
+            "field": "spending",
+            "format": ".1f",
+            "title": "Education Spending (% GDP)"
+          },
+          {
+            "field": "gdp_growth",
+            "format": ".1f",
+            "title": "Avg GDP Growth (%)"
+          },
+          {
+            "field": "region",
+            "title": "Region"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -14,
+        "fontSize": 8,
+        "color": "#444",
+        "fontWeight": "normal"
+      },
+      "transform": [
+        {
+          "calculate": "split(datum.countryname, ' ')[0]",
+          "as": "label_line1"
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "spending",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "gdp_growth",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label_line1"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -5,
+        "fontSize": 8,
+        "color": "#444",
+        "fontWeight": "normal"
+      },
+      "transform": [
+        {
+          "calculate": "length(split(datum.countryname, ' ')) > 1 ? split(datum.countryname, ' ')[1] : ''",
+          "as": "label_line2"
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "spending",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "gdp_growth",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label_line2"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#999",
+        "strokeDash": [
+          4,
+          3
+        ],
+        "strokeWidth": 1.5
+      },
+      "transform": [
+        {
+          "regression": "gdp_growth",
+          "on": "spending"
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "spending",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "gdp_growth",
+          "type": "quantitative"
+        }
+      }
+    }
+  ],
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": [
+      "Contributions to 3-month GDP Growth,",
+      "UK (replicated)"
+    ],
+    "subtitle": [
+      "Percentage points",
+      "Source: ONS GDP monthly estimate, Dec 2025"
+    ],
+    "anchor": "start",
+    "fontSize": 14,
+    "subtitleFontSize": 10,
+    "color": "#222"
+  },
+  "width": "container",
+  "height": 280,
+  "background": "#ffffff",
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc4/ons_gdp_contributions.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "transform": [
+    {
+      "fold": [
+        "services",
+        "production",
+        "construction"
+      ],
+      "as": [
+        "sector",
+        "contribution"
+      ]
+    },
+    {
+      "calculate": "toNumber(datum.contribution)",
+      "as": "contribution"
+    },
+    {
+      "calculate": "toNumber(datum.gdp)",
+      "as": "gdp"
+    },
+    {
+      "calculate": "datum.sector === 'services' ? 0 : datum.sector === 'production' ? 1 : 2",
+      "as": "sector_order"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar"
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "title": null,
+          "sort": [
+            "Dec 2024",
+            "Jan 2025",
+            "Feb 2025",
+            "Mar 2025",
+            "Apr 2025",
+            "May 2025",
+            "Jun 2025",
+            "Jul 2025",
+            "Aug 2025",
+            "Sep 2025",
+            "Oct 2025",
+            "Nov 2025",
+            "Dec 2025"
+          ],
+          "axis": {
+            "labelAngle": -45,
+            "labelFontSize": 9,
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "contribution",
+          "type": "quantitative",
+          "title": "Percentage points",
+          "stack": "zero",
+          "axis": {
+            "grid": true,
+            "gridOpacity": 0.3,
+            "labelFontSize": 9
+          }
+        },
+        "color": {
+          "field": "sector",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "services",
+            "production",
+            "construction"
+          ],
+          "scale": {
+            "domain": [
+              "services",
+              "production",
+              "construction"
+            ],
+            "range": [
+              "#00B5CC",
+              "#7B2D8B",
+              "#8DB600"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "labelFontSize": 10,
+            "labelExpr": "upper(slice(datum.label,0,1)) + slice(datum.label,1)"
+          }
+        },
+        "order": {
+          "field": "sector_order",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "month",
+            "title": "Month"
+          },
+          {
+            "field": "sector",
+            "title": "Sector"
+          },
+          {
+            "field": "contribution",
+            "format": ".2f",
+            "title": "Contribution (pp)"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#003087",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": [
+            "Dec 2024",
+            "Jan 2025",
+            "Feb 2025",
+            "Mar 2025",
+            "Apr 2025",
+            "May 2025",
+            "Jun 2025",
+            "Jul 2025",
+            "Aug 2025",
+            "Sep 2025",
+            "Oct 2025",
+            "Nov 2025",
+            "Dec 2025"
+          ]
+        },
+        "y": {
+          "field": "gdp",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "month",
+            "title": "Month"
+          },
+          {
+            "field": "gdp",
+            "format": ".1f",
+            "title": "GDP (pp)"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": "#ccc"
+    }
+  },
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  }
+}

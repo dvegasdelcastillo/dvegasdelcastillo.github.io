@@ -1,0 +1,341 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": [
+      "Contributions to 3-month GDP Growth,",
+      "UK (improved)"
+    ],
+    "subtitle": [
+      "Click buttons above to show/hide sectors",
+      "Source: ONS GDP monthly estimate, Dec 2025",
+      "Improvements: sector toggle, zero line, annotations,",
+      "accessible colours, area fill"
+    ],
+    "anchor": "start",
+    "fontSize": 14,
+    "subtitleFontSize": 10
+  },
+  "width": "container",
+  "height": 280,
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc4/ons_gdp_contributions.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "gdp": "number",
+        "services": "number",
+        "production": "number",
+        "construction": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "fold": [
+        "services",
+        "production",
+        "construction"
+      ],
+      "as": [
+        "sector",
+        "contribution"
+      ]
+    },
+    {
+      "calculate": "toNumber(datum.contribution)",
+      "as": "contribution"
+    },
+    {
+      "calculate": "datum.sector==='services'?0:datum.sector==='production'?1:2",
+      "as": "sector_order"
+    }
+  ],
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "y": 0
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "color": "#555",
+        "strokeWidth": 1,
+        "strokeDash": [
+          4,
+          3
+        ]
+      },
+      "encoding": {
+        "y": {
+          "field": "y",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "bar",
+        "opacity": 0.85
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "title": null,
+          "sort": [
+            "Dec 2024",
+            "Jan 2025",
+            "Feb 2025",
+            "Mar 2025",
+            "Apr 2025",
+            "May 2025",
+            "Jun 2025",
+            "Jul 2025",
+            "Aug 2025",
+            "Sep 2025",
+            "Oct 2025",
+            "Nov 2025",
+            "Dec 2025"
+          ],
+          "axis": {
+            "labelAngle": -45,
+            "labelFontSize": 9,
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "contribution",
+          "type": "quantitative",
+          "title": "Percentage point contribution",
+          "stack": "zero",
+          "axis": {
+            "grid": true,
+            "gridOpacity": 0.2,
+            "labelFontSize": 9,
+            "tickCount": 6
+          }
+        },
+        "color": {
+          "field": "sector",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "services",
+            "production",
+            "construction"
+          ],
+          "scale": {
+            "domain": [
+              "services",
+              "production",
+              "construction"
+            ],
+            "range": [
+              "#179FDB",
+              "#E6224B",
+              "#00A767"
+            ]
+          },
+          "legend": null
+        },
+        "order": {
+          "field": "sector_order",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "month",
+            "title": "Month"
+          },
+          {
+            "field": "sector",
+            "title": "Sector"
+          },
+          {
+            "field": "contribution",
+            "format": ".2f",
+            "title": "Contribution (pp)"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "area",
+        "color": "#0063AF",
+        "opacity": 0.08,
+        "line": false
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": [
+            "Dec 2024",
+            "Jan 2025",
+            "Feb 2025",
+            "Mar 2025",
+            "Apr 2025",
+            "May 2025",
+            "Jun 2025",
+            "Jul 2025",
+            "Aug 2025",
+            "Sep 2025",
+            "Oct 2025",
+            "Nov 2025",
+            "Dec 2025"
+          ]
+        },
+        "y": {
+          "field": "gdp",
+          "type": "quantitative",
+          "stack": null
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#0063AF",
+        "strokeWidth": 2.5
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": [
+            "Dec 2024",
+            "Jan 2025",
+            "Feb 2025",
+            "Mar 2025",
+            "Apr 2025",
+            "May 2025",
+            "Jun 2025",
+            "Jul 2025",
+            "Aug 2025",
+            "Sep 2025",
+            "Oct 2025",
+            "Nov 2025",
+            "Dec 2025"
+          ]
+        },
+        "y": {
+          "field": "gdp",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "month",
+            "title": "Month"
+          },
+          {
+            "field": "gdp",
+            "format": ".1f",
+            "title": "GDP total (pp)"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "month": "Mar 2025",
+            "gdp": 0.7
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "dy": -13,
+        "fontSize": 9,
+        "color": "#0063AF",
+        "fontWeight": "bold",
+        "text": "Peak +0.7pp"
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": [
+            "Dec 2024",
+            "Jan 2025",
+            "Feb 2025",
+            "Mar 2025",
+            "Apr 2025",
+            "May 2025",
+            "Jun 2025",
+            "Jul 2025",
+            "Aug 2025",
+            "Sep 2025",
+            "Oct 2025",
+            "Nov 2025",
+            "Dec 2025"
+          ]
+        },
+        "y": {
+          "field": "gdp",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "month": "Oct 2025",
+            "gdp": -0.1
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "dy": 14,
+        "fontSize": 9,
+        "color": "#E6224B",
+        "fontWeight": "bold",
+        "text": "Contraction"
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": [
+            "Dec 2024",
+            "Jan 2025",
+            "Feb 2025",
+            "Mar 2025",
+            "Apr 2025",
+            "May 2025",
+            "Jun 2025",
+            "Jul 2025",
+            "Aug 2025",
+            "Sep 2025",
+            "Oct 2025",
+            "Nov 2025",
+            "Dec 2025"
+          ]
+        },
+        "y": {
+          "field": "gdp",
+          "type": "quantitative"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "domain": false
+    }
+  },
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": [
+      "Education Spending & GDP Growth",
+      "by Country (2006–2024)"
+    ],
+    "subtitle": [
+      "Bars (blue) = GDP Growth (%)",
+      "Line (red) = Education Spending (% GDP)",
+      "Source: World Bank WDI"
+    ],
+    "anchor": "start",
+    "fontSize": 15,
+    "subtitleFontSize": 11
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc3/educ_GDPg_06-24.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "transform": [
+    {
+      "filter": {
+        "field": "countryname",
+        "oneOf": [
+          "Peru",
+          "Chile",
+          "Colombia",
+          "Brazil",
+          "United Kingdom",
+          "Germany",
+          "Finland",
+          "Portugal"
+        ]
+      }
+    },
+    {
+      "calculate": "toNumber(datum.spending)",
+      "as": "spending_n"
+    },
+    {
+      "calculate": "toNumber(datum.gdp_growth)",
+      "as": "growth_n"
+    },
+    {
+      "calculate": "toNumber(datum.año)",
+      "as": "year_n"
+    }
+  ],
+  "facet": {
+    "field": "countryname",
+    "type": "nominal",
+    "title": null,
+    "sort": [
+      "Peru",
+      "Chile",
+      "Colombia",
+      "Brazil",
+      "United Kingdom",
+      "Germany",
+      "Finland",
+      "Portugal"
+    ],
+    "header": {
+      "labelFontSize": 12,
+      "labelFontWeight": "bold",
+      "labelAnchor": "start",
+      "labelColor": "#333"
+    }
+  },
+  "columns": 2,
+  "spec": {
+    "width": 120,
+    "height": 120,
+    "layer": [
+      {
+        "mark": {
+          "type": "rule",
+          "color": "#ddd",
+          "strokeWidth": 1
+        },
+        "encoding": {
+          "y": {
+            "datum": 0
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "bar",
+          "opacity": 0.55,
+          "color": "#179FDB"
+        },
+        "encoding": {
+          "x": {
+            "field": "year_n",
+            "type": "ordinal",
+            "axis": {
+              "title": null,
+              "labelAngle": -45,
+              "labelFontSize": 9,
+              "values": [
+                2006,
+                2008,
+                2010,
+                2012,
+                2014,
+                2016,
+                2018,
+                2020,
+                2022,
+                2024
+              ]
+            }
+          },
+          "y": {
+            "field": "growth_n",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                -12,
+                15
+              ]
+            },
+            "axis": {
+              "title": null,
+              "labelFontSize": 9,
+              "tickCount": 5,
+              "grid": false
+            }
+          },
+          "tooltip": [
+            {
+              "field": "countryname",
+              "title": "Country"
+            },
+            {
+              "field": "year_n",
+              "title": "Year"
+            },
+            {
+              "field": "growth_n",
+              "format": ".1f",
+              "title": "GDP Growth (%)"
+            }
+          ]
+        }
+      },
+      {
+        "mark": {
+          "type": "line",
+          "color": "#E6224B",
+          "strokeWidth": 2,
+          "point": {
+            "color": "#E6224B",
+            "size": 18
+          }
+        },
+        "transform": [
+          {
+            "filter": "datum.spending_n > 0"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "year_n",
+            "type": "ordinal"
+          },
+          "y": {
+            "field": "spending_n",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                -12,
+                15
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "countryname",
+              "title": "Country"
+            },
+            {
+              "field": "year_n",
+              "title": "Year"
+            },
+            {
+              "field": "spending_n",
+              "format": ".1f",
+              "title": "Spending (% GDP)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "resolve": {
+    "axis": {
+      "x": "independent"
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": "#eee"
+    },
+    "concat": {
+      "spacing": 20
+    }
+  },
+  "spacing": 14
+}

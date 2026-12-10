@@ -1,21 +1,22 @@
 // ==========================================================================
 // charts.js — shared helpers to embed Vega-Lite specs with vegaEmbed
 // Used by: portfolio.html (js/portfolio.js) and project.html (js/project.js)
-// AI-assisted: Claude (Anthropic), 2026-12-09, embed helper and chart theme
+// AI-assisted: Claude (Anthropic), 2026-12-09/10, embed helper and chart theme
 // ==========================================================================
 
 // One visual theme for every chart on the site. Specs can override any of it
 // in their own "config" block.
 const SITE_THEME = {
-  font: "Public Sans, Helvetica Neue, Arial, sans-serif",
+  font: "Bricolage Grotesque, Arial, sans-serif",
   background: "#ffffff",
   padding: 8,
-  title: { anchor: "start", fontSize: 15, fontWeight: 600, subtitleFontSize: 12, subtitleColor: "#586274", color: "#18212f" },
-  axis: { labelColor: "#586274", titleColor: "#586274", labelFontSize: 11, titleFontSize: 12, gridColor: "#e8ebf0", domainColor: "#9aa3b2", tickColor: "#9aa3b2" },
-  legend: { labelColor: "#18212f", titleColor: "#586274", labelFontSize: 11, titleFontSize: 12 },
+  title: { anchor: "start", fontSize: 15, fontWeight: 700, subtitleFontSize: 12, subtitleColor: "#5a5d73", color: "#15172b" },
+  axis: { labelColor: "#5a5d73", titleColor: "#5a5d73", labelFontSize: 11, titleFontSize: 12, gridColor: "#e8ebf0", domainColor: "#9aa3b2", tickColor: "#9aa3b2" },
+  legend: { labelColor: "#15172b", titleColor: "#5a5d73", labelFontSize: 11, titleFontSize: 12 },
   view: { stroke: null },
-  // Colour-blind-safe categorical palette (Okabe-Ito order, first colour = site accent)
-  range: { category: ["#0f5e73", "#e69f00", "#56b4e9", "#009e73", "#cc79a7", "#d55e00", "#0072b2", "#7a7a7a"] }
+  // Default categorical palette for new charts: colour-blind-safe Okabe-Ito order,
+  // led by the site indigo. Specs that set their own colours keep them.
+  range: { category: ["#2a3180", "#e69f00", "#56b4e9", "#009e73", "#cc79a7", "#d55e00", "#0072b2", "#7a7a7a"] }
 };
 
 const EMBED_OPTIONS = {

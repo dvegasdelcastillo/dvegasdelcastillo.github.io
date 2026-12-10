@@ -42,6 +42,9 @@ El índice de la página 1 dice "CC9. Interactive charts. Analytics charts", "CC
 
 ## 1. Resumen y prioridades
 
+> **Actualización 10 dic 2026 (sitio reconstruido, commit posterior a `dc8e1e9`).** Se restauraron desde la rama `archivo-intento-anterior`: CC1 (2 gráficos), CC2 (2), CC3 (2 + textos), CC4 (imagen + réplica + mejora + texto) y la parte scraper de CC5 (gráfico + Colab + texto). Cambios técnicos: specs como archivos en `specs/portfolio/`, datos en `data/portfolio/ccN/`, ancho responsivo, títulos y subtítulos partidos en líneas para móvil; CC3 gráfico 2 rehecho como una sola spec facetada; CC4 mejorado lee el CSV (sin datos escritos a mano) y vive en `js/cc4-improved.js`; CC4 con la atribución corregida (ONS); CC5 scraper con barras lado a lado (antes se apilaban por error: `xOffset` en barras horizontales) y sin los campos mal scrapeados en el tooltip. **No se restauró** la parte API de CC5. Los textos restaurados llevan el comentario `TEXTO RESTAURADO`: David confirma autoría o los reescribe.
+> Pendientes nuevos: PF-CC5-04 (corregir en el notebook las columnas `unit` y `reference`, que contienen máximos y mínimos históricos, y volver a exportar); PF-CC4-03 (la paleta de la versión mejorada usa rojo y verde, que no distinguen personas con daltonismo rojo-verde, aunque el texto dice "accessible colours").
+
 Auditoría del repo público al 9 dic 2026 (commit `1045886`). La nota "hoy" es una **estimación propia** según la escala 2/1/0, no una nota oficial.
 
 | CC | Requisito clave (2025) | Estado en el repo | Nota estimada hoy | Esfuerzo | Prioridad | Semana |

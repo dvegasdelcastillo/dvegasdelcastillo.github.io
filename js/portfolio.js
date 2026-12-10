@@ -1,23 +1,30 @@
 // ==========================================================================
 // portfolio.js — list of charts embedded in portfolio.html
-// Add one line per chart as each challenge is built. Specs live in
-// specs/portfolio/ and read their data by URL (no hand-typed data.values,
-// except CC4, where the task allows tracing the data).
-// AI-assisted: Claude (Anthropic), 2026-12-09, file structure
+// One line per chart. Specs live in specs/portfolio/ and read their data by
+// URL (raw GitHub files or live APIs). CC4 improved is handled by
+// js/cc4-improved.js; the CC6 dashboard will have its own loop (PF-CC6-02).
+// AI-assisted: Claude (Anthropic), 2026-12-09/10
 // ==========================================================================
 
 const PORTFOLIO_CHARTS = [
-  // CC1 — Hosting
-  // { target: "#cc1-1", spec: "specs/portfolio/cc1_1.vl.json" },
-  // { target: "#cc1-2", spec: "specs/portfolio/cc1_2.vl.json" },
+  // CC1 — Hosting (restored from the previous version)
+  { target: "#cc1-1", spec: "specs/portfolio/cc1_1.vl.json" },
+  { target: "#cc1-2", spec: "specs/portfolio/cc1_2.vl.json" },
 
-  // CC2 — Building (JSON exported from the Economics Observatory Data Hub)
-  // { target: "#cc2-1", spec: "specs/portfolio/cc2_1.vl.json" },
-  // { target: "#cc2-2", spec: "specs/portfolio/cc2_2.vl.json" },
+  // CC2 — Building (restored; Economics Observatory API)
+  { target: "#cc2-1", spec: "specs/portfolio/cc2_1.vl.json" },
+  { target: "#cc2-2", spec: "specs/portfolio/cc2_2.vl.json" },
 
-  // CC3 — Debate
-  // CC4 — Replication
-  // CC5 — API (live) and scraper
+  // CC3 — Debate (restored; chart 2 rebuilt as one faceted spec)
+  { target: "#cc3-1", spec: "specs/portfolio/cc3_1.vl.json" },
+  { target: "#cc3-2", spec: "specs/portfolio/cc3_2.vl.json" },
+
+  // CC4 — Replication (restored; the improved chart is in js/cc4-improved.js)
+  { target: "#cc4-1", spec: "specs/portfolio/cc4_1.vl.json" },
+
+  // CC5 — Scraper (restored). The API chart is pending: it must call a live API.
+  { target: "#cc5-scraper", spec: "specs/portfolio/cc5_scraper.vl.json" },
+
   // CC7 — Maps (Scotland, Wales)
   // CC8 — Big Data (LRPD / AutoCPI)
   // CC9 — Interactive charts
@@ -25,9 +32,6 @@ const PORTFOLIO_CHARTS = [
 ];
 
 embedAll(PORTFOLIO_CHARTS);
-
-// CC6, 2nd point: the six dashboard charts are embedded by their own loop
-// (one vegaEmbed call inside a loop that runs six times). Task PF-CC6-02.
 
 // Highlight the challenge currently on screen in the CC1–CC10 navigation
 const ccLinks = document.querySelectorAll(".cc-nav a");

@@ -7,9 +7,9 @@
   <meta name="description" content="PP434 data science project.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
   <link rel="stylesheet" href="CSS/styles.css">
-
+  <!-- Vega, Vega-Lite and vega-embed ("defer" keeps this order) -->
   <script defer src="https://cdn.jsdelivr.net/npm/vega@5"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
@@ -20,133 +20,141 @@
 <!--
   Requisitos (syllabus 2025/26): archivo project.html; 5 a 8 gráficos, tablas o visualizaciones;
   texto total máx. 800 palabras; cuatro temas: Aims, Data, Tools, Conclusions.
-  Todo el texto lo escribe David. checks.js cuenta las palabras de los bloques data-count="project"
-  y muestra el total en la consola (incluye pies de figura si se marcan con data-count="project").
+  Todo el texto lo escribe David. checks.js cuenta las palabras de los bloques data-count="project".
   Las figuras 6 a 8 son opcionales: borrar las que no se usen antes de entregar.
 -->
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="site-name" href="index.html">David Vegas Del Castillo</a>
-      <nav class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li><a href="project.html" aria-current="page">Project</a></li>
-          <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">Repository</a></li>
-        </ul>
-      </nav>
+  <div class="masthead">
+    <header class="site-header">
+      <div class="wrap">
+        <a class="site-name" href="index.html">David Vegas Del Castillo</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="project.html" aria-current="page">Project</a></li>
+            <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">Repository</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="hero hero--page">
+      <div class="wrap">
+        <!-- TEXTO DE DAVID: el título del proyecto reemplaza a "Project" -->
+        <h1>Project</h1>
+        <!-- TEXTO DE DAVID: subtítulo o pregunta en una línea -->
+        <p class="lede author-text" data-label="Project subtitle or question"></p>
+      </div>
     </div>
-  </header>
+    <div class="weave" aria-hidden="true"></div>
+  </div>
 
   <main id="main" class="page">
-    <div class="page-intro">
-      <h1>Project</h1>
-      <!-- TEXTO DE DAVID: título del proyecto (puede reemplazar al h1) -->
-      <p class="author-text lede" data-label="Project title"></p>
+    <div class="wrap">
+      <section class="project-section" id="aims" aria-labelledby="aims-title">
+        <h2 id="aims-title">Aims</h2>
+        <!-- TEXTO DE DAVID: objetivo del proyecto y pregunta -->
+        <div class="prose author-text" data-count="project" data-label="Aims"></div>
+      </section>
+
+      <section class="project-section" id="data" aria-labelledby="data-title">
+        <h2 id="data-title">Data</h2>
+        <!-- TEXTO DE DAVID: fuentes, cómo se accedió a ellas, automatización y replicación -->
+        <div class="prose author-text" data-count="project" data-label="Data"></div>
+      </section>
+
+      <section class="project-section" id="tools" aria-labelledby="tools-title">
+        <h2 id="tools-title">Tools</h2>
+        <!-- TEXTO DE DAVID: limpieza y análisis, herramientas, dificultades y cómo se resolvieron -->
+        <div class="prose author-text" data-count="project" data-label="Tools"></div>
+      </section>
+
+      <!-- Figuras: se pueden mover junto a la sección que comentan. -->
+      <div class="figures">
+        <figure class="figure" id="figure-1">
+          <div id="fig-1" class="chart" data-label="Figure 1"></div>
+          <figcaption class="figure__caption">
+            <span data-label="Source line for figure 1"></span>
+            <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+          </figcaption>
+        </figure>
+        <figure class="figure" id="figure-2">
+          <div id="fig-2" class="chart" data-label="Figure 2"></div>
+          <figcaption class="figure__caption">
+            <span data-label="Source line for figure 2"></span>
+            <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+          </figcaption>
+        </figure>
+        <figure class="figure" id="figure-3">
+          <div id="fig-3" class="chart" data-label="Figure 3"></div>
+          <figcaption class="figure__caption">
+            <span data-label="Source line for figure 3"></span>
+            <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+          </figcaption>
+        </figure>
+        <figure class="figure" id="figure-4">
+          <div id="fig-4" class="chart" data-label="Figure 4"></div>
+          <figcaption class="figure__caption">
+            <span data-label="Source line for figure 4"></span>
+            <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+          </figcaption>
+        </figure>
+        <figure class="figure" id="figure-5">
+          <div id="fig-5" class="chart" data-label="Figure 5"></div>
+          <figcaption class="figure__caption">
+            <span data-label="Source line for figure 5"></span>
+            <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+          </figcaption>
+        </figure>
+        <figure class="figure" id="figure-6">
+          <div id="fig-6" class="chart" data-optional data-label="Figure 6 (optional)"></div>
+          <figcaption class="figure__caption">
+            <span data-label="Source line for figure 6"></span>
+            <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+          </figcaption>
+        </figure>
+        <figure class="figure" id="figure-7">
+          <div id="fig-7" class="chart" data-optional data-label="Figure 7 (optional)"></div>
+          <figcaption class="figure__caption">
+            <span data-label="Source line for figure 7"></span>
+            <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+          </figcaption>
+        </figure>
+        <figure class="figure" id="figure-8">
+          <div id="fig-8" class="chart" data-optional data-label="Figure 8 (optional)"></div>
+          <figcaption class="figure__caption">
+            <span data-label="Source line for figure 8"></span>
+            <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <section class="project-section" id="conclusions" aria-labelledby="conclusions-title">
+        <h2 id="conclusions-title">Conclusions</h2>
+        <!-- TEXTO DE DAVID: qué se concluye -->
+        <div class="prose author-text" data-count="project" data-label="Conclusions"></div>
+      </section>
+
+      <section class="replication" aria-labelledby="replication-title">
+        <h2 id="replication-title">Code, data and replication</h2>
+        <ul>
+          <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">Repository</a></li>
+          <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io#readme">Replication guide (README)</a></li>
+          <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/docs/codebook.md">Codebook</a></li>
+          <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/tree/main/notebooks">Notebooks</a></li>
+          <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/tree/main/data">Data</a></li>
+        </ul>
+      </section>
     </div>
-
-    <section class="project-section" id="aims" aria-labelledby="aims-title">
-      <h2 id="aims-title">Aims</h2>
-      <!-- TEXTO DE DAVID: objetivo del proyecto y pregunta -->
-      <div class="prose author-text" data-count="project" data-label="Aims"></div>
-    </section>
-
-    <section class="project-section" id="data" aria-labelledby="data-title">
-      <h2 id="data-title">Data</h2>
-      <!-- TEXTO DE DAVID: fuentes, cómo se accedió a ellas, automatización y replicación -->
-      <div class="prose author-text" data-count="project" data-label="Data"></div>
-    </section>
-
-    <section class="project-section" id="tools" aria-labelledby="tools-title">
-      <h2 id="tools-title">Tools</h2>
-      <!-- TEXTO DE DAVID: limpieza y análisis, herramientas, dificultades y cómo se resolvieron -->
-      <div class="prose author-text" data-count="project" data-label="Tools"></div>
-    </section>
-
-    <!-- Figuras: se pueden mover junto a la sección que comentan. -->
-    <div class="figures">
-      <figure class="figure" id="figure-1">
-        <div id="fig-1" class="chart" data-label="Figure 1"></div>
-        <figcaption class="figure__caption">
-          <span data-label="Source line for figure 1"></span>
-          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
-        </figcaption>
-      </figure>
-      <figure class="figure" id="figure-2">
-        <div id="fig-2" class="chart" data-label="Figure 2"></div>
-        <figcaption class="figure__caption">
-          <span data-label="Source line for figure 2"></span>
-          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
-        </figcaption>
-      </figure>
-      <figure class="figure" id="figure-3">
-        <div id="fig-3" class="chart" data-label="Figure 3"></div>
-        <figcaption class="figure__caption">
-          <span data-label="Source line for figure 3"></span>
-          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
-        </figcaption>
-      </figure>
-      <figure class="figure" id="figure-4">
-        <div id="fig-4" class="chart" data-label="Figure 4"></div>
-        <figcaption class="figure__caption">
-          <span data-label="Source line for figure 4"></span>
-          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
-        </figcaption>
-      </figure>
-      <figure class="figure" id="figure-5">
-        <div id="fig-5" class="chart" data-label="Figure 5"></div>
-        <figcaption class="figure__caption">
-          <span data-label="Source line for figure 5"></span>
-          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
-        </figcaption>
-      </figure>
-      <figure class="figure" id="figure-6">
-        <div id="fig-6" class="chart" data-optional data-label="Figure 6 (optional)"></div>
-        <figcaption class="figure__caption">
-          <span data-label="Source line for figure 6"></span>
-          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
-        </figcaption>
-      </figure>
-      <figure class="figure" id="figure-7">
-        <div id="fig-7" class="chart" data-optional data-label="Figure 7 (optional)"></div>
-        <figcaption class="figure__caption">
-          <span data-label="Source line for figure 7"></span>
-          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
-        </figcaption>
-      </figure>
-      <figure class="figure" id="figure-8">
-        <div id="fig-8" class="chart" data-optional data-label="Figure 8 (optional)"></div>
-        <figcaption class="figure__caption">
-          <span data-label="Source line for figure 8"></span>
-          <span class="figure__links"><a href="#">Spec</a><a href="#">Data</a><a href="#">Notebook</a></span>
-        </figcaption>
-      </figure>
-    </div>
-
-    <section class="project-section" id="conclusions" aria-labelledby="conclusions-title">
-      <h2 id="conclusions-title">Conclusions</h2>
-      <!-- TEXTO DE DAVID: qué se concluye -->
-      <div class="prose author-text" data-count="project" data-label="Conclusions"></div>
-    </section>
-
-    <section class="replication" aria-labelledby="replication-title">
-      <h2 id="replication-title">Code, data and replication</h2>
-      <ul>
-        <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">Repository</a></li>
-        <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io#readme">Replication guide (README)</a></li>
-        <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/docs/codebook.md">Codebook</a></li>
-        <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/tree/main/notebooks">Notebooks</a></li>
-        <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/tree/main/data">Data</a></li>
-      </ul>
-    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="site-footer__inner">
-      <p>PP434 Automated Data Visualisation for Policymaking, London School of Economics.</p>
+    <div class="weave" aria-hidden="true"></div>
+    <div class="wrap">
+      <p>PP434 Automated Data Visualisation for Policymaking, London School of Economics.
+        Code and data: <a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">GitHub repository</a>.</p>
       <!-- TEXTO DE DAVID: declaración de uso de IA -->
       <p class="author-text" data-label="AI-use declaration"></p>
     </div>

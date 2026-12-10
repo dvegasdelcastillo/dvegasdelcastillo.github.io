@@ -7,59 +7,62 @@
   <meta name="description" content="PP434 portfolio: ten coding challenges in automated data visualisation.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
   <link rel="stylesheet" href="CSS/styles.css">
-
-  <!-- Vega, Vega-Lite and vega-embed (loaded in this order; "defer" keeps the order) -->
+  <!-- Vega, Vega-Lite and vega-embed ("defer" keeps this order) -->
   <script defer src="https://cdn.jsdelivr.net/npm/vega@5"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
   <script defer src="js/charts.js"></script>
   <script defer src="js/portfolio.js"></script>
+  <script defer src="js/cc4-improved.js"></script>
   <script defer src="js/checks.js"></script>
 </head>
 <!--
-  Fuente de los requisitos: portfolioTasks2025_allTasks.pdf (marco RDAP 2025/26).
-  Detalle y checklist de cada reto: docs/portafolio_CC_2025.md
+  Requisitos: portfolioTasks2025_allTasks.pdf (marco RDAP 2025/26). Detalle y checklist: docs/portafolio_CC_2025.md
   Regla: los textos visibles (temas, comentarios, hipótesis, títulos interpretativos) los escribe David.
   Los recuadros "Pending" desaparecen solos cuando el gráfico carga o el texto se escribe.
 -->
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="site-name" href="index.html">David Vegas Del Castillo</a>
-      <nav class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
-          <li><a href="project.html">Project</a></li>
-          <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">Repository</a></li>
-        </ul>
-      </nav>
+  <div class="masthead">
+    <header class="site-header">
+      <div class="wrap">
+        <a class="site-name" href="index.html">David Vegas Del Castillo</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">Repository</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="hero hero--page">
+      <div class="wrap">
+        <h1>Portfolio</h1>
+        <p class="lede">Ten coding challenges for PP434 Automated Data Visualisation for Policymaking.</p>
+      </div>
     </div>
-  </header>
+    <div class="weave" aria-hidden="true"></div>
+  </div>
 
   <main id="main" class="page">
-    <div class="page-intro">
-      <h1>Portfolio</h1>
-      <p class="lede">Ten coding challenges for PP434 Automated Data Visualisation for Policymaking.</p>
-    </div>
-
-    <div class="portfolio-layout">
+    <div class="wrap portfolio-layout">
       <nav class="cc-nav" aria-label="Challenges">
         <ol>
-          <li><a href="#cc1">CC1 Hosting</a></li>
-          <li><a href="#cc2">CC2 Building</a></li>
-          <li><a href="#cc3">CC3 Debate</a></li>
-          <li><a href="#cc4">CC4 Replication</a></li>
-          <li><a href="#cc5">CC5 Scraper and API</a></li>
-          <li><a href="#cc6">CC6 Loops</a></li>
-          <li><a href="#cc7">CC7 Maps</a></li>
-          <li><a href="#cc8">CC8 Big Data</a></li>
-          <li><a href="#cc9">CC9 Interactive</a></li>
-          <li><a href="#cc10">CC10 Advanced and ML</a></li>
+            <li><a href="#cc1">CC1 Hosting</a></li>
+            <li><a href="#cc2">CC2 Building</a></li>
+            <li><a href="#cc3">CC3 Debate</a></li>
+            <li><a href="#cc4">CC4 Replication</a></li>
+            <li><a href="#cc5">CC5 Scraper and API</a></li>
+            <li><a href="#cc6">CC6 Loops</a></li>
+            <li><a href="#cc7">CC7 Maps</a></li>
+            <li><a href="#cc8">CC8 Big Data</a></li>
+            <li><a href="#cc9">CC9 Interactive</a></li>
+            <li><a href="#cc10">CC10 Advanced and ML</a></li>
         </ol>
       </nav>
 
@@ -67,137 +70,114 @@
 
         <!-- ============================== CC1 ============================== -->
         <section class="cc" id="cc1" aria-labelledby="cc1-title">
-          <h2 id="cc1-title">CC1: Hosting</h2>
+          <h2 class="cc__heading" id="cc1-title"><span class="cc__code">CC1<span class="visually-hidden">:</span></span> <span class="cc__name">Hosting</span></h2>
           <p class="cc__task">Display charts in your own site.</p>
-          <!-- Dos gráficos encontrados (p. ej. richarddavies.io/library), incrustados con vegaEmbed. Sin ejemplos de clase. -->
+          <!-- Dos gráficos encontrados, incrustados con vegaEmbed. PENDIENTE (David): confirmar que ninguno fue ejemplo de clase. -->
           <div class="chart-grid chart-grid--two">
-            <figure class="figure">
-              <div id="cc1-1" class="chart" data-label="CC1 chart 1"></div>
-              <figcaption class="figure__caption" data-label="Source line for CC1 chart 1"></figcaption>
-            </figure>
-            <figure class="figure">
-              <div id="cc1-2" class="chart" data-label="CC1 chart 2"></div>
-              <figcaption class="figure__caption" data-label="Source line for CC1 chart 2"></figcaption>
-            </figure>
+            <figure class="figure"><div id="cc1-1" class="chart" data-label="CC1 chart 1"></div></figure>
+            <figure class="figure"><div id="cc1-2" class="chart" data-label="CC1 chart 2"></div></figure>
           </div>
         </section>
 
         <!-- ============================== CC2 ============================== -->
         <section class="cc" id="cc2" aria-labelledby="cc2-title">
-          <h2 id="cc2-title">CC2: Building</h2>
+          <h2 class="cc__heading" id="cc2-title"><span class="cc__code">CC2<span class="visually-hidden">:</span></span> <span class="cc__name">Building</span></h2>
           <p class="cc__task">Create your own visualisations.</p>
-          <!-- Dos gráficos hechos con la herramienta "create" del Economics Observatory Data Hub; JSON guardado en specs/portfolio/. -->
+          <!-- Dos gráficos del Economics Observatory Data Hub ("create"); JSON guardado en specs/portfolio/. PENDIENTE (David): confirmar que salieron del Data Hub. -->
           <div class="chart-grid chart-grid--two">
-            <figure class="figure">
-              <div id="cc2-1" class="chart" data-label="CC2 chart 1 (EO Data Hub)"></div>
-              <figcaption class="figure__caption" data-label="Source line for CC2 chart 1"></figcaption>
-            </figure>
-            <figure class="figure">
-              <div id="cc2-2" class="chart" data-label="CC2 chart 2 (EO Data Hub)"></div>
-              <figcaption class="figure__caption" data-label="Source line for CC2 chart 2"></figcaption>
-            </figure>
+            <figure class="figure"><div id="cc2-1" class="chart" data-label="CC2 chart 1 (EO Data Hub)"></div></figure>
+            <figure class="figure"><div id="cc2-2" class="chart" data-label="CC2 chart 2 (EO Data Hub)"></div></figure>
           </div>
         </section>
 
         <!-- ============================== CC3 ============================== -->
         <section class="cc" id="cc3" aria-labelledby="cc3-title">
-          <h2 id="cc3-title">CC3: Debate</h2>
+          <h2 class="cc__heading" id="cc3-title"><span class="cc__code">CC3<span class="visually-hidden">:</span></span> <span class="cc__name">Debate</span></h2>
           <p class="cc__task">Use a visualisation in policy commentary.</p>
-          <!-- TEXTO DE DAVID: tema de política, máx. 25 palabras -->
-          <p class="author-text" data-limit="25" data-label="Policy topic"></p>
+          <!-- TEXTO RESTAURADO del intento anterior (rama archivo-intento-anterior): David confirma que lo escribió él, o lo reescribe -->
+          <p class="policy-topic author-text" data-limit="25" data-label="Policy topic">Higher public education spending is associated with stronger long-run economic growth in Latin American and European/Other economies.</p>
           <div class="chart-grid chart-grid--two">
             <figure class="figure">
               <div id="cc3-1" class="chart" data-label="CC3 chart 1"></div>
-              <!-- TEXTO DE DAVID: comentario junto al gráfico, máx. 25 palabras -->
-              <p class="author-text" data-limit="25" data-label="Commentary on CC3 chart 1"></p>
+              <!-- TEXTO RESTAURADO del intento anterior (rama archivo-intento-anterior): David confirma que lo escribió él, o lo reescribe -->
+              <p class="commentary author-text" data-limit="25" data-label="Commentary on CC3 chart 1">No clear positive link found: Chile and Germany invest similarly yet grow differently — institutions may matter more than spending alone.</p>
             </figure>
             <figure class="figure">
               <div id="cc3-2" class="chart" data-label="CC3 chart 2"></div>
-              <!-- TEXTO DE DAVID: comentario junto al gráfico, máx. 25 palabras -->
-              <p class="author-text" data-limit="25" data-label="Commentary on CC3 chart 2"></p>
+              <!-- TEXTO RESTAURADO del intento anterior (rama archivo-intento-anterior): David confirma que lo escribió él, o lo reescribe -->
+              <p class="commentary author-text" data-limit="25" data-label="Commentary on CC3 chart 2">Peru consistently spends less than peers despite strong growth — suggesting spending level alone does not determine economic performance.</p>
             </figure>
           </div>
         </section>
 
         <!-- ============================== CC4 ============================== -->
         <section class="cc" id="cc4" aria-labelledby="cc4-title">
-          <h2 id="cc4-title">CC4: Replication</h2>
+          <h2 class="cc__heading" id="cc4-title"><span class="cc__code">CC4<span class="visually-hidden">:</span></span> <span class="cc__name">Replication</span></h2>
           <p class="cc__task">Re-create, then improve, someone else's chart.</p>
-          <div class="chart-grid chart-grid--three">
+          <figure class="figure" style="max-width: 640px">
+            <img src="assets/images/cc4_original_ons_gdp_contributions.png"
+                 alt="Original chart from the Office for National Statistics: contributions of services, production and construction to UK three-month GDP growth, December 2024 to December 2025, as stacked bars with a GDP line.">
+            <!-- PENDIENTE (David): pegar el enlace exacto a la publicación de la ONS de donde salió el gráfico. -->
+            <figcaption class="figure__caption">Original chart: Office for National Statistics, GDP monthly estimate, UK, December 2025. <a href="#">Source publication</a></figcaption>
+          </figure>
+          <div class="chart-grid chart-grid--two">
+            <figure class="figure"><div id="cc4-1" class="chart" data-label="CC4 replication"></div></figure>
             <figure class="figure">
-              <!-- Cuando exista la imagen, reemplazar este div por:
-                   <img src="assets/images/cc4_original.png" alt="[descripción exacta del gráfico original y su fuente]"> -->
-              <div class="image-slot" data-label="Original chart image (.png/.jpg) with its source"></div>
-              <figcaption class="figure__caption" data-label="Original source and link"></figcaption>
-            </figure>
-            <figure class="figure">
-              <div id="cc4-1" class="chart" data-label="CC4 replication"></div>
-            </figure>
-            <figure class="figure">
+              <div id="cc4-legend" class="sector-toggles" aria-label="Show or hide sectors"></div>
               <div id="cc4-2" class="chart" data-label="CC4 improved version"></div>
-              <!-- TEXTO DE DAVID: qué se mejoró, máx. 25 palabras -->
-              <p class="author-text" data-limit="25" data-label="What was improved"></p>
+              <!-- TEXTO RESTAURADO del intento anterior (rama archivo-intento-anterior): David confirma que lo escribió él, o lo reescribe -->
+              <p class="commentary author-text" data-limit="25" data-label="What was improved">Improvements: Interactive sector toggle, zero reference line, peak/contraction annotations, accessible colours, area fill — reducing chartjunk.</p>
             </figure>
           </div>
         </section>
 
         <!-- ============================== CC5 ============================== -->
         <section class="cc" id="cc5" aria-labelledby="cc5-title">
-          <h2 id="cc5-title">CC5: Accessing data</h2>
+          <h2 class="cc__heading" id="cc5-title"><span class="cc__code">CC5<span class="visually-hidden">:</span></span> <span class="cc__name">Accessing data</span></h2>
           <p class="cc__task">Scraper and API.</p>
-
           <div class="cc__part">
             <h3>API task</h3>
-            <!-- El gráfico debe pedir los datos a la API EN VIVO (no a un archivo del repo). -->
-            <figure class="figure">
-              <div id="cc5-api" class="chart" data-label="CC5 chart with a live API link"></div>
-            </figure>
-            <!-- Descripción funcional de la API (técnica). La URL completa debe ser idéntica a la de la spec. -->
+            <!-- PENDIENTE (PF-CC5-01): el gráfico debe pedir los datos a la API EN VIVO. La versión anterior (FRED) leía un archivo del repo y no se restauró. -->
+            <figure class="figure"><div id="cc5-api" class="chart" data-label="CC5 chart with a live API link"></div></figure>
             <dl class="api-spec">
-              <dt>API</dt>
-              <dd data-label="API name and provider"></dd>
-              <dt>Base URL</dt>
-              <dd><code data-label="Base URL"></code></dd>
-              <dt>Elements of the call</dt>
-              <dd data-label="Path elements and query parameters, one by one"></dd>
-              <dt>Response</dt>
-              <dd data-label="Format returned and how the chart reads it"></dd>
-              <dt>Full URL used in the chart</dt>
-              <dd><code data-label="Full URL"></code></dd>
+              <dt>API</dt><dd data-label="API name and provider"></dd>
+              <dt>Base URL</dt><dd><code data-label="Base URL"></code></dd>
+              <dt>Elements of the call</dt><dd data-label="Path elements and query parameters, one by one"></dd>
+              <dt>Response</dt><dd data-label="Format returned and how the chart reads it"></dd>
+              <dt>Full URL used in the chart</dt><dd><code data-label="Full URL"></code></dd>
             </dl>
           </div>
 
           <div class="cc__part">
             <h3>Scraper task</h3>
-            <p><a href="#" class="colab-link">Notebook (Google Colab, public)</a></p>
-            <figure class="figure">
-              <div id="cc5-scraper" class="chart" data-label="CC5 chart built from scraped tidy data"></div>
-            </figure>
-            <!-- TEXTO DE DAVID: qué hiciste (fuente, dificultades), máx. 25 palabras -->
-            <p class="author-text" data-limit="25" data-label="Comment on the scraper"></p>
+            <p><a class="notebook-link" href="https://colab.research.google.com/drive/1BwHQhPoo6QK80fienirXj476qkMzPbQg?usp=sharing">Google Colab notebook: Trading Economics scraper</a></p>
+            <!-- PENDIENTE (PF-CC5-04): en el JSON exportado, las columnas "unit" y "reference" tienen valores de otras columnas (máximos y mínimos históricos). Corregir el notebook y volver a exportar. -->
+            <figure class="figure"><div id="cc5-scraper" class="chart" data-label="CC5 chart built from scraped tidy data"></div></figure>
+            <!-- TEXTO RESTAURADO del intento anterior (rama archivo-intento-anterior): David confirma que lo escribió él, o lo reescribe -->
+            <p class="commentary author-text" data-limit="25" data-label="Comment on the scraper">Scraped Trading Economics macroeconomic table for Peru using Python requests and pandas; data pivoted to tidy format for Vega-Lite visualisation.</p>
           </div>
         </section>
 
         <!-- ============================== CC6 ============================== -->
         <section class="cc" id="cc6" aria-labelledby="cc6-title">
-          <h2 id="cc6-title">CC6: Loops</h2>
+          <h2 class="cc__heading" id="cc6-title"><span class="cc__code">CC6<span class="visually-hidden">:</span></span> <span class="cc__name">Loops</span></h2>
           <p class="cc__task">Build a dashboard.</p>
-          <!-- Seis series de tiempo descargadas con un loop como JSON (data/portfolio/cc6/), leídas como archivos raw.
-               Gráficos más pequeños que el resto; grilla 3x2 en escritorio. Embed con un loop en JS (2.º punto). -->
-          <p><a href="#" class="colab-link">Notebook with the download loop (Google Colab, public)</a></p>
+          <!-- Seis series de tiempo bajadas con un loop como JSON (data/portfolio/cc6/), leídas como archivos raw.
+               Gráficos más pequeños; grilla 3x2 en escritorio. Embed con un loop en JS (2.º punto). -->
+          <p><a class="notebook-link" href="#">Google Colab notebook: download loop</a></p>
           <div class="chart-grid chart-grid--six">
-            <div id="cc6-1" class="chart chart--small" data-label="CC6 series 1"></div>
-            <div id="cc6-2" class="chart chart--small" data-label="CC6 series 2"></div>
-            <div id="cc6-3" class="chart chart--small" data-label="CC6 series 3"></div>
-            <div id="cc6-4" class="chart chart--small" data-label="CC6 series 4"></div>
-            <div id="cc6-5" class="chart chart--small" data-label="CC6 series 5"></div>
-            <div id="cc6-6" class="chart chart--small" data-label="CC6 series 6"></div>
+            <div id="cc6-1" class="chart" data-label="CC6 series 1"></div>
+            <div id="cc6-2" class="chart" data-label="CC6 series 2"></div>
+            <div id="cc6-3" class="chart" data-label="CC6 series 3"></div>
+            <div id="cc6-4" class="chart" data-label="CC6 series 4"></div>
+            <div id="cc6-5" class="chart" data-label="CC6 series 5"></div>
+            <div id="cc6-6" class="chart" data-label="CC6 series 6"></div>
           </div>
         </section>
 
         <!-- ============================== CC7 ============================== -->
         <section class="cc" id="cc7" aria-labelledby="cc7-title">
-          <h2 id="cc7-title">CC7: Maps</h2>
+          <h2 class="cc__heading" id="cc7-title"><span class="cc__code">CC7<span class="visually-hidden">:</span></span> <span class="cc__name">Maps</span></h2>
           <p class="cc__task">Base maps and choropleths.</p>
           <!-- Un mapa de Escocia y uno de Gales; uno de coordenadas y otro coroplético. -->
           <div class="chart-grid chart-grid--two">
@@ -214,16 +194,12 @@
 
         <!-- ============================== CC8 ============================== -->
         <section class="cc" id="cc8" aria-labelledby="cc8-title">
-          <h2 id="cc8-title">CC8: Big Data</h2>
+          <h2 class="cc__heading" id="cc8-title"><span class="cc__code">CC8<span class="visually-hidden">:</span></span> <span class="cc__name">Big Data</span></h2>
           <p class="cc__task">Extracting a story from millions of prices.</p>
           <!-- Dos gráficos con LRPD o AutoCPI, con datos reducidos antes de graficar. -->
           <div class="chart-grid chart-grid--two">
-            <figure class="figure">
-              <div id="cc8-1" class="chart" data-label="CC8 chart 1"></div>
-            </figure>
-            <figure class="figure">
-              <div id="cc8-2" class="chart" data-label="CC8 chart 2"></div>
-            </figure>
+            <figure class="figure"><div id="cc8-1" class="chart" data-label="CC8 chart 1"></div></figure>
+            <figure class="figure"><div id="cc8-2" class="chart" data-label="CC8 chart 2"></div></figure>
           </div>
           <!-- TEXTO DE DAVID: qué hiciste, máx. 50 palabras -->
           <p class="author-text" data-limit="50" data-label="What was done"></p>
@@ -231,39 +207,29 @@
 
         <!-- ============================== CC9 ============================== -->
         <section class="cc" id="cc9" aria-labelledby="cc9-title">
-          <h2 id="cc9-title">CC9: Interactive charts</h2>
+          <h2 class="cc__heading" id="cc9-title"><span class="cc__code">CC9<span class="visually-hidden">:</span></span> <span class="cc__name">Interactive charts</span></h2>
           <p class="cc__task">Two interactive charts.</p>
           <!-- Slider, desplegable, leyenda clicable u otra interactividad. Tooltip y selección simple de color NO cuentan. -->
           <div class="chart-grid chart-grid--two">
-            <figure class="figure">
-              <div id="cc9-1" class="chart" data-label="CC9 interactive chart 1"></div>
-            </figure>
-            <figure class="figure">
-              <div id="cc9-2" class="chart" data-label="CC9 interactive chart 2"></div>
-            </figure>
+            <figure class="figure"><div id="cc9-1" class="chart" data-label="CC9 interactive chart 1"></div></figure>
+            <figure class="figure"><div id="cc9-2" class="chart" data-label="CC9 interactive chart 2"></div></figure>
           </div>
         </section>
 
         <!-- ============================== CC10 ============================== -->
         <section class="cc" id="cc10" aria-labelledby="cc10-title">
-          <h2 id="cc10-title">CC10: Advanced analysis and machine learning</h2>
-
+          <h2 class="cc__heading" id="cc10-title"><span class="cc__code">CC10<span class="visually-hidden">:</span></span> <span class="cc__name">Advanced analysis and machine learning</span></h2>
           <div class="cc__part">
             <h3>Advanced analytics chart</h3>
             <!-- Bubble, distribución, detrended/regresión, shock, DiD o heat map. -->
-            <figure class="figure">
-              <div id="cc10-advanced" class="chart" data-label="CC10 advanced analytics chart"></div>
-            </figure>
+            <figure class="figure"><div id="cc10-advanced" class="chart" data-label="CC10 advanced analytics chart"></div></figure>
           </div>
-
           <div class="cc__part">
             <h3>Machine learning</h3>
             <!-- TEXTO DE DAVID: hipótesis, máx. 25 palabras -->
             <p class="author-text" data-limit="25" data-label="Hypothesis"></p>
-            <p><a href="#" class="colab-link">Notebook (Google Colab, read access)</a></p>
-            <figure class="figure">
-              <div id="cc10-ml" class="chart" data-label="CC10 machine learning chart"></div>
-            </figure>
+            <p><a class="notebook-link" href="#">Google Colab notebook: machine learning</a></p>
+            <figure class="figure"><div id="cc10-ml" class="chart" data-label="CC10 machine learning chart"></div></figure>
             <!-- TEXTO DE DAVID: qué encontraste, máx. 25 palabras -->
             <p class="author-text" data-limit="25" data-label="Finding"></p>
           </div>
@@ -274,7 +240,8 @@
   </main>
 
   <footer class="site-footer">
-    <div class="site-footer__inner">
+    <div class="weave" aria-hidden="true"></div>
+    <div class="wrap">
       <p>PP434 Automated Data Visualisation for Policymaking, London School of Economics.
         Code and data: <a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io">GitHub repository</a>.</p>
       <!-- TEXTO DE DAVID: declaración de uso de IA -->
