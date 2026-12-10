@@ -5,7 +5,7 @@ Live site: https://dvegasdelcastillo.github.io
 
 | Page | File | Graded |
 |---|---|---|
-| Home | `index.html` | No |
+| Home (personal site: about, research, contact) | `index.html` | No |
 | Portfolio (CC1–CC10) | `portfolio.html` | Yes, 20% |
 | Project | `project.html` | Yes, 80% |
 
@@ -16,6 +16,7 @@ Live site: https://dvegasdelcastillo.github.io
 ```
 index.html  portfolio.html  project.html
 CSS/styles.css            one stylesheet for all pages
+js/theme.js               dark (default) / light theme switch
 js/charts.js              shared vegaEmbed helper and chart theme
 js/portfolio.js           list of portfolio charts (CC1–CC10)
 js/cc4-improved.js        CC4 improved chart with sector buttons
@@ -33,6 +34,10 @@ scripts/                  fetch_*.py download scripts
 docs/codebook.md          variables, units, sources and transformations
 docs/portafolio_CC_2025.md  task requirements and checklists (working document)
 ```
+
+## Profile photo
+
+Save the photo as `assets/images/david-vegas.jpg` (square, at least 600x600 px, under 200 KB). Until the file exists, the home page shows the initials.
 
 ## Run the site locally
 

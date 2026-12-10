@@ -43,7 +43,9 @@
           "axis": {
             "title": "",
             "format": "d",
-            "grid": false
+            "grid": false,
+            "labelOverlap": true,
+            "tickCount": 8
           }
         },
         "y": {
