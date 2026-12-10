@@ -792,7 +792,6 @@ const spec_cc5_scraper = {
   }
 };
 
-
 // ============================================================
 // EMBED ALL CHARTS
 // ============================================================
@@ -812,6 +811,5 @@ vegaEmbed('#viz-cc3-1', spec_cc3_1, embedOpts);
 vegaEmbed('#viz-cc3-2', spec_cc3_2, embedOpts);
 vegaEmbed('#viz-cc4-1', spec_cc4_1, embedOpts);
 vegaEmbed('#viz-cc4-2', spec_cc4_2, embedOpts);
-
-vegaEmbed('#viz-cc5-api',     spec_cc5_api,     embedOpts);
-vegaEmbed('#viz-cc5-scraper', spec_cc5_scraper, embedOpts);
+vegaEmbed('#viz-cc5-api',     spec_cc5_api,     {renderer: "svg", actions: false});
+vegaEmbed('#viz-cc5-scraper', spec_cc5_scraper, {renderer: "svg", actions: false});
