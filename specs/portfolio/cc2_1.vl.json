@@ -26,7 +26,7 @@
       "mark": { "type": "line", "color": "#f4134d", "strokeWidth": 2 },
       "encoding": {
         "x": { "field": "date", "type": "temporal", "axis": { "title": null, "grid": false } },
-        "y": { "field": "value", "type": "quantitative", "axis": { "title": null, "grid": true } },
+        "y": { "field": "value", "type": "quantitative", "axis": { "title": "Inflation (%)", "grid": true } },
         "tooltip": [
           { "field": "date", "type": "temporal", "title": "Date", "format": "%b %Y" },
           { "field": "value", "type": "quantitative", "title": "Month-to-month change (%)", "format": ".2f" }
