@@ -1,9 +1,9 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "Egypt Inflation (CPI)",
+    "text": "Egypt inflation (CPI)",
     "subtitle": [
-      "%",
+      "Year-to-year change, %",
       "Source: CAPMAS via ECO API"
     ],
     "anchor": "start",
@@ -11,7 +11,7 @@
     "subtitleFontSize": 11
   },
   "width": "container",
-  "height": 280,
+  "height": 280, 
   "data": {
     "url": "https://api.economicsobservatory.com/egy/infl?vega"
   },

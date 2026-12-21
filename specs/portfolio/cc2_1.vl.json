@@ -2,7 +2,10 @@
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
     "text": "Indonesia inflation (CPI)",
-    "subtitle": ["Month-to-month change, %", "Source: BPS through ECO API"],
+    "subtitle": [
+      "Month-to-month change, %", 
+      "Source: BPS through ECO API"
+    ],
     "anchor": "start",
     "fontSize": 15,
     "subtitleFontSize": 11
