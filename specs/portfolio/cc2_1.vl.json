@@ -19,17 +19,53 @@
   },
   "layer": [
     {
-      "mark": { "type": "rule", "color": "#9aa3b2", "strokeDash": [4, 4] },
-      "encoding": { "y": { "datum": 0 } }
+      "mark": { 
+        "type": "rule", 
+        "color": "#9aa3b2", 
+        "strokeDash": [4, 4] 
+      },
+      "encoding": { 
+        "y": { 
+          "datum": 0 
+          } 
+        }
     },
     {
-      "mark": { "type": "line", "color": "#f4134d", "strokeWidth": 2 },
+      "mark": { 
+        "type": "line", 
+        "color": "#f4134d", 
+        "strokeWidth": 2 
+      },
       "encoding": {
-        "x": { "field": "date", "type": "temporal", "axis": { "title": null, "grid": false } },
-        "y": { "field": "value", "type": "quantitative", "axis": { "title": "Inflation (%)", "grid": true } },
+        "x": { 
+          "field": "date", 
+          "type": "temporal", 
+          "axis": { 
+            "title": null, 
+            "grid": false 
+            } 
+          },
+        "y": { 
+          "field": "value", 
+          "type": "quantitative", 
+          "axis": { 
+            "title": "Inflation (%)", 
+            "grid": true 
+            } 
+          },
         "tooltip": [
-          { "field": "date", "type": "temporal", "title": "Date", "format": "%b %Y" },
-          { "field": "value", "type": "quantitative", "title": "Month-to-month change (%)", "format": ".2f" }
+          { 
+            "field": "date", 
+            "type": "temporal", 
+            "title": "Date", 
+            "format": "%b %Y" 
+          },
+          { 
+            "field": "value", 
+            "type": "quantitative", 
+            "title": "Month-to-month change (%)", 
+            "format": ".2f" 
+          }
         ]
       }
     }
