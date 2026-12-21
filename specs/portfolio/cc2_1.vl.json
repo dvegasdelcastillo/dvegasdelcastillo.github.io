@@ -1,105 +1,34 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "Great Britain Inflation (CPI)",
-    "subtitle": [
-      "All items, %",
-      "Source: ONS via ECO API"
-    ],
+    "text": "Indonesia inflation (CPI)",
+    "subtitle": ["Month-to-month change, %", "Source: BPS through ECO API"],
     "anchor": "start",
     "fontSize": 15,
     "subtitleFontSize": 11
   },
   "width": "container",
   "height": 280,
-  "background": "#f5f5f5",
-  "view": {
-    "fill": "#e8eaff",
-    "strokeOpacity": 0
-  },
+  "autosize": { "type": "fit", "contains": "padding" },
   "data": {
-    "url": "https://api.economicsobservatory.com/gbr/infl?vega"
+    "url": "https://api.economicsobservatory.com/idn/infl?vega",
+    "format": { "type": "json" }
   },
   "layer": [
     {
-      "mark": {
-        "type": "bar",
-        "color": "#5a65cf",
-        "opacity": 0.8
-      },
-      "encoding": {
-        "x": {
-          "field": "date",
-          "type": "temporal",
-          "axis": {
-            "title": "",
-            "grid": false
-          }
-        },
-        "y": {
-          "field": "value",
-          "type": "quantitative",
-          "axis": {
-            "title": "Inflation (%)"
-          }
-        }
-      }
+      "mark": { "type": "rule", "color": "#9aa3b2", "strokeDash": [4, 4] },
+      "encoding": { "y": { "datum": 0 } }
     },
     {
-      "mark": {
-        "type": "circle",
-        "size": 70,
-        "color": "#E6224B"
-      },
-      "params": [
-        {
-          "name": "hover",
-          "select": {
-            "type": "point",
-            "on": "mousemove",
-            "fields": [
-              "date"
-            ],
-            "nearest": true
-          }
-        }
-      ],
+      "mark": { "type": "line", "color": "#f4134d", "strokeWidth": 2 },
       "encoding": {
-        "x": {
-          "field": "date",
-          "type": "temporal"
-        },
-        "y": {
-          "field": "value",
-          "type": "quantitative"
-        },
-        "opacity": {
-          "condition": {
-            "param": "hover",
-            "empty": false,
-            "value": 1
-          },
-          "value": 0
-        },
+        "x": { "field": "date", "type": "temporal", "axis": { "title": null, "grid": false } },
+        "y": { "field": "value", "type": "quantitative", "axis": { "title": null, "grid": true } },
         "tooltip": [
-          {
-            "field": "date",
-            "type": "temporal",
-            "title": "Date",
-            "format": "%B %Y"
-          },
-          {
-            "field": "value",
-            "type": "quantitative",
-            "title": "Inflation (%)",
-            "format": ".2f"
-          }
+          { "field": "date", "type": "temporal", "title": "Date", "format": "%b %Y" },
+          { "field": "value", "type": "quantitative", "title": "Month-to-month change (%)", "format": ".2f" }
         ]
       }
     }
-  ],
-  "autosize": {
-    "type": "fit",
-    "contains": "padding"
-  }
+  ]
 }
