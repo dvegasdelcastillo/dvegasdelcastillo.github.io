@@ -6,8 +6,8 @@
       "by Country (2006–2024)"
     ],
     "subtitle": [
-      "Bars (blue) = GDP Growth (%)",
-      "Line (red) = Education Spending (% GDP)",
+      "Latin America: Brazil, Chile, Colombia",
+      "Europe: Finland, Germany, Portugal, UK",
       "Source: World Bank WDI"
     ],
     "anchor": "start",
@@ -17,7 +17,11 @@
   "data": {
     "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc3/educ_GDPg_06-24.csv",
     "format": {
-      "type": "csv"
+      "type": "csv",
+      "parse": {
+        "spending": "number",
+        "gdp_growth": "number"
+      }
     }
   },
   "transform": [
@@ -37,178 +41,462 @@
       }
     },
     {
-      "calculate": "toNumber(datum.spending)",
-      "as": "spending_n"
-    },
-    {
-      "calculate": "toNumber(datum.gdp_growth)",
-      "as": "growth_n"
-    },
-    {
       "calculate": "toNumber(datum.año)",
       "as": "year_n"
+    },
+    {
+      "calculate": "datum.countryname === 'Peru' ? 'Peru' : indexof(['Brazil', 'Chile', 'Colombia'], datum.countryname) >= 0 ? 'Other Latin America' : 'Europe'",
+      "as": "group"
     }
   ],
-  "facet": {
-    "field": "countryname",
-    "type": "nominal",
-    "title": null,
-    "sort": [
-      "Peru",
-      "Chile",
-      "Colombia",
-      "Brazil",
-      "United Kingdom",
-      "Germany",
-      "Finland",
-      "Portugal"
-    ],
-    "header": {
-      "labelFontSize": 12,
-      "labelFontWeight": "bold",
-      "labelAnchor": "start",
-      "labelColor": "#333"
-    }
-  },
-  "columns": 2,
-  "spec": {
-    "width": 120,
-    "height": 120,
-    "layer": [
-      {
-        "mark": {
-          "type": "rule",
-          "color": "#ddd",
-          "strokeWidth": 1
-        },
-        "encoding": {
-          "y": {
-            "datum": 0
-          }
-        }
+  "spacing": 18,
+  "vconcat": [
+    {
+      "title": {
+        "text": "Public education spending (% of GDP)",
+        "anchor": "start",
+        "frame": "group",
+        "fontSize": 12,
+        "fontWeight": "bold"
       },
-      {
-        "mark": {
-          "type": "bar",
-          "opacity": 0.55,
-          "color": "#179FDB"
-        },
-        "encoding": {
-          "x": {
-            "field": "year_n",
-            "type": "ordinal",
-            "axis": {
-              "title": null,
-              "labelAngle": -45,
-              "labelFontSize": 9,
-              "values": [
-                2006,
-                2008,
-                2010,
-                2012,
-                2014,
-                2016,
-                2018,
-                2020,
-                2022,
-                2024
-              ]
-            }
-          },
-          "y": {
-            "field": "growth_n",
-            "type": "quantitative",
-            "scale": {
-              "domain": [
-                -12,
-                15
-              ]
-            },
-            "axis": {
-              "title": null,
-              "labelFontSize": 9,
-              "tickCount": 5,
-              "grid": false
-            }
-          },
-          "tooltip": [
-            {
-              "field": "countryname",
-              "title": "Country"
-            },
-            {
-              "field": "year_n",
-              "title": "Year"
-            },
-            {
-              "field": "growth_n",
-              "format": ".1f",
-              "title": "GDP Growth (%)"
-            }
-          ]
+      "width": 270,
+      "height": 150,
+      "transform": [
+        {
+          "filter": "isValid(datum.spending)"
         }
-      },
-      {
-        "mark": {
-          "type": "line",
-          "color": "#E6224B",
-          "strokeWidth": 2,
-          "point": {
-            "color": "#E6224B",
-            "size": 18
+      ],
+      "layer": [
+        {
+          "transform": [
+            {
+              "filter": "!(datum.countryname === 'Peru')"
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "strokeWidth": 1.3,
+            "opacity": 0.55,
+            "point": {
+              "filled": true,
+              "size": 14
+            }
+          },
+          "encoding": {
+            "x": {
+              "field": "year_n",
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  2006,
+                  2024
+                ],
+                "nice": false
+              },
+              "axis": {
+                "title": null,
+                "format": "d",
+                "grid": false,
+                "values": [
+                  2006,
+                  2010,
+                  2014,
+                  2018,
+                  2022
+                ]
+              }
+            },
+            "y": {
+              "field": "spending",
+              "type": "quantitative",
+              "title": null,
+              "scale": {
+                "domain": [
+                  0,
+                  8
+                ],
+                "nice": false
+              },
+              "axis": {
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "color": {
+              "field": "group",
+              "type": "nominal",
+              "title": null,
+              "scale": {
+                "domain": [
+                  "Peru",
+                  "Other Latin America",
+                  "Europe"
+                ],
+                "range": [
+                  "#b0123a",
+                  "#2a3180",
+                  "#e69f00"
+                ]
+              },
+              "legend": {
+                "orient": "top",
+                "symbolType": "circle",
+                "symbolSize": 90,
+                "symbolOpacity": 1
+              }
+            },
+            "detail": {
+              "field": "countryname"
+            },
+            "tooltip": [
+              {
+                "field": "countryname",
+                "title": "Country"
+              },
+              {
+                "field": "year_n",
+                "type": "quantitative",
+                "format": "d",
+                "title": "Year"
+              },
+              {
+                "field": "spending",
+                "type": "quantitative",
+                "format": ".1f",
+                "title": "Education spending (% GDP)"
+              }
+            ]
           }
         },
-        "transform": [
-          {
-            "filter": "datum.spending_n > 0"
-          }
-        ],
-        "encoding": {
-          "x": {
-            "field": "year_n",
-            "type": "ordinal"
-          },
-          "y": {
-            "field": "spending_n",
-            "type": "quantitative",
-            "scale": {
-              "domain": [
-                -12,
-                15
-              ]
+        {
+          "transform": [
+            {
+              "filter": "datum.countryname === 'Peru'"
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "strokeWidth": 2.8,
+            "point": {
+              "filled": true,
+              "size": 26
             }
           },
-          "tooltip": [
-            {
-              "field": "countryname",
-              "title": "Country"
-            },
-            {
+          "encoding": {
+            "x": {
               "field": "year_n",
-              "title": "Year"
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  2006,
+                  2024
+                ],
+                "nice": false
+              },
+              "axis": {
+                "title": null,
+                "format": "d",
+                "grid": false,
+                "values": [
+                  2006,
+                  2010,
+                  2014,
+                  2018,
+                  2022
+                ]
+              }
             },
-            {
-              "field": "spending_n",
-              "format": ".1f",
-              "title": "Spending (% GDP)"
-            }
-          ]
+            "y": {
+              "field": "spending",
+              "type": "quantitative",
+              "title": null,
+              "scale": {
+                "domain": [
+                  0,
+                  8
+                ],
+                "nice": false
+              },
+              "axis": {
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "color": {
+              "field": "group",
+              "type": "nominal",
+              "title": null,
+              "scale": {
+                "domain": [
+                  "Peru",
+                  "Other Latin America",
+                  "Europe"
+                ],
+                "range": [
+                  "#b0123a",
+                  "#2a3180",
+                  "#e69f00"
+                ]
+              },
+              "legend": {
+                "orient": "top",
+                "symbolType": "circle",
+                "symbolSize": 90,
+                "symbolOpacity": 1
+              }
+            },
+            "tooltip": [
+              {
+                "field": "countryname",
+                "title": "Country"
+              },
+              {
+                "field": "year_n",
+                "type": "quantitative",
+                "format": "d",
+                "title": "Year"
+              },
+              {
+                "field": "spending",
+                "type": "quantitative",
+                "format": ".1f",
+                "title": "Education spending (% GDP)"
+              }
+            ]
+          }
         }
-      }
-    ]
-  },
-  "resolve": {
-    "axis": {
-      "x": "independent"
-    }
-  },
-  "config": {
-    "view": {
-      "stroke": "#eee"
+      ]
     },
-    "concat": {
-      "spacing": 20
+    {
+      "title": {
+        "text": "GDP growth (annual %)",
+        "anchor": "start",
+        "frame": "group",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "width": 270,
+      "height": 150,
+      "transform": [
+        {
+          "filter": "isValid(datum.gdp_growth)"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#9aa3b2",
+            "strokeDash": [
+              4,
+              4
+            ]
+          },
+          "encoding": {
+            "y": {
+              "datum": 0
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "!(datum.countryname === 'Peru')"
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "strokeWidth": 1.3,
+            "opacity": 0.55,
+            "point": {
+              "filled": true,
+              "size": 14
+            }
+          },
+          "encoding": {
+            "x": {
+              "field": "year_n",
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  2006,
+                  2024
+                ],
+                "nice": false
+              },
+              "axis": {
+                "title": null,
+                "format": "d",
+                "grid": false,
+                "values": [
+                  2006,
+                  2010,
+                  2014,
+                  2018,
+                  2022
+                ]
+              }
+            },
+            "y": {
+              "field": "gdp_growth",
+              "type": "quantitative",
+              "title": null,
+              "scale": {
+                "domain": [
+                  -12,
+                  15
+                ],
+                "nice": false
+              },
+              "axis": {
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "color": {
+              "field": "group",
+              "type": "nominal",
+              "title": null,
+              "scale": {
+                "domain": [
+                  "Peru",
+                  "Other Latin America",
+                  "Europe"
+                ],
+                "range": [
+                  "#b0123a",
+                  "#2a3180",
+                  "#e69f00"
+                ]
+              },
+              "legend": {
+                "orient": "top",
+                "symbolType": "circle",
+                "symbolSize": 90,
+                "symbolOpacity": 1
+              }
+            },
+            "detail": {
+              "field": "countryname"
+            },
+            "tooltip": [
+              {
+                "field": "countryname",
+                "title": "Country"
+              },
+              {
+                "field": "year_n",
+                "type": "quantitative",
+                "format": "d",
+                "title": "Year"
+              },
+              {
+                "field": "gdp_growth",
+                "type": "quantitative",
+                "format": ".1f",
+                "title": "GDP growth (%)"
+              }
+            ]
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.countryname === 'Peru'"
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "strokeWidth": 2.8,
+            "point": {
+              "filled": true,
+              "size": 26
+            }
+          },
+          "encoding": {
+            "x": {
+              "field": "year_n",
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  2006,
+                  2024
+                ],
+                "nice": false
+              },
+              "axis": {
+                "title": null,
+                "format": "d",
+                "grid": false,
+                "values": [
+                  2006,
+                  2010,
+                  2014,
+                  2018,
+                  2022
+                ]
+              }
+            },
+            "y": {
+              "field": "gdp_growth",
+              "type": "quantitative",
+              "title": null,
+              "scale": {
+                "domain": [
+                  -12,
+                  15
+                ],
+                "nice": false
+              },
+              "axis": {
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "color": {
+              "field": "group",
+              "type": "nominal",
+              "title": null,
+              "scale": {
+                "domain": [
+                  "Peru",
+                  "Other Latin America",
+                  "Europe"
+                ],
+                "range": [
+                  "#b0123a",
+                  "#2a3180",
+                  "#e69f00"
+                ]
+              },
+              "legend": {
+                "orient": "top",
+                "symbolType": "circle",
+                "symbolSize": 90,
+                "symbolOpacity": 1
+              }
+            },
+            "tooltip": [
+              {
+                "field": "countryname",
+                "title": "Country"
+              },
+              {
+                "field": "year_n",
+                "type": "quantitative",
+                "format": "d",
+                "title": "Year"
+              },
+              {
+                "field": "gdp_growth",
+                "type": "quantitative",
+                "format": ".1f",
+                "title": "GDP growth (%)"
+              }
+            ]
+          }
+        }
+      ]
     }
-  },
-  "spacing": 14
+  ]
 }

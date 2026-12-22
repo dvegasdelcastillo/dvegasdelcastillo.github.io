@@ -6,7 +6,8 @@
       "(2006–2024 average)"
     ],
     "subtitle": [
-      "Selected countries",
+      "10 countries; dashed line = linear fit",
+      "Averages use the years with data",
       "Source: World Bank WDI"
     ],
     "anchor": "start",
@@ -14,131 +15,42 @@
     "subtitleFontSize": 11
   },
   "width": "container",
-  "height": 460,
+  "height": 520,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
   "data": {
     "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc3/educ_GDPg_mean06-24.csv",
     "format": {
-      "type": "csv"
+      "type": "csv",
+      "parse": {
+        "spending": "number",
+        "gdp_growth": "number"
+      }
     }
   },
+  "transform": [
+    {
+      "filter": "datum.region !== 'Multi-Country'"
+    },
+    {
+      "calculate": "datum.countryname === 'Korea, Rep.' ? 'Korea' : datum.countryname === 'United Kingdom' ? 'UK' : datum.countryname",
+      "as": "label"
+    },
+    {
+      "calculate": "datum.region === 'Latam' ? 'Latin America' : datum.region",
+      "as": "group"
+    }
+  ],
   "layer": [
     {
-      "mark": {
-        "type": "point",
-        "filled": true,
-        "size": 140,
-        "opacity": 0.85
-      },
-      "encoding": {
-        "x": {
-          "field": "spending",
-          "type": "quantitative",
-          "title": "Public Education Spending (% of GDP)",
-          "scale": {
-            "domain": [
-              2,
-              8
-            ]
-          },
-          "axis": {
-            "grid": false
-          }
-        },
-        "y": {
-          "field": "gdp_growth",
-          "type": "quantitative",
-          "title": "Avg. GDP Growth % (2006–2024)",
-          "scale": {
-            "domain": [
-              0,
-              5
-            ]
-          }
-        },
-        "color": {
-          "field": "region",
-          "type": "nominal",
-          "title": "Region"
-        },
-        "tooltip": [
-          {
-            "field": "countryname",
-            "title": "Country"
-          },
-          {
-            "field": "spending",
-            "format": ".1f",
-            "title": "Education Spending (% GDP)"
-          },
-          {
-            "field": "gdp_growth",
-            "format": ".1f",
-            "title": "Avg GDP Growth (%)"
-          },
-          {
-            "field": "region",
-            "title": "Region"
-          }
-        ]
-      }
-    },
-    {
-      "mark": {
-        "type": "text",
-        "dy": -14,
-        "fontSize": 8,
-        "color": "#444",
-        "fontWeight": "normal"
-      },
       "transform": [
         {
-          "calculate": "split(datum.countryname, ' ')[0]",
-          "as": "label_line1"
+          "regression": "gdp_growth",
+          "on": "spending"
         }
       ],
-      "encoding": {
-        "x": {
-          "field": "spending",
-          "type": "quantitative"
-        },
-        "y": {
-          "field": "gdp_growth",
-          "type": "quantitative"
-        },
-        "text": {
-          "field": "label_line1"
-        }
-      }
-    },
-    {
-      "mark": {
-        "type": "text",
-        "dy": -5,
-        "fontSize": 8,
-        "color": "#444",
-        "fontWeight": "normal"
-      },
-      "transform": [
-        {
-          "calculate": "length(split(datum.countryname, ' ')) > 1 ? split(datum.countryname, ' ')[1] : ''",
-          "as": "label_line2"
-        }
-      ],
-      "encoding": {
-        "x": {
-          "field": "spending",
-          "type": "quantitative"
-        },
-        "y": {
-          "field": "gdp_growth",
-          "type": "quantitative"
-        },
-        "text": {
-          "field": "label_line2"
-        }
-      }
-    },
-    {
       "mark": {
         "type": "line",
         "color": "#999",
@@ -148,12 +60,6 @@
         ],
         "strokeWidth": 1.5
       },
-      "transform": [
-        {
-          "regression": "gdp_growth",
-          "on": "spending"
-        }
-      ],
       "encoding": {
         "x": {
           "field": "spending",
@@ -164,10 +70,216 @@
           "type": "quantitative"
         }
       }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 110,
+        "opacity": 0.9
+      },
+      "encoding": {
+        "x": {
+          "field": "spending",
+          "type": "quantitative",
+          "title": "Public education spending (% of GDP)",
+          "scale": {
+            "domain": [
+              3,
+              7
+            ]
+          },
+          "axis": {
+            "grid": false,
+            "tickCount": 5
+          }
+        },
+        "y": {
+          "field": "gdp_growth",
+          "type": "quantitative",
+          "title": "Average GDP growth (%)",
+          "scale": {
+            "domain": [
+              0,
+              5
+            ]
+          },
+          "axis": {
+            "tickCount": 5,
+            "format": "d"
+          }
+        },
+        "color": {
+          "field": "group",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Latin America",
+              "Europe",
+              "Asia"
+            ],
+            "range": [
+              "#2a3180",
+              "#e69f00",
+              "#56b4e9"
+            ]
+          },
+          "legend": {
+            "orient": "top"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "label",
+            "title": "Country"
+          },
+          {
+            "field": "spending",
+            "type": "quantitative",
+            "format": ".1f",
+            "title": "Education spending (% GDP)"
+          },
+          {
+            "field": "gdp_growth",
+            "type": "quantitative",
+            "format": ".1f",
+            "title": "Average GDP growth (%)"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "field": "label",
+            "oneOf": [
+              "Peru",
+              "Colombia",
+              "Brazil",
+              "Finland"
+            ]
+          }
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "color": "#444",
+        "dy": -12
+      },
+      "encoding": {
+        "x": {
+          "field": "spending",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "gdp_growth",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "field": "label",
+            "oneOf": [
+              "Korea",
+              "UK"
+            ]
+          }
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "color": "#444",
+        "align": "left",
+        "dx": 9
+      },
+      "encoding": {
+        "x": {
+          "field": "spending",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "gdp_growth",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "field": "label",
+            "oneOf": [
+              "Chile",
+              "Mexico",
+              "Germany"
+            ]
+          }
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "color": "#444",
+        "align": "right",
+        "dx": -9
+      },
+      "encoding": {
+        "x": {
+          "field": "spending",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "gdp_growth",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "field": "label",
+            "oneOf": [
+              "Portugal"
+            ]
+          }
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "color": "#444",
+        "dy": 14
+      },
+      "encoding": {
+        "x": {
+          "field": "spending",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "gdp_growth",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        }
+      }
     }
-  ],
-  "autosize": {
-    "type": "fit",
-    "contains": "padding"
-  }
+  ]
 }

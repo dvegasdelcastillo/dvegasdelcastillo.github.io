@@ -37,14 +37,32 @@ async function embedChart(target, spec) {
     return;
   }
   try {
-    await vegaEmbed(el, spec, EMBED_OPTIONS);
+    const result = await vegaEmbed(el, spec, EMBED_OPTIONS);
     el.classList.add("is-rendered");
+    if (result.spec.vconcat) fitStackedChart(el, result.view);
   } catch (err) {
     el.classList.add("has-error");
     const where = typeof spec === "string" ? spec : "inline spec";
     el.textContent = `Chart could not be loaded (${where}). Open the browser console for details.`;
     console.error(`[charts] ${target} — ${where}`, err);
   }
+}
+
+/**
+ * Make stacked charts (vconcat, e.g. CC3 chart 2) follow the container width.
+ * Vega-Lite does not support width "container" for them, so the shared panel
+ * width is set here from the space available, also when the window changes size.
+ */
+function fitStackedChart(el, view) {
+  // Axis labels and padding: what the chart needs besides the panels
+  const margins = el.querySelector("svg.marks").getBoundingClientRect().width - view.width();
+  const resize = () => {
+    const css = getComputedStyle(el);
+    const available = el.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight);
+    view.width(Math.max(120, available - margins)).runAsync();
+  };
+  resize();
+  new ResizeObserver(resize).observe(el);
 }
 
 /**
