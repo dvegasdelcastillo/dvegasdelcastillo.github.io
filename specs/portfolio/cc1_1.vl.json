@@ -1,79 +1,78 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Line chart of UK gross domestic product at current prices, 1985 to 2024. It rises from 414 billion pounds in 1985 to 2,884 billion in 2024, with falls in 2009 and 2020.",
+  "description": "Line chart of UK gross domestic product at current prices, quarterly and seasonally adjusted, from the first quarter of 1955 to the latest quarter published. It rises from 4.6 billion pounds to about 800 billion in 2026, with falls in early 2009 and a sharp drop in the second quarter of 2020.",
   "padding": 5,
   "width": "container",
   "height": 295,
   "title": {
     "text": [
       "UK Gross Domestic Product (GDP)",
-      "1985–2024"
+      "From Q1 1955 to the latest quarter"
     ],
     "subtitle": [
-      "Annual GDP in current market prices (£ Billions)"
+      "Quarterly GDP in current market prices, seasonally adjusted (£ billions)",
+      "Source: ONS via, FRED API"
     ],
     "anchor": "start",
     "fontSize": 15,
     "subtitleFontSize": 11
   },
   "data": {
-    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc1/uk-gdp-1985-2024.csv",
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc1/uk-gdp-quarterly.csv",
     "format": {
-      "type": "csv"
+      "type": "csv",
+      "parse": { "observation_date": "date:'%Y-%m-%d'", "UKNGDP": "number" }
+    }
+  },
+  "transform": [
+    { "calculate": "datum.UKNGDP / 1000", "as": "gdp_bn" },
+    { "calculate": "'Q' + quarter(datum.observation_date) + ' ' + year(datum.observation_date)", "as": "quarter_label" },
+    {
+      "window": [{ "op": "lag", "field": "gdp_bn", "as": "gdp_prev" }],
+      "sort": [{ "field": "observation_date", "order": "ascending" }]
+    },
+    { "calculate": "isValid(datum.gdp_prev) ? (datum.gdp_bn / datum.gdp_prev - 1) * 100 : null", "as": "growth_qoq" }
+  ],
+  "encoding": {
+    "x": {
+      "field": "observation_date",
+      "type": "temporal",
+      "axis": {
+        "title": "",
+        "format": "%Y",
+        "grid": false,
+        "labelOverlap": true,
+        "labelSeparation": 8,
+        "tickCount": 8
+      }
     }
   },
   "layer": [
     {
-      "mark": {
-        "type": "line",
-        "color": "#179FDB",
-        "point": true
-      },
+      "mark": { "type": "line", "color": "#179FDB", "strokeWidth": 2 },
       "encoding": {
-        "x": {
-          "field": "Year",
-          "type": "quantitative",
-          "scale": {
-            "domain": [
-              1985,
-              2025
-            ],
-            "nice": false
-          },
-          "axis": {
-            "title": "",
-            "format": "d",
-            "grid": false,
-            "labelOverlap": true,
-            "labelSeparation": 8,
-            "tickCount": 8
-          }
-        },
         "y": {
-          "field": "GDP_Billions_GBP",
+          "field": "gdp_bn",
           "type": "quantitative",
-          "axis": {
-            "title": "GDP (£ Billions)"
-          }
-        },
+          "axis": { "title": "GDP (£ billions)" }
+        }
+      }
+    },
+    {
+      "params": [
+        {
+          "name": "hover",
+          "select": { "type": "point", "encodings": ["x"], "on": "pointerover", "nearest": true, "clear": "pointerout" }
+        }
+      ],
+      "mark": { "type": "point", "color": "#179FDB", "filled": true, "size": 60 },
+      "encoding": {
+        "y": { "field": "gdp_bn", "type": "quantitative" },
+        "opacity": { "condition": { "param": "hover", "empty": false, "value": 1 }, "value": 0 },
         "tooltip": [
-          {
-            "field": "Year",
-            "type": "quantitative",
-            "title": "Year"
-          },
-          {
-            "field": "GDP_Billions_GBP",
-            "type": "quantitative",
-            "format": ".1f",
-            "title": "GDP (£B)"
-          },
-          {
-            "field": "GDP_Growth_Pct",
-            "type": "quantitative",
-            "format": ".2f",
-            "title": "Growth %"
-          }
+          { "field": "quarter_label", "type": "nominal", "title": "Quarter" },
+          { "field": "gdp_bn", "type": "quantitative", "format": ",.1f", "title": "GDP (£ bn)" },
+          { "field": "growth_qoq", "type": "quantitative", "format": "+.2f", "title": "Growth vs previous quarter (%)" }
         ]
       }
     }

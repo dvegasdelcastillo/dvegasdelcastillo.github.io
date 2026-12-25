@@ -1,0 +1,53 @@
+# Updates the CC1 UK GDP data from the FRED API (series UKNGDP).
+# Runs every Monday and can also be started by hand from the Actions tab.
+# The API key is the repository secret FRED_API_KEY.
+# Freeze: the portfolio is submitted on 17 January 2027, so after that date the
+# workflow stops changing the data and the site stays as submitted.
+name: Update FRED data (CC1)
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"   # Mondays 07:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stop after the submission date (17 January 2027)
+        id: freeze
+        run: |
+          if [ "$(date -u +%Y%m%d)" -gt 20270117 ]; then
+            echo "Portfolio frozen since 17 January 2027: data not updated."
+            echo "frozen=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.freeze.outputs.frozen != 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.freeze.outputs.frozen != 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Download UKNGDP
+        if: steps.freeze.outputs.frozen != 'true'
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python scripts/update_fred_ukngdp.py
+
+      - name: Commit if the data changed
+        if: steps.freeze.outputs.frozen != 'true'
+        run: |
+          if git diff --quiet -- data/portfolio/cc1/uk-gdp-quarterly.csv; then
+            echo "No new data."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/portfolio/cc1/uk-gdp-quarterly.csv
+            git commit -m "[CC1] Automatic update of UK GDP from FRED (UKNGDP)"
+            git push
+          fi
