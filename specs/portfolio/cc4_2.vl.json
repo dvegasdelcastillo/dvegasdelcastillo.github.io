@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Improved version of the ONS chart: stacked bars with the contributions of services, production and construction to UK three-month GDP growth, October 2025 to October 2026, and a line for total growth, which peaks at 0.8 percent in April 2026. The highest and lowest months are labelled, and buttons above the chart show or hide each sector.",
+  "description": "Improved version of the ONS chart: stacked bars with the contributions of services, production and construction to UK three-month GDP growth, October 2025 to October 2026, and a line for total growth, which peaks at 0.8 percent in April 2026. The highest and lowest months are labelled, and buttons below the chart show or hide each sector.",
   "title": {
     "text": [
       "Contributions to three-month GDP",
@@ -83,7 +83,7 @@
         "y": {
           "field": "contribution",
           "type": "quantitative",
-          "title": null,
+          "title": "percentaje (%)",
           "scale": {
             "domain": [
               -0.25,

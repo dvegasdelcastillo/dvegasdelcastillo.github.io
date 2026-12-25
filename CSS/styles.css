@@ -321,7 +321,7 @@ figure { margin: 0; }
 .notebook-link:hover { border-color: var(--accent); }
 
 /* CC4 sector buttons: state shown by border style and dot, not colour alone */
-.sector-toggles { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem; }
+.sector-toggles { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
 .sector-toggle {
   display: inline-flex; align-items: center; gap: 0.45rem;
   padding: 0.3rem 0.8rem; border-radius: 999px; cursor: pointer;
