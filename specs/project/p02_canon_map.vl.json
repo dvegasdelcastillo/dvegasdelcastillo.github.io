@@ -43,7 +43,8 @@
       "mark": {
         "type": "geoshape",
         "fill": "#d9dbe3",
-        "tooltip": null
+        "tooltip": null,
+        "aria": false
       }
     },
     {
@@ -164,7 +165,8 @@
         "fill": null,
         "stroke": "#6b6f86",
         "strokeWidth": 0.5,
-        "tooltip": null
+        "tooltip": null,
+        "aria": false
       }
     }
   ]

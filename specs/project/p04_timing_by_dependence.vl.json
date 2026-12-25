@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Line chart of the share of yearly municipal investment made in the last quarter, 2012 to 2025, for canon-dependent municipalities and a comparison group chosen in a menu. Both groups stay near 38 to 40 percent before and after 2019, except for a peak in 2020.",
+  "description": "Line chart of the share of yearly municipal investment made in the last quarter, 2012 to 2025, for canon-dependent municipalities and a comparison group chosen in a menu. On average, canon-dependent municipalities go from 39.5 percent before 2019 to 38.4 percent after, and municipalities with almost no canon from 37.7 to 35.5 percent. Both jump to about 56 percent in 2020.",
   "title": {
     "text": "When municipalities invest",
     "subtitle": [

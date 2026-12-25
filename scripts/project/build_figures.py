@@ -7,8 +7,8 @@ from ann import *
 OUT='../../data/clean/'; os.makedirs(OUT,exist_ok=True)
 def save(name,df): df.to_csv(OUT+name,index=False); print(name,len(df),round(os.path.getsize(OUT+name)/1024),'KB')
 W=load(); o=pd.read_pickle('ann.pkl')
-g=json.load(open('../../data/raw/t1/peru_distrital_simple.geojson'))
-dep={f['properties']['IDDPTO']:f['properties']['NOMBDEP'].title().replace(' De ',' de ') for f in g['features']}
+g=json.load(open('../../data/geo/peru_districts_departments.topojson',encoding='utf-8'))   # INEI boundaries, updated to 2023
+dep={d['properties']['code'][:2]:d['properties']['department'] for d in g['objects']['districts']['geometries']}
 
 # Figure 1. Canon by department, year and month
 c=W.groupby(['ano','mes','dep']).canon.sum().reset_index(); c['department']=c.dep.map(dep)

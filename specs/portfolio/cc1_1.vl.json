@@ -1,5 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Line chart of UK gross domestic product at current prices, 1985 to 2024. It rises from 414 billion pounds in 1985 to 2,884 billion in 2024, with falls in 2009 and 2020.",
   "padding": 5,
   "width": "container",
   "height": 295,

@@ -42,6 +42,7 @@ async function embedChart(target, spec, options = {}) {
     const result = await vegaEmbed(el, spec, { ...EMBED_OPTIONS, ...options });
     el.classList.add("is-rendered");
     enableTapTooltips(el);
+    el.querySelector("details > summary")?.setAttribute("aria-label", "Chart options: save the image or open the spec");
     if (result.spec.vconcat) fitStackedChart(el, result.view);
   } catch (err) {
     el.classList.add("has-error");

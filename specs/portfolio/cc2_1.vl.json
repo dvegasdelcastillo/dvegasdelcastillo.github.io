@@ -1,5 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Line chart of month-to-month consumer price inflation in Indonesia, in percent, with a dashed line at zero.",
   "title": {
     "text": "Indonesia inflation (CPI)",
     "subtitle": [

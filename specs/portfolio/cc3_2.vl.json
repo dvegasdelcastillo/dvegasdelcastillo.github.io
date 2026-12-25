@@ -1,5 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Two line charts for eight countries, 2006 to 2024: public education spending as a percentage of GDP, and yearly GDP growth. Peru is highlighted and has the lowest spending of the group in every year with data.",
   "title": {
     "text": [
       "Education Spending & GDP Growth",

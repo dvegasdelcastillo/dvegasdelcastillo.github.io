@@ -1,4 +1,4 @@
-# AI-assisted: codigo generado con IA (limpieza y analisis de datos), revisado por David Vegas
+# AI-assisted: codigo generado con IA (limpieza y analisis de datos)
 import pandas as pd,numpy as np,glob
 MS=['ENERO','FEBRERO','MARZO','ABRIL','MAYO','JUNIO','JULIO','AGOSTO','SEPTIEMBRE','OCTUBRE','NOVIEMBRE','DICIEMBRE']
 S={c:str for c in['SEC_EJEC','DEPARTAMENTO_EJECUTORA','PROVINCIA_EJECUTORA','DISTRITO_EJECUTORA','RUBRO','CATEGORIA_GASTO']}
@@ -20,7 +20,5 @@ for c in('DEPARTAMENTO','PROVINCIA','DISTRITO'): t[c+'_EJECUTORA']=t[c+'_EJECUTO
 t['ub']=t.DEPARTAMENTO_EJECUTORA+t.PROVINCIA_EJECUTORA+t.DISTRITO_EJECUTORA; t=t[t.GRUPO_TRANSFERENCIA_NOMBRE=='RECURSOS AUTORIZADOS']
 c=t[t.RECURSO_NOMBRE=='CANON MINERO'].groupby(['ANO_PRC','ub','MES_PRC']).MONTO_ACREDITADO.sum().rename('canon').reset_index(); c.columns=['ano','ub','mes','canon']
 W=W.merge(c,on=['ano','ub','mes'],how='left').fillna({'canon':0})
-e=pd.read_csv('emergencia2.csv',dtype={'ubigeo':str})
-for k in(97,124,149,140): W[f'd{k}']=W.ub.isin(set(e[e.ds==k].ubigeo)|{'100109'}).astype(int)
-W.to_parquet('panel.parquet'); pd.concat(A).to_csv('ppto.csv',index=False)
+W.to_csv('panel.csv.gz',index=False); pd.concat(A).to_csv('ppto.csv',index=False)
 print(W.shape,W.groupby('ano').ub.nunique().to_dict(),'pob nula',W['pob'].isna().sum())

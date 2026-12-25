@@ -1,5 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Improved version of the ONS chart: stacked bars with the contributions of each sector to UK three-month GDP growth, December 2024 to December 2025, with a line for total growth, a zero line and labels at the peak and the contraction. Buttons above the chart show or hide each sector.",
   "title": {
     "text": [
       "Contributions to 3-month GDP Growth,",

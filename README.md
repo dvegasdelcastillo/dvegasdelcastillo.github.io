@@ -32,11 +32,11 @@ data/portfolio/ccN/       data for each portfolio challenge
 notebooks/                public Colab notebooks (project)
 notebooks/portfolio/      public Colab notebooks (portfolio)
 scripts/project/          analysis scripts of the project (run_all.sh runs them in order)
-scripts/project/fetch/    scripts that downloaded the sources and built data/raw/t1/
+scripts/project/fetch/    scripts that download the sources and build data/raw/t1/ (see its README)
 docs/regressions.md       regression tables behind figures 3 and 6
 docs/results/             output of each analysis script
 docs/codebook.md          variables, units, sources and transformations
-docs/portafolio_CC_2025.md  task requirements and checklists (working document)
+LICENSE                   licence of the code
 ```
 
 ## Profile photo
@@ -59,6 +59,8 @@ bash scripts/project/run_all.sh    # rebuilds docs/results/, docs/regressions.md
 bash scripts/project/run_all.sh --scrape    # the same, after refreshing the EFS list from GOV.UK
 ```
 
+`run_all.sh` starts from `data/raw/t1/`. To rebuild those files from the original sources, or to add a new year, follow [`scripts/project/fetch/README.md`](scripts/project/fetch/README.md).
+
 The same steps run in the browser with `notebooks/project_replication.ipynb` (Colab).
 
 | Figure | Spec | Data | Script |
@@ -72,22 +74,29 @@ The same steps run in the browser with `notebooks/project_replication.ipynb` (Co
 
 ## Conventions
 
-- Charts read their data by URL (relative path or `raw.githubusercontent.com`); no hand-typed data inside specs (exception: CC4, where the task allows tracing).
+- Charts read their data by URL (relative path or `raw.githubusercontent.com`); no hand-typed data inside specs, except reference lines and labels.
 - Clean file names: `{country}_{source}_{level}_{period}.csv`.
-- Tidy columns: `geo_code, geo_name, country, year, period, indicator, sex, age_group, value, unit, source_id`.
-- Fixed random seed in analysis: `random_state=434`.
+- Tidy data: one observation per row. The variables of each file are in [`docs/codebook.md`](docs/codebook.md).
+- Bootstraps use a fixed seed, so running the scripts again gives the same results.
 
 ## Sources
 
 | ID | Source | Access | Files |
 |---|---|---|---|
-| S1 | MEF (Peru), monthly accrued spending | CSV per year, `fs.datosabiertos.mef.gob.pe` | `data/raw/t1/panel.csv.gz`, `ppto.csv` |
-| S2 | MEF (Peru), transfers to municipalities | CSV per year, same server; `12_royalties_colab.py` | `data/raw/t1/panel.csv.gz`, `rubro18_muni_mes.csv.gz` |
-| S3 | INEI (Peru), district population | XLSX | `data/raw/t1/panel.csv.gz` |
-| S4 | MHCLG (England), revenue outturn | CSV and XLSX | `data/raw/t1/eng_panel_largo.csv` |
-| S5 | MHCLG (England), capital payments and receipts | ODS | `data/raw/t1/eng_cap_trim.csv` |
-| S6 | MHCLG (England), Exceptional Financial Support | Web scraping of GOV.UK pages: `00_scrape_efs.py`, `notebooks/efs_scraper.ipynb` | `data/raw/t1/efs_all.csv` |
-| S7 | INEI (Peru), departmental, provincial and district census boundaries, updated to 2023 (reference only, no legal demarcation effect: Law 27795) | GeoPackage, `ide.inei.gob.pe`, published Fri, 06 Mar 2026 20:13:47 GMT, accessed 2026-12-25 | `data/geo/peru_districts_departments.topojson`, `data/geo/inei_boundaries_manifest.json` |
+| S1 | MEF (Peru), monthly accrued spending | One CSV per year, 2012–2026, for example [2025](https://fs.datosabiertos.mef.gob.pe/datastorefiles/2025-Gasto-Devengado-Mensual.csv) | `data/raw/t1/panel.csv.gz`, `ppto.csv` |
+| S2 | MEF (Peru), transfers to municipalities | One CSV per year, 2012–2026, for example [2025](https://fs.datosabiertos.mef.gob.pe/datastorefiles/2025-Transferencias.csv); `12_royalties_colab.py` | `data/raw/t1/panel.csv.gz`, `rubro18_muni_mes.csv.gz` |
+| S3 | INEI (Peru), district population | [XLSX, 2018–2026](https://www.gob.pe/institucion/inei/informes-publicaciones/6894980-peru-poblacion-total-proyectada-al-30-de-junio-de-cada-ano-segun-departamento-provincia-y-distrito-2018-2026) | `data/raw/t1/pob.xlsx`, `panel.csv.gz` |
+| S4 | MHCLG (England), revenue outturn | [CSV, 2017-18 to 2025-26](https://assets.publishing.service.gov.uk/media/6b1963d0aa474bcabefc4493/Revenue_Outturn_time_series_data_v4.1.csv); one workbook per year before that, listed in `fetch/descargar_eng.sh` | `data/raw/t1/eng_panel_largo.csv` |
+| S5 | MHCLG (England), capital payments and receipts | [ODS, quarterly by council](https://assets.publishing.service.gov.uk/media/6afc385c45d3e238322843f9/CPR2_2026-27.ods); [yearly series](https://www.gov.uk/government/statistics/local-authority-capital-expenditure-and-receipts-in-england-final-outturn-time-series) | `data/raw/t1/eng_cap_trim.csv` |
+| S6 | MHCLG (England), Exceptional Financial Support | Web scraping of [GOV.UK pages](https://www.gov.uk/government/collections/exceptional-financial-support-for-local-authorities): `00_scrape_efs.py`, `notebooks/efs_scraper.ipynb` | `data/raw/t1/efs_all.csv` |
+| S7 | INEI (Peru), departmental, provincial and district census boundaries, updated to 2023 (reference only, no legal demarcation effect: Law 27795) | GeoPackage, [`ide.inei.gob.pe`](https://ide.inei.gob.pe/), published Fri, 06 Mar 2026 20:13:47 GMT, accessed 2026-12-25 | `data/geo/peru_districts_departments.topojson`, `data/geo/inei_boundaries_manifest.json` |
+
+## Licence and attribution
+
+- The code is under the [MIT licence](LICENSE).
+- Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/): MHCLG (S4, S5, S6) and the Office for National Statistics (portfolio, CC4, including the original chart image).
+- Peruvian data come from the MEF and INEI (S1, S2, S3, S7). Census boundaries are for reference only.
+- Data from other sources in the portfolio keep the terms of each source.
 
 ## Use of AI tools
 

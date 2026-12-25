@@ -1,5 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Scatter plot of average public education spending and average GDP growth in ten countries, 2006 to 2024. The fitted line slopes down. Peru has the lowest spending, 3.5 percent of GDP, and the highest growth, 4.2 percent; Finland has the highest spending, 6.5 percent, and the lowest growth, 0.7 percent.",
   "title": {
     "text": [
       "Education Spending vs GDP Growth",

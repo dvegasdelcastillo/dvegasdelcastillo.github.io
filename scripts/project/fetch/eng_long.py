@@ -1,4 +1,4 @@
-# AI-assisted: codigo generado con IA (recoleccion y limpieza de datos), revisado por David Vegas
+# AI-assisted: codigo generado con IA (recoleccion y limpieza de datos)
 # Panel ingles por council 2012-13 a 2025-26 (reservas, gasto, council tax, capital) y series trimestrales.
 import pandas as pd,numpy as np,re,warnings; warnings.filterwarnings('ignore')
 O='ro_old/'; CL={'UA','MD','L','SC','SD','LB'}

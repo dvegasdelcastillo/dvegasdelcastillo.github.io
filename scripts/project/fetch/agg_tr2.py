@@ -1,4 +1,4 @@
-# AI-assisted: codigo generado con IA (limpieza y analisis de datos), revisado por David Vegas
+# AI-assisted: codigo generado con IA (limpieza y analisis de datos)
 import pandas as pd,sys
 o=[]
 for y in range(2012,2019):

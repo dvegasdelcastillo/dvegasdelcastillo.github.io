@@ -24,5 +24,8 @@ scripts/project/*.pkl
 scripts/project/*.csv
 scripts/project/*.gz
 
+# Work folder of scripts/project/fetch/build_raw.sh
+data/raw/_work/
+
 # INEI boundary downloads (rebuilt by notebooks/project_boundaries_inei.ipynb)
 data/raw/geo_inei/

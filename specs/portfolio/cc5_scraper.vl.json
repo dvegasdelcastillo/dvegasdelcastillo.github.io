@@ -1,5 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Bar chart comparing the latest and previous values of six economic indicators for Peru, in percent. Government debt to GDP is the largest, 32.8 percent.",
   "title": {
     "text": "Peru: Key Macroeconomic Indicators",
     "subtitle": [

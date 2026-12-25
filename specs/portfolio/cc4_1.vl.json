@@ -1,5 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Replica of the ONS chart: stacked bars with the contributions of services, production and construction to UK three-month GDP growth, December 2024 to December 2025, and a line for total growth, which peaks at 0.7 percent in March and April 2025.",
   "title": {
     "text": [
       "Contributions to 3-month GDP Growth,",

@@ -1,4 +1,4 @@
-# AI-assisted: codigo generado con IA (descarga de datos), revisado por David Vegas
+# AI-assisted: codigo generado con IA (descarga de datos)
 set -e; mkdir -p ro_old; cd ro_old; A=https://assets.publishing.service.gov.uk/media
 g(){ curl -sS --fail --retry 3 -o "$1" "$A/$2"; }
 g RS_1213.xls 5a74ccf8ed915d3c7d5280fe/Revenue_Outturn_Summary__RS__data_2012-13_by_LA__Revised__-_18-Feb-2014.xls

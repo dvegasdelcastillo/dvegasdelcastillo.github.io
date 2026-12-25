@@ -1,5 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Line chart comparing the unemployment rate of the United Kingdom, Canada and the United States over time, in percent, with data read live from the Economics Observatory API.",
   "padding": 5,
   "width": "container",
   "height": 295,

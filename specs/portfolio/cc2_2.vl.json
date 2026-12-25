@@ -1,5 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Area and line chart of year-to-year consumer price inflation in Egypt, in percent.",
   "title": {
     "text": "Egypt inflation (CPI)",
     "subtitle": [

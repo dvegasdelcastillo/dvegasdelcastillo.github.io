@@ -1,7 +1,7 @@
-# AI-assisted: codigo generado con IA (analisis de datos), revisado por David Vegas
+# AI-assisted: codigo generado con IA (analisis de datos)
 """Comparacion directa: % de la inversion anual ejecutado en cada trimestre FISCAL. Peru ene-dic; Inglaterra abr-mar."""
 import pandas as pd
-W=pd.read_parquet('panel.parquet'); m=W[W.ano<=2025].groupby(['ano','mes']).cap.sum().unstack()
+W=pd.read_csv('panel.csv.gz',dtype={'ub':str}); m=W[W.ano<=2025].groupby(['ano','mes']).cap.sum().unstack()
 p=pd.DataFrame({i+1:m[[3*i+1,3*i+2,3*i+3]].sum(axis=1) for i in range(4)}); p=p.div(p.sum(axis=1),axis=0)*100; p.index=p.index.astype(str)
 e=pd.read_csv('eng_cap_trim.csv'); g=e[e.cap_q.notna()].groupby(['id','fy']).q.count(); k=g[g==4].reset_index()[['id','fy']]; e=e.merge(k,on=['id','fy'])
 x=e.groupby(['fy','q']).cap_q.sum().unstack(); x=x.div(x.sum(axis=1),axis=0)*100
