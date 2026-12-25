@@ -1,0 +1,97 @@
+country,group,fiscal_year,quarter,share,governments
+Peru,All municipalities,2022,Q1,12.78,1890
+Peru,All municipalities,2022,Q2,19.49,1890
+Peru,All municipalities,2022,Q3,26.2,1890
+Peru,All municipalities,2022,Q4,41.53,1890
+Peru,All municipalities,2023,Q1,11.07,1891
+Peru,All municipalities,2023,Q2,22.54,1891
+Peru,All municipalities,2023,Q3,24.85,1891
+Peru,All municipalities,2023,Q4,41.54,1891
+Peru,All municipalities,2024,Q1,15.29,1891
+Peru,All municipalities,2024,Q2,25.24,1891
+Peru,All municipalities,2024,Q3,24.73,1891
+Peru,All municipalities,2024,Q4,34.74,1891
+Peru,All municipalities,2025,Q1,15.94,1892
+Peru,All municipalities,2025,Q2,19.57,1892
+Peru,All municipalities,2025,Q3,27.13,1892
+Peru,All municipalities,2025,Q4,37.35,1892
+Peru,Almost no canon,2022,Q1,14.73,551
+Peru,Almost no canon,2022,Q2,20.47,551
+Peru,Almost no canon,2022,Q3,26.44,551
+Peru,Almost no canon,2022,Q4,38.36,551
+Peru,Almost no canon,2023,Q1,11.89,551
+Peru,Almost no canon,2023,Q2,20.67,551
+Peru,Almost no canon,2023,Q3,24.15,551
+Peru,Almost no canon,2023,Q4,43.29,551
+Peru,Almost no canon,2024,Q1,17.22,551
+Peru,Almost no canon,2024,Q2,28.63,551
+Peru,Almost no canon,2024,Q3,22.47,551
+Peru,Almost no canon,2024,Q4,31.68,551
+Peru,Almost no canon,2025,Q1,22.56,551
+Peru,Almost no canon,2025,Q2,17.77,551
+Peru,Almost no canon,2025,Q3,27.09,551
+Peru,Almost no canon,2025,Q4,32.57,551
+Peru,Canon-dependent,2022,Q1,11.69,398
+Peru,Canon-dependent,2022,Q2,19.47,398
+Peru,Canon-dependent,2022,Q3,25.18,398
+Peru,Canon-dependent,2022,Q4,43.67,398
+Peru,Canon-dependent,2023,Q1,13.08,398
+Peru,Canon-dependent,2023,Q2,22.48,398
+Peru,Canon-dependent,2023,Q3,24.42,398
+Peru,Canon-dependent,2023,Q4,40.01,398
+Peru,Canon-dependent,2024,Q1,15.05,398
+Peru,Canon-dependent,2024,Q2,23.56,398
+Peru,Canon-dependent,2024,Q3,25.81,398
+Peru,Canon-dependent,2024,Q4,35.58,398
+Peru,Canon-dependent,2025,Q1,13.45,398
+Peru,Canon-dependent,2025,Q2,20.68,398
+Peru,Canon-dependent,2025,Q3,27.47,398
+Peru,Canon-dependent,2025,Q4,38.4,398
+England,All councils,2022-23,Q1,16.07,331
+England,All councils,2022-23,Q2,22.82,331
+England,All councils,2022-23,Q3,23.83,331
+England,All councils,2022-23,Q4,37.28,331
+England,All councils,2023-24,Q1,15.07,314
+England,All councils,2023-24,Q2,21.89,314
+England,All councils,2023-24,Q3,24.14,314
+England,All councils,2023-24,Q4,38.9,314
+England,All councils,2024-25,Q1,14.8,316
+England,All councils,2024-25,Q2,22.35,316
+England,All councils,2024-25,Q3,23.08,316
+England,All councils,2024-25,Q4,39.77,316
+England,All councils,2025-26,Q1,14.98,317
+England,All councils,2025-26,Q2,23.09,317
+England,All councils,2025-26,Q3,24.17,317
+England,All councils,2025-26,Q4,37.75,317
+England,Received EFS,2022-23,Q1,17.32,47
+England,Received EFS,2022-23,Q2,22.67,47
+England,Received EFS,2022-23,Q3,22.88,47
+England,Received EFS,2022-23,Q4,37.13,47
+England,Received EFS,2023-24,Q1,15.39,49
+England,Received EFS,2023-24,Q2,19.13,49
+England,Received EFS,2023-24,Q3,24.49,49
+England,Received EFS,2023-24,Q4,40.99,49
+England,Received EFS,2024-25,Q1,13.74,50
+England,Received EFS,2024-25,Q2,21.4,50
+England,Received EFS,2024-25,Q3,22.15,50
+England,Received EFS,2024-25,Q4,42.71,50
+England,Received EFS,2025-26,Q1,14.65,50
+England,Received EFS,2025-26,Q2,23.26,50
+England,Received EFS,2025-26,Q3,23.34,50
+England,Received EFS,2025-26,Q4,38.74,50
+England,Never received EFS,2022-23,Q1,15.67,284
+England,Never received EFS,2022-23,Q2,22.87,284
+England,Never received EFS,2022-23,Q3,24.13,284
+England,Never received EFS,2022-23,Q4,37.33,284
+England,Never received EFS,2023-24,Q1,14.97,265
+England,Never received EFS,2023-24,Q2,22.74,265
+England,Never received EFS,2023-24,Q3,24.03,265
+England,Never received EFS,2023-24,Q4,38.26,265
+England,Never received EFS,2024-25,Q1,15.14,266
+England,Never received EFS,2024-25,Q2,22.65,266
+England,Never received EFS,2024-25,Q3,23.38,266
+England,Never received EFS,2024-25,Q4,38.83,266
+England,Never received EFS,2025-26,Q1,15.09,267
+England,Never received EFS,2025-26,Q2,23.03,267
+England,Never received EFS,2025-26,Q3,24.43,267
+England,Never received EFS,2025-26,Q4,37.45,267

@@ -25,13 +25,15 @@ js/project.js             list of project figures
 js/checks.js              development checks (console only)
 specs/portfolio/          Vega-Lite specs for the portfolio (ccN_*.vl.json)
 specs/project/            Vega-Lite specs for the project (pNN_*.vl.json)
-data/raw/                 data as downloaded (never edited by hand)
+data/raw/                 inputs of the project scripts (never edited by hand)
 data/clean/               tidy (long) data used by the project charts
 data/geo/                 boundary files (GeoJSON/TopoJSON) with source and licence
 data/portfolio/ccN/       data for each portfolio challenge
 notebooks/                public Colab notebooks (project)
 notebooks/portfolio/      public Colab notebooks (portfolio)
-scripts/                  fetch_*.py download scripts
+scripts/project/          analysis scripts of the project (run_all.sh runs them in order)
+scripts/project/fetch/    scripts that downloaded the sources and built data/raw/t1/
+docs/results/             output of each analysis script
 docs/codebook.md          variables, units, sources and transformations
 docs/portafolio_CC_2025.md  task requirements and checklists (working document)
 ```
@@ -52,10 +54,19 @@ Save the photo as `assets/images/david-vegas.jpg` (square, at least 600x600 px, 
 python -m venv .venv
 .venv\Scripts\activate          # Windows  (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
-python scripts/fetch_<source>.py   # one script per source; see the header of each script
+bash scripts/project/run_all.sh    # rebuilds docs/results/ and data/clean/ from data/raw/t1/
 ```
 
-Each script header states its purpose, source, URL, access date and output file.
+The same steps run in the browser with `notebooks/project_replication.ipynb` (Colab).
+
+| Figure | Spec | Data | Script |
+|---|---|---|---|
+| 1 | `p01_canon_calendar` | `peru_mef_canon_department_month_2012-2026.csv` | `build_figures.py` |
+| 2 | `p02_canon_map` | `peru_mef_canon_district_2012-2026.csv` | `build_figures.py` |
+| 3 | `p03_response_curve` | `peru_mef_cumulative_response_2014-2025.csv` | `04_monthly_curve_budget.py` |
+| 4 | `p04_timing_by_dependence` | `peru_mef_timing_by_dependence_2012-2025.csv` | `build_figures.py` |
+| 5 | `p05_peru_england` | `peru_england_investment_by_quarter_2022-2025.csv` | `build_figures.py` |
+| 6 | `p06_england_efs` | `england_mhclg_first_efs_by_reserves_2020-2026.csv` | `10_england_efs_risk.py`, `build_figures.py` |
 
 ## Conventions
 
@@ -68,7 +79,13 @@ Each script header states its purpose, source, URL, access date and output file.
 
 | ID | Source | Access | Files |
 |---|---|---|---|
-| | | | |
+| S1 | MEF (Peru), monthly accrued spending | CSV per year, `fs.datosabiertos.mef.gob.pe` | `data/raw/t1/panel.csv.gz`, `ppto.csv` |
+| S2 | MEF (Peru), transfers to municipalities | CSV per year, same server | `data/raw/t1/panel.csv.gz` |
+| S3 | INEI (Peru), district population | XLSX | `data/raw/t1/panel.csv.gz` |
+| S4 | MHCLG (England), revenue outturn | CSV and XLSX | `data/raw/t1/eng_panel_largo.csv` |
+| S5 | MHCLG (England), capital payments and receipts | ODS | `data/raw/t1/eng_cap_trim.csv` |
+| S6 | MHCLG (England), Exceptional Financial Support | GOV.UK pages | `data/raw/t1/efs_all.csv` |
+| S7 | juaneladio/peru-geojson, district boundaries (unofficial) | GitHub | `data/geo/peru_districts_departments.topojson` |
 
 ## Use of AI tools
 

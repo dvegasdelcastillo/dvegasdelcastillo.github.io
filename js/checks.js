@@ -32,12 +32,13 @@ document.addEventListener("DOMContentLoaded", () => {
     console.warn(`[checks] Link still pending: "${a.textContent.trim()}"`);
   });
 
-  // 4. Required chart containers still empty after rendering had time to run
+  // 4. Required chart containers still empty after 20 seconds (slow computers
+  //    need several seconds to draw the project map)
   setTimeout(() => {
     document.querySelectorAll(".chart:not([data-optional])").forEach((el) => {
       if (!el.classList.contains("is-rendered")) {
         console.warn(`[checks] Chart not rendered: ${el.dataset.label || el.id}`);
       }
     });
-  }, 4000);
+  }, 20000);
 });

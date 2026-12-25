@@ -3,3 +3,6 @@ pandas>=2.0
 numpy>=1.26
 scikit-learn>=1.4
 matplotlib>=3.8
+scipy>=1.11
+statsmodels>=0.14
+pyfixest==0.70.1

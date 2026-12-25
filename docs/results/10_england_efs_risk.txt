@@ -1,0 +1,69 @@
+sin id <ArrowStringArray>
+['South Yorkshire Mayoral Combined Authority', 'Kent Police and Crime Commissioner']
+Length: 2, dtype: str
+                                 la                                LA_name
+                             Bexley                                 Bexley
+                            Croydon                                Croydon
+                         Eastbourne                             Eastbourne
+                            Lambeth                                Lambeth
+                              Luton                               Luton UA
+                         Nottingham                     Nottingham City UA
+                       Peterborough                        Peterborough UA
+                 Redcar & Cleveland                  Redcar & Cleveland UA
+                             Wirral                                 Wirral
+                           Copeland                               Copeland
+Bournemouth, Christchurch and Poole Bournemouth, Christchurch and Poole UA
+             Kensington and Chelsea                   Kensington & Chelsea
+                             Slough                              Slough UA
+                         Cumberland                             Cumberland
+                           Thurrock                            Thurrock UA
+            Westmorland and Furness                Westmorland and Furness
+              West Northamptonshire                  West Northamptonshire
+                         Birmingham                             Birmingham
+                           Bradford                               Bradford
+                      Cheshire East                       Cheshire East UA
+                           Havering                               Havering
+                             Medway                        Medway Towns UA
+                      Middlesbrough                       Middlesbrough UA
+             North Northamptonshire                 North Northamptonshire
+                           Plymouth                            Plymouth UA
+                           Somerset                               Somerset
+                        Southampton                         Southampton UA
+                     Stoke-on-Trent                      Stoke-on-Trent UA
+                             Woking                              Woking BC
+                             Barnet                                 Barnet
+                            Enfield                                Enfield
+                             Halton                              Halton UA
+                           Haringey                               Haringey
+                             Newham                                 Newham
+                         Shropshire                          Shropshire UA
+                           Solihull                               Solihull
+                            Swindon                             Swindon UA
+                           Trafford                               Trafford
+                     West Berkshire                      West Berkshire UA
+
+primer EFS por ejercicio {2021: 7, 2022: 1, 2023: 2, 2024: 4, 2025: 11, 2026: 13, 2027: 13} total 51
+council-anios 821 councils 156 eventos 41 t     2021  2023  2024  2025  2026  2027
+size   150   143   142   140   129   117
+sum      6     2     2     9    12    10
+solo reservas N 821 ev 41 R10: HR=0.55 [0.38,0.78] p=0.001
++clase, tamanio, gasto social, council tax N 821 ev 41 R10: HR=0.54 [0.39,0.74] p=0.000 soc10: HR=0.92 [0.47,1.78] p=0.798 ct10: HR=0.78 [0.61,0.99] p=0.044 ln: HR=1.11 [0.43,2.88] p=0.832
++cambio 3 anios N 807 ev 40 R10: HR=0.54 [0.39,0.74] p=0.000 dR10: HR=0.88 [0.81,0.96] p=0.004 soc10: HR=0.97 [0.49,1.92] p=0.938 ct10: HR=0.79 [0.62,1.01] p=0.059 ln: HR=1.04 [0.39,2.75] p=0.938
+riesgo anual medio con reservas 0.1 22.0 %
+riesgo anual medio con reservas 0.2 12.8 %
+riesgo anual medio con reservas 0.3 7.3 %
+riesgo anual medio con reservas 0.4 4.0 %
+riesgo anual medio con reservas 0.6 1.2 %
+tasa anual por cuartil de reservas (t-2)     mean  sum  size
+q                  
+1  0.144   30   208
+2  0.015    3   204
+3  0.015    3   203
+4  0.024    5   206
+incl. solicitudes retiradas N 805 ev 44 HR 0.57 [0.44, 0.75] p 0.0001
+incl. districts N 1897 ev 47 HR 0.67 [0.51, 0.89] p 0.0057
+rezago 3 N 822 ev 40 HR 0.72 [0.58, 0.88] p 0.0017
+rezago 4 N 825 ev 40 HR 0.86 [0.74, 1.0] p 0.0508
+solo 2023-24 en adelante HR 0.45 [0.33, 0.63]
+AUC fuera de muestra 2026 solo reservas 0.79 modelo 0.78 n 129 ev 12
+AUC fuera de muestra 2027 solo reservas 0.83 modelo 0.81 n 117 ev 10

@@ -1,0 +1,281 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Bar chart of local government investment by fiscal quarter in Peru and England, average of four years. The last quarter holds about 39 percent of the year in Peru and 38 percent in England.",
+  "title": {
+    "text": "Local investment by fiscal quarter",
+    "subtitle": [
+      "Four-year average; lines: lowest and highest.",
+      "Peru: Jan–Dec, 2022–2025.",
+      "England: Apr–Mar, 2022-23 to 2025-26."
+    ],
+    "offset": 12
+  },
+  "width": "container",
+  "height": 340,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/clean/peru_england_investment_by_quarter_2022-2025.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "share": "number",
+        "governments": "number"
+      }
+    }
+  },
+  "params": [
+    {
+      "name": "peru",
+      "value": "All municipalities",
+      "bind": {
+        "input": "select",
+        "name": "Peru",
+        "options": [
+          "All municipalities",
+          "Almost no canon",
+          "Canon-dependent"
+        ],
+        "labels": [
+          "All municipalities",
+          "Canon under 1% of investment",
+          "Canon over 30% of investment"
+        ]
+      }
+    },
+    {
+      "name": "england",
+      "value": "All councils",
+      "bind": {
+        "input": "select",
+        "name": "England",
+        "options": [
+          "All councils",
+          "Received EFS",
+          "Never received EFS"
+        ]
+      }
+    }
+  ],
+  "transform": [
+    {
+      "filter": "(datum.country === 'Peru' && datum.group === peru) || (datum.country === 'England' && datum.group === england)"
+    },
+    {
+      "aggregate": [
+        {
+          "op": "mean",
+          "field": "share",
+          "as": "mean"
+        },
+        {
+          "op": "min",
+          "field": "share",
+          "as": "min"
+        },
+        {
+          "op": "max",
+          "field": "share",
+          "as": "max"
+        },
+        {
+          "op": "mean",
+          "field": "governments",
+          "as": "n"
+        }
+      ],
+      "groupby": [
+        "country",
+        "group",
+        "quarter"
+      ]
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "x": {
+          "field": "quarter",
+          "type": "nominal",
+          "title": "Quarter of the fiscal year",
+          "axis": {
+            "labelAngle": 0,
+            "ticks": false
+          }
+        },
+        "xOffset": {
+          "field": "country",
+          "scale": {
+            "domain": [
+              "Peru",
+              "England"
+            ]
+          }
+        },
+        "y": {
+          "field": "mean",
+          "type": "quantitative",
+          "title": "% of the year",
+          "scale": {
+            "domain": [
+              0,
+              50
+            ]
+          }
+        },
+        "color": {
+          "field": "country",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Peru",
+              "England"
+            ],
+            "range": [
+              "#b0123a",
+              "#2a3180"
+            ]
+          },
+          "legend": {
+            "orient": "top"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "title": "Country"
+          },
+          {
+            "field": "group",
+            "title": "Group"
+          },
+          {
+            "field": "quarter",
+            "title": "Fiscal quarter"
+          },
+          {
+            "field": "mean",
+            "title": "Average %",
+            "format": ".1f"
+          },
+          {
+            "field": "min",
+            "title": "Lowest year",
+            "format": ".1f"
+          },
+          {
+            "field": "max",
+            "title": "Highest year",
+            "format": ".1f"
+          },
+          {
+            "field": "n",
+            "title": "Local governments",
+            "format": ".0f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 1.6,
+        "color": "#15172b"
+      },
+      "encoding": {
+        "x": {
+          "field": "quarter",
+          "type": "nominal",
+          "title": "Quarter of the fiscal year",
+          "axis": {
+            "labelAngle": 0,
+            "ticks": false
+          }
+        },
+        "xOffset": {
+          "field": "country",
+          "scale": {
+            "domain": [
+              "Peru",
+              "England"
+            ]
+          }
+        },
+        "y": {
+          "field": "min",
+          "type": "quantitative"
+        },
+        "y2": {
+          "field": "max"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -8,
+        "fontSize": 12,
+        "fontWeight": 600,
+        "color": "#15172b"
+      },
+      "encoding": {
+        "x": {
+          "field": "quarter",
+          "type": "nominal",
+          "title": "Quarter of the fiscal year",
+          "axis": {
+            "labelAngle": 0,
+            "ticks": false
+          }
+        },
+        "xOffset": {
+          "field": "country",
+          "scale": {
+            "domain": [
+              "Peru",
+              "England"
+            ]
+          }
+        },
+        "y": {
+          "field": "max",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "mean",
+          "format": ".0f"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "y": 25
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          4
+        ],
+        "color": "#5a5d73"
+      },
+      "encoding": {
+        "y": {
+          "field": "y",
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}

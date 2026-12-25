@@ -18,3 +18,8 @@ Thumbs.db
 desktop.ini
 
 desktop.ini
+
+# Intermediate files of the project scripts
+scripts/project/*.pkl
+scripts/project/*.csv
+scripts/project/*.gz

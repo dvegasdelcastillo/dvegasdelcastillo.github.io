@@ -1,0 +1,380 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Line chart of cumulative municipal investment per sol of canon received in the year, by month. By June it is 0.06 soles in 2014 to 2018 and 0.28 in 2019 to 2025. By December both periods reach just over 0.8. Shaded bands show 95% confidence intervals.",
+  "title": {
+    "text": [
+      "Investment to date per sol of canon",
+      "received that year"
+    ],
+    "subtitle": [
+      "Estimates with 95% confidence bands."
+    ],
+    "offset": 12
+  },
+  "width": "container",
+  "height": 380,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/clean/peru_mef_cumulative_response_2014-2025.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "month": "number",
+        "soles": "number",
+        "low": "number",
+        "high": "number"
+      }
+    }
+  },
+  "params": [
+    {
+      "name": "measure",
+      "value": "All investment",
+      "bind": {
+        "input": "radio",
+        "name": "Show",
+        "options": [
+          "All investment",
+          "Investment paid with canon and royalties"
+        ],
+        "labels": [
+          "All investment",
+          "Paid with canon and royalties"
+        ]
+      }
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.measure === measure"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "area"
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              1,
+              12
+            ],
+            "nice": false
+          },
+          "axis": {
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "grid": false,
+            "labelExpr": "width < 420 ? ['J','F','M','A','M','J','J','A','S','O','N','D'][datum.value-1] : ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][datum.value-1]"
+          }
+        },
+        "y": {
+          "field": "low",
+          "type": "quantitative",
+          "title": "Soles invested per sol",
+          "scale": {
+            "domain": [
+              -0.1,
+              1.15
+            ],
+            "nice": false
+          }
+        },
+        "y2": {
+          "field": "high"
+        },
+        "color": {
+          "field": "period",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "2014–2018",
+              "2019–2025"
+            ],
+            "range": [
+              "#2a3180",
+              "#b0123a"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "symbolOpacity": 1,
+            "symbolType": "circle"
+          }
+        },
+        "opacity": {
+          "condition": {
+            "param": "pick",
+            "value": 0.16
+          },
+          "value": 0.04
+        }
+      }
+    },
+    {
+      "params": [
+        {
+          "name": "pick",
+          "select": {
+            "type": "point",
+            "fields": [
+              "period"
+            ]
+          },
+          "bind": "legend"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "strokeWidth": 3
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              1,
+              12
+            ],
+            "nice": false
+          },
+          "axis": {
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "grid": false,
+            "labelExpr": "width < 420 ? ['J','F','M','A','M','J','J','A','S','O','N','D'][datum.value-1] : ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][datum.value-1]"
+          }
+        },
+        "y": {
+          "field": "soles",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "period",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "2014–2018",
+              "2019–2025"
+            ],
+            "range": [
+              "#2a3180",
+              "#b0123a"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "symbolOpacity": 1,
+            "symbolType": "circle"
+          }
+        },
+        "opacity": {
+          "condition": {
+            "param": "pick",
+            "value": 1
+          },
+          "value": 0.15
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "param": "hoverMonth",
+            "empty": false
+          }
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 80,
+        "opacity": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              1,
+              12
+            ],
+            "nice": false
+          },
+          "axis": {
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "grid": false,
+            "labelExpr": "width < 420 ? ['J','F','M','A','M','J','J','A','S','O','N','D'][datum.value-1] : ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][datum.value-1]"
+          }
+        },
+        "y": {
+          "field": "soles",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "period",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "2014–2018",
+              "2019–2025"
+            ],
+            "range": [
+              "#2a3180",
+              "#b0123a"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "symbolOpacity": 1,
+            "symbolType": "circle"
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "pivot": "period",
+          "value": "soles",
+          "groupby": [
+            "month"
+          ]
+        },
+        {
+          "calculate": "['January','February','March','April','May','June','July','August','September','October','November','December'][datum.month-1]",
+          "as": "name"
+        }
+      ],
+      "params": [
+        {
+          "name": "hoverMonth",
+          "select": {
+            "type": "point",
+            "fields": [
+              "month"
+            ],
+            "nearest": true,
+            "on": "pointerover",
+            "clear": "pointerout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "color": "#5a5d73"
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              1,
+              12
+            ],
+            "nice": false
+          },
+          "axis": {
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "grid": false,
+            "labelExpr": "width < 420 ? ['J','F','M','A','M','J','J','A','S','O','N','D'][datum.value-1] : ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][datum.value-1]"
+          }
+        },
+        "opacity": {
+          "condition": {
+            "param": "hoverMonth",
+            "empty": false,
+            "value": 0.6
+          },
+          "value": 0
+        },
+        "tooltip": [
+          {
+            "field": "name",
+            "title": "By the end of"
+          },
+          {
+            "field": "2014–2018",
+            "title": "2014–2018",
+            "type": "quantitative",
+            "format": ".2f"
+          },
+          {
+            "field": "2019–2025",
+            "title": "2019–2025",
+            "type": "quantitative",
+            "format": ".2f"
+          }
+        ]
+      }
+    }
+  ]
+}

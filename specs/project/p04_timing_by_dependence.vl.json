@@ -1,0 +1,463 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Line chart of the share of yearly municipal investment made in the last quarter, 2012 to 2025, for canon-dependent municipalities and a comparison group chosen in a menu. Both groups stay near 38 to 40 percent before and after 2019, except for a peak in 2020.",
+  "title": {
+    "text": "When municipalities invest",
+    "subtitle": [
+      "% of the year’s investment. Dashed: averages",
+      "before and after 2019, always without 2020."
+    ],
+    "offset": 12
+  },
+  "width": "container",
+  "height": 380,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/clean/peru_mef_timing_by_dependence_2012-2025.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "year": "number",
+        "share": "number",
+        "municipalities": "number"
+      }
+    }
+  },
+  "params": [
+    {
+      "name": "part",
+      "value": "Last quarter",
+      "bind": {
+        "input": "radio",
+        "name": "Part of the year",
+        "options": [
+          "Last quarter",
+          "December",
+          "January to June"
+        ]
+      }
+    },
+    {
+      "name": "compare",
+      "value": "Under 1%",
+      "bind": {
+        "input": "select",
+        "name": "Compare with",
+        "options": [
+          "Under 1%",
+          "1–10%",
+          "10–30%"
+        ],
+        "labels": [
+          "Canon under 1%",
+          "Canon 1–10%",
+          "Canon 10–30%"
+        ]
+      }
+    },
+    {
+      "name": "show2020",
+      "value": true,
+      "bind": {
+        "input": "checkbox",
+        "name": "Show 2020 (pandemic)"
+      }
+    }
+  ],
+  "transform": [
+    {
+      "filter": "(datum.canon_weight === 'Over 30%' || datum.canon_weight === compare) && datum.part === part"
+    },
+    {
+      "calculate": "datum.canon_weight === 'Over 30%' ? 'Canon over 30% of investment' : 'Comparison group'",
+      "as": "role"
+    },
+    {
+      "calculate": "{'Last quarter':25,'December':100/12,'January to June':50}[datum.part]",
+      "as": "even"
+    }
+  ],
+  "layer": [
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "even",
+              "as": "even"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "color": "#9aa3b2",
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "y": {
+          "field": "even",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "even",
+              "as": "even"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "x": 6,
+        "dy": 9,
+        "fontSize": 11,
+        "color": "#5a5d73",
+        "text": "Even spread"
+      },
+      "encoding": {
+        "y": {
+          "field": "even",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "x": 2018.5
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "color": "#5a5d73",
+        "strokeDash": [
+          2,
+          3
+        ]
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              2011.6,
+              2025.4
+            ],
+            "nice": false,
+            "zero": false
+          },
+          "axis": {
+            "format": "d",
+            "grid": false,
+            "values": [
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025
+            ],
+            "labelExpr": "width < 420 ? (datum.value % 3 === 0 ? datum.label : '') : datum.label"
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "x": 2018.5,
+            "t": "Advance starts"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "dx": -6,
+        "y": {
+          "expr": "height - 9"
+        },
+        "fontSize": 11,
+        "color": "#5a5d73"
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              2011.6,
+              2025.4
+            ],
+            "nice": false,
+            "zero": false
+          },
+          "axis": {
+            "format": "d",
+            "grid": false,
+            "values": [
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025
+            ],
+            "labelExpr": "width < 420 ? (datum.value % 3 === 0 ? datum.label : '') : datum.label"
+          }
+        },
+        "text": {
+          "field": "t"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year !== 2020"
+        },
+        {
+          "calculate": "datum.year < 2019 ? 2012 : 2019",
+          "as": "from"
+        },
+        {
+          "calculate": "datum.year < 2019 ? 2018 : 2025",
+          "as": "to"
+        },
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "share",
+              "as": "avg"
+            }
+          ],
+          "groupby": [
+            "role",
+            "from",
+            "to"
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          6,
+          4
+        ],
+        "strokeWidth": 1.8
+      },
+      "encoding": {
+        "x": {
+          "field": "from",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              2011.6,
+              2025.4
+            ],
+            "nice": false,
+            "zero": false
+          },
+          "axis": {
+            "format": "d",
+            "grid": false,
+            "values": [
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025
+            ],
+            "labelExpr": "width < 420 ? (datum.value % 3 === 0 ? datum.label : '') : datum.label"
+          }
+        },
+        "x2": {
+          "field": "to"
+        },
+        "y": {
+          "field": "avg",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "role",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Canon over 30% of investment",
+              "Comparison group"
+            ],
+            "range": [
+              "#b0123a",
+              "#2a3180"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "columns": 1,
+            "labelLimit": 300
+          }
+        },
+        "tooltip": [
+          {
+            "field": "role",
+            "title": "Group"
+          },
+          {
+            "field": "avg",
+            "title": "Average %",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "show2020 || datum.year !== 2020"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.6,
+        "point": {
+          "size": 45,
+          "filled": true
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              2011.6,
+              2025.4
+            ],
+            "nice": false,
+            "zero": false
+          },
+          "axis": {
+            "format": "d",
+            "grid": false,
+            "values": [
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025
+            ],
+            "labelExpr": "width < 420 ? (datum.value % 3 === 0 ? datum.label : '') : datum.label"
+          }
+        },
+        "y": {
+          "field": "share",
+          "type": "quantitative",
+          "title": "% of the year",
+          "scale": {
+            "zero": true,
+            "domainMin": 0
+          }
+        },
+        "color": {
+          "field": "role",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Canon over 30% of investment",
+              "Comparison group"
+            ],
+            "range": [
+              "#b0123a",
+              "#2a3180"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "columns": 1,
+            "labelLimit": 300
+          }
+        },
+        "tooltip": [
+          {
+            "field": "role",
+            "title": "Group"
+          },
+          {
+            "field": "canon_weight",
+            "title": "Canon as share of investment, 2012–2018"
+          },
+          {
+            "field": "year",
+            "title": "Year"
+          },
+          {
+            "field": "share",
+            "title": "% of the year",
+            "format": ".1f"
+          },
+          {
+            "field": "municipalities",
+            "title": "Municipalities"
+          }
+        ]
+      }
+    }
+  ]
+}

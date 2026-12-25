@@ -1,0 +1,171 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Map of Peru by district showing mining canon per inhabitant, with a slider for the year from 2012 to 2026. The highest values are in the southern and central Andes; the Amazon receives almost nothing.",
+  "title": {
+    "text": "Mining canon per inhabitant",
+    "subtitle": [
+      "Current soles per person, by district.",
+      "Grey: district without data or boundary."
+    ],
+    "offset": 12
+  },
+  "width": "container",
+  "height": 560,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "projection": {
+    "type": "mercator"
+  },
+  "params": [
+    {
+      "name": "mapyear",
+      "value": 2025,
+      "bind": {
+        "input": "range",
+        "name": "Year",
+        "min": 2012,
+        "max": 2026,
+        "step": 1
+      }
+    }
+  ],
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/geo/peru_districts_departments.topojson",
+        "format": {
+          "type": "topojson",
+          "feature": "departments"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "#d9dbe3",
+        "tooltip": null
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/clean/peru_mef_canon_district_2012-2026.csv",
+        "format": {
+          "type": "csv",
+          "parse": {
+            "geo_code": "string",
+            "year": "number",
+            "canon_pc": "number"
+          }
+        }
+      },
+      "transform": [
+        {
+          "filter": "datum.year === +mapyear"
+        },
+        {
+          "lookup": "geo_code",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/geo/peru_districts_departments.topojson",
+              "format": {
+                "type": "topojson",
+                "feature": "districts"
+              }
+            },
+            "key": "properties.code"
+          },
+          "as": "geo"
+        },
+        {
+          "filter": "isValid(datum.geo)"
+        },
+        {
+          "calculate": "datum.canon_pc < 10 ? 'Under 10' : datum.canon_pc < 50 ? '10–50' : datum.canon_pc < 200 ? '50–200' : datum.canon_pc < 1000 ? '200–1,000' : datum.canon_pc < 3000 ? '1,000–3,000' : 'Over 3,000'",
+          "as": "band"
+        }
+      ],
+      "mark": {
+        "type": "geoshape",
+        "stroke": "#ffffff",
+        "strokeWidth": 0.12
+      },
+      "encoding": {
+        "shape": {
+          "field": "geo",
+          "type": "geojson"
+        },
+        "color": {
+          "field": "band",
+          "type": "ordinal",
+          "scale": {
+            "domain": [
+              "Under 10",
+              "10–50",
+              "50–200",
+              "200–1,000",
+              "1,000–3,000",
+              "Over 3,000"
+            ],
+            "range": [
+              "#f4eff3",
+              "#f3cdd5",
+              "#e5909f",
+              "#cf4c66",
+              "#a30f35",
+              "#4f0819"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "symbolType": "square",
+            "symbolSize": 150,
+            "symbolStrokeColor": "#8a8fa3",
+            "symbolStrokeWidth": 0.5,
+            "direction": "horizontal",
+            "columns": 3,
+            "title": null
+          }
+        },
+        "tooltip": [
+          {
+            "field": "geo.properties.district",
+            "title": "District"
+          },
+          {
+            "field": "geo.properties.province",
+            "title": "Province"
+          },
+          {
+            "field": "geo.properties.department",
+            "title": "Department"
+          },
+          {
+            "field": "year",
+            "title": "Year"
+          },
+          {
+            "field": "canon_pc",
+            "title": "S/ per person",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/geo/peru_districts_departments.topojson",
+        "format": {
+          "type": "topojson",
+          "feature": "departments"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": null,
+        "stroke": "#6b6f86",
+        "strokeWidth": 0.5,
+        "tooltip": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+## A. Descomposicion aditiva (sin winsorizar y excluyendo municipios extremos)
+2012-18 cap18_pc sin recorte                   suma=0.295 (0.039) p_pre=0.898 
+2012-18 cap18_pc excluye 1% muni-anio extremo  suma=0.294 (0.035) p_pre=0.849 
+2012-18 capno18_pc sin recorte                 suma=0.029 (0.035) p_pre=0.074 
+2012-18 capno18_pc excluye 1% muni-anio extremo suma=0.047 (0.027) p_pre=0.045 
+2012-18 cap_pc sin recorte                     suma=0.324 (0.055) p_pre=0.035 
+2012-18 cap_pc excluye 1% muni-anio extremo    suma=0.341 (0.045) p_pre=0.152 
+2019-26 cap18_pc sin recorte                   suma=0.123 (0.046) p_pre=0.000 
+2019-26 cap18_pc excluye 1% muni-anio extremo  suma=0.117 (0.039) p_pre=0.000 
+2019-26 capno18_pc sin recorte                 suma=-0.008 (0.041) p_pre=0.334 
+2019-26 capno18_pc excluye 1% muni-anio extremo suma=-0.027 (0.031) p_pre=0.476 
+2019-26 cap_pc sin recorte                     suma=0.115 (0.046) p_pre=0.141 
+2019-26 cap_pc excluye 1% muni-anio extremo    suma=0.090 (0.035) p_pre=0.006 
+2023-26 cap18_pc sin recorte                   suma=0.219 (0.054) p_pre=0.387 
+2023-26 cap18_pc excluye 1% muni-anio extremo  suma=0.219 (0.055) p_pre=0.073 
+2023-26 capno18_pc sin recorte                 suma=-0.029 (0.060) p_pre=0.304 
+2023-26 capno18_pc excluye 1% muni-anio extremo suma=-0.059 (0.040) p_pre=0.137 
+2023-26 cap_pc sin recorte                     suma=0.190 (0.042) p_pre=0.117 
+2023-26 cap_pc excluye 1% muni-anio extremo    suma=0.160 (0.057) p_pre=0.069 
+## B. Ponderado por poblacion (total)
+2012-18 cap18_pc pond. pob                     suma=0.187 (0.078) p_pre=0.174 
+2012-18 cap_pc pond. pob                       suma=0.233 (0.090) p_pre=0.029 
+2019-26 cap18_pc pond. pob                     suma=0.148 (0.026) p_pre=0.000 
+2019-26 cap_pc pond. pob                       suma=0.128 (0.029) p_pre=0.027 
+2023-26 cap18_pc pond. pob                     suma=0.227 (0.038) p_pre=0.186 
+2023-26 cap_pc pond. pob                       suma=0.223 (0.043) p_pre=0.579 
+## C. Dosis del anio anterior y del siguiente como controles/placebo
+2012-18 cap18_pc muestra con rezago, base      suma=0.284 (0.056) p_pre=0.636 
+2012-18 cap18_pc + dosis t-1                   suma=0.295 (0.088) p_pre=0.224 coef rezago post=-0.087 (0.066)
+2012-18 cap18_pc + dosis t-1 y t+1             suma=0.326 (0.084) p_pre=0.049 rezago=-0.106 (0.069) FUTURA(placebo)=-0.032 (0.056)
+2012-18 cap_pc muestra con rezago, base        suma=0.400 (0.067) p_pre=0.000 
+2012-18 cap_pc + dosis t-1                     suma=0.397 (0.104) p_pre=0.003 coef rezago post=-0.054 (0.086)
+2012-18 cap_pc + dosis t-1 y t+1               suma=0.474 (0.116) p_pre=0.001 rezago=-0.024 (0.093) FUTURA(placebo)=-0.186 (0.115)
+2019-26 cap18_pc muestra con rezago, base      suma=0.146 (0.033) p_pre=0.000 
+2019-26 cap18_pc + dosis t-1                   suma=0.213 (0.040) p_pre=0.000 coef rezago post=-0.112 (0.065)
+2019-26 cap18_pc + dosis t-1 y t+1             suma=0.160 (0.042) p_pre=0.002 rezago=-0.140 (0.082) FUTURA(placebo)=0.004 (0.028)
+2019-26 cap_pc muestra con rezago, base        suma=0.119 (0.029) p_pre=0.023 
+2019-26 cap_pc + dosis t-1                     suma=0.164 (0.046) p_pre=0.303 coef rezago post=-0.085 (0.072)
+2019-26 cap_pc + dosis t-1 y t+1               suma=0.066 (0.057) p_pre=0.000 rezago=-0.103 (0.088) FUTURA(placebo)=0.026 (0.063)
+2023-26 cap18_pc muestra con rezago, base      suma=0.245 (0.056) p_pre=0.150 
+2023-26 cap18_pc + dosis t-1                   suma=0.293 (0.071) p_pre=0.058 coef rezago post=-0.061 (0.056)
+2023-26 cap18_pc + dosis t-1 y t+1             suma=-0.043 (0.106) p_pre=0.075 rezago=-0.119 (0.068) FUTURA(placebo)=0.134 (0.042)
+2023-26 cap_pc muestra con rezago, base        suma=0.190 (0.060) p_pre=0.094 
+2023-26 cap_pc + dosis t-1                     suma=0.219 (0.077) p_pre=0.244 coef rezago post=-0.157 (0.089)
+2023-26 cap_pc + dosis t-1 y t+1               suma=-0.232 (0.159) p_pre=0.847 rezago=-0.214 (0.109) FUTURA(placebo)=0.146 (0.109)

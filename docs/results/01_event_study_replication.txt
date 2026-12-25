@@ -1,0 +1,15 @@
+2012-18 global [0.211 0.026] submuestra [0.2   0.025] sin recorte [0.295 0.037]
+2019-26 global [0.094 0.021] submuestra [0.098 0.022] sin recorte [0.123 0.032]
+2023-26 global [0.182 0.031] submuestra [0.206 0.035] sin recorte [0.219 0.044]
+cap18_pc   2012-18 suma=0.211 | ub(G=1874) EE=0.026 p_pre=0.847 | prov(G=196) EE=0.024 p_pre=0.714 | dep(G=25) EE=0.027 p_pre=0.145
+cap18_pc   2019-26 suma=0.094 | ub(G=1889) EE=0.021 p_pre=0.000 | prov(G=196) EE=0.032 p_pre=0.000 | dep(G=25) EE=0.031 p_pre=0.000
+cap18_pc   2023-26 suma=0.182 | ub(G=1883) EE=0.031 p_pre=0.253 | prov(G=195) EE=0.039 p_pre=0.080 | dep(G=25) EE=0.045 p_pre=0.197
+cap18_pc   2012-26 suma=0.147 | ub(G=1892) EE=0.015 p_pre=0.000 | prov(G=196) EE=0.025 p_pre=0.000 | dep(G=25) EE=0.024 p_pre=0.000
+capno18_pc 2012-18 suma=0.043 | ub(G=1874) EE=0.023 p_pre=0.009 | prov(G=196) EE=0.023 p_pre=0.003 | dep(G=25) EE=0.022 p_pre=0.035
+capno18_pc 2019-26 suma=-0.014 | ub(G=1889) EE=0.023 p_pre=0.198 | prov(G=196) EE=0.024 p_pre=0.309 | dep(G=25) EE=0.022 p_pre=0.321
+capno18_pc 2023-26 suma=-0.041 | ub(G=1883) EE=0.040 p_pre=0.036 | prov(G=195) EE=0.037 p_pre=0.007 | dep(G=25) EE=0.035 p_pre=0.046
+capno18_pc 2012-26 suma=0.005 | ub(G=1892) EE=0.016 p_pre=0.424 | prov(G=196) EE=0.019 p_pre=0.491 | dep(G=25) EE=0.018 p_pre=0.287
+cap_pc     2012-18 suma=0.313 | ub(G=1874) EE=0.041 p_pre=0.150 | prov(G=196) EE=0.036 p_pre=0.057 | dep(G=25) EE=0.041 p_pre=0.168
+cap_pc     2019-26 suma=0.092 | ub(G=1889) EE=0.034 p_pre=0.045 | prov(G=196) EE=0.037 p_pre=0.033 | dep(G=25) EE=0.033 p_pre=0.008
+cap_pc     2023-26 suma=0.173 | ub(G=1883) EE=0.056 p_pre=0.231 | prov(G=195) EE=0.055 p_pre=0.137 | dep(G=25) EE=0.055 p_pre=0.106
+cap_pc     2012-26 suma=0.181 | ub(G=1892) EE=0.025 p_pre=0.192 | prov(G=196) EE=0.029 p_pre=0.299 | dep(G=25) EE=0.023 p_pre=0.125

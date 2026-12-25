@@ -395,6 +395,29 @@ figure { margin: 0; }
 .figure__source { font-size: 0.85rem; color: var(--muted); }
 .figure__text [data-label]:empty::before { padding: 0.5rem 0.7rem; }
 
+/* ---------- Project: figure groups and chart controls ---------- */
+.figures__group { margin: 1rem 0 -1.5rem; }
+.figures__group:first-child { margin-top: 0; }
+
+/* Menus, buttons and sliders that vega-embed builds from the spec "params".
+   They sit above the chart, on the white panel, in both themes. */
+.figure--annotated > * { min-width: 0; }
+.chart { color-scheme: light; } /* form controls on the white panel */
+.vega-embed .chart-wrapper { display: flex; flex-direction: column; }
+.vega-embed .vega-bindings { order: -1; display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; margin: 0 2.5rem 0.6rem 0; padding: 0 8px; }
+.vega-embed .vega-bindings:empty { display: none; }
+.vega-embed .vega-bind { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.6rem; margin: 0; font-size: 0.9rem; color: #15172b; }
+.vega-embed .vega-bind-name { font-weight: 700; margin: 0; min-width: 0; }
+.vega-embed .vega-bind select {
+  font: inherit; color: #15172b; background: #ffffff; max-width: 100%; min-height: 2.25rem;
+  padding: 0.3rem 0.6rem; border: 1px solid #8a8fa3; border-radius: 8px;
+}
+.vega-embed .vega-bind label { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2.25rem; margin: 0 0.5rem 0 0; cursor: pointer; }
+.vega-embed .vega-bind input[type="radio"],
+.vega-embed .vega-bind input[type="checkbox"] { width: 1.1rem; height: 1.1rem; margin: 0; accent-color: var(--carmine); }
+.vega-embed .vega-bind input[type="range"] { width: min(16rem, 55vw); accent-color: var(--carmine); }
+.vega-embed .vega-bind :focus-visible { outline-color: var(--indigo-700); }
+
 /* ---------- Development placeholders ----------
    Empty elements with data-label show a "Pending" box; it disappears when
    the chart renders or the text is written. Anything still visible before
