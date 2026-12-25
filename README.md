@@ -33,6 +33,7 @@ notebooks/                public Colab notebooks (project)
 notebooks/portfolio/      public Colab notebooks (portfolio)
 scripts/project/          analysis scripts of the project (run_all.sh runs them in order)
 scripts/project/fetch/    scripts that downloaded the sources and built data/raw/t1/
+docs/regressions.md       regression tables behind figures 3 and 6
 docs/results/             output of each analysis script
 docs/codebook.md          variables, units, sources and transformations
 docs/portafolio_CC_2025.md  task requirements and checklists (working document)
@@ -54,7 +55,8 @@ Save the photo as `assets/images/david-vegas.jpg` (square, at least 600x600 px, 
 python -m venv .venv
 .venv\Scripts\activate          # Windows  (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
-bash scripts/project/run_all.sh    # rebuilds docs/results/ and data/clean/ from data/raw/t1/
+bash scripts/project/run_all.sh    # rebuilds docs/results/, docs/regressions.md and data/clean/ from data/raw/t1/
+bash scripts/project/run_all.sh --scrape    # the same, after refreshing the EFS list from GOV.UK
 ```
 
 The same steps run in the browser with `notebooks/project_replication.ipynb` (Colab).
@@ -84,7 +86,7 @@ The same steps run in the browser with `notebooks/project_replication.ipynb` (Co
 | S3 | INEI (Peru), district population | XLSX | `data/raw/t1/panel.csv.gz` |
 | S4 | MHCLG (England), revenue outturn | CSV and XLSX | `data/raw/t1/eng_panel_largo.csv` |
 | S5 | MHCLG (England), capital payments and receipts | ODS | `data/raw/t1/eng_cap_trim.csv` |
-| S6 | MHCLG (England), Exceptional Financial Support | GOV.UK pages | `data/raw/t1/efs_all.csv` |
+| S6 | MHCLG (England), Exceptional Financial Support | Web scraping of GOV.UK pages: `00_scrape_efs.py`, `notebooks/efs_scraper.ipynb` | `data/raw/t1/efs_all.csv` |
 | S7 | juaneladio/peru-geojson, district boundaries (unofficial) | GitHub | `data/geo/peru_districts_departments.topojson` |
 
 ## Use of AI tools

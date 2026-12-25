@@ -53,10 +53,10 @@ Inglaterra     2024-25 14.80 22.35 23.08 39.77
 Inglaterra     2025-26 14.98 23.09 24.17 37.75
 efs      False  True 
 fy                   
-2022-23   37.3   37.1
-2023-24   38.3   41.0
-2024-25   38.8   42.7
-2025-26   37.4   38.7
+2022-23   37.5   36.5
+2023-24   38.4   40.6
+2024-25   38.8   42.6
+2025-26   37.6   38.4
 ## Concentracion del canon
 2018 top 10 munis 21.8 top 10% 73.8 % poblacion top10% 20.4 sin canon 154
 2025 top 10 munis 21.7 top 10% 74.7 % poblacion top10% 22.1 sin canon 0

@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Bar chart of the yearly probability that an English council receives Exceptional Financial Support for the first time, by quartile of reserves two years earlier. It is 12.3 percent in the lowest quartile and between 1.3 and 2.1 percent in the others.",
+  "description": "Bar chart of the yearly probability that an English council receives Exceptional Financial Support for the first time, by quartile of reserves two years earlier. It is 12.7 percent in the lowest quartile and between 1.3 and 2.1 percent in the others.",
   "title": {
     "text": "First-time EFS by level of reserves",
     "subtitle": [

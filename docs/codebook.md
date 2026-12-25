@@ -27,3 +27,9 @@ One row per variable in `data/clean/`. Update it in the same commit as the data.
 | `england_mhclg_first_efs_by_reserves_2020-2026.csv` | rate, low, high | number | % per year | First-time EFS over council-years, with 95% Wilson interval | S4, S6 | README | Councils leave after their first EFS; withdrawn requests are not counted |
 | `england_mhclg_first_efs_by_reserves_2020-2026.csv` | first_efs, council_years | integer |  | Numerator and denominator of the rate | S4, S6 | README |  |
 | `england_mhclg_first_efs_by_reserves_2020-2026.csv` | median_reserves | number | % of net spending | Median reserves in the quartile | S4 | README |  |
+| `data/raw/t1/efs_all.csv` | fy | text |  | Financial year of the EFS decision | S6 | README | Year of the page, except decisions added later to the page of a past year |
+| `data/raw/t1/efs_all.csv` | la, k | text |  | Authority as written on the page; simplified name used to match other files | S6 | README | Lower case, without words such as "council" |
+| `data/raw/t1/efs_all.csv` | txt | text |  | Text of the decision; " \| " marks a line break | S6 | README | None |
+| `data/raw/t1/efs_all.csv` | m | number | £ million | First amount in the text | S6 | README | Not used in the figures |
+| `data/raw/t1/efs_all.csv` | section | text |  | Heading above the table; empty for the main table | S6 | README | None |
+| `data/raw/t1/efs_all.csv` | page_year, url, scraped_on | text |  | Page of origin and date of reading | S6 | README | None |
