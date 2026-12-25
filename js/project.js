@@ -27,8 +27,19 @@ async function loadProjectSpec(path) {
   return JSON.parse(text.replaceAll(RAW_BASE, ""));
 }
 
+// Safari (and every browser on iPhone and iPad) can leave parts of an SVG chart
+// unpainted when a control changes it, so bars look cut until the page scrolls.
+// There, draw on canvas, which is repainted whole. Canvas text needs its font
+// loaded beforehand.
+const IS_WEBKIT = "GestureEvent" in window || /iP(hone|ad|od)/.test(navigator.userAgent);
+const FIGURE_OPTIONS = IS_WEBKIT ? { renderer: "canvas" } : {};
+const fontsReady = IS_WEBKIT && document.fonts
+  ? Promise.all(["400", "600", "700"].map((w) => document.fonts.load(`${w} 12px "Bricolage Grotesque"`))).catch(() => {})
+  : Promise.resolve();
+
 async function drawFigure({ target, spec }) {
-  await embedChart(target, await loadProjectSpec(spec).catch(() => spec));
+  await fontsReady;
+  await embedChart(target, await loadProjectSpec(spec).catch(() => spec), FIGURE_OPTIONS);
 }
 
 // The district map is the heaviest figure. Draw it last so it does not hold up
