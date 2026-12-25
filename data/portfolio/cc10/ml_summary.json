@@ -1,0 +1,84 @@
+{
+  "years": "2019-2025",
+  "municipalities": 1871,
+  "seed": 434,
+  "k": 3,
+  "silhouette": {
+    "2": 0.211,
+    "3": 0.229,
+    "4": 0.21,
+    "5": 0.2,
+    "6": 0.197
+  },
+  "cluster_medians": [
+    {
+      "cluster": 1,
+      "dec_share": 19.7,
+      "h1_share": 37.3,
+      "canon_dep": 14.0,
+      "canon_pc": 1.8,
+      "cap_pc": 599.6,
+      "n": 573
+    },
+    {
+      "cluster": 2,
+      "dec_share": 20.3,
+      "h1_share": 34.5,
+      "canon_dep": 60.8,
+      "canon_pc": 312.2,
+      "cap_pc": 1410.2,
+      "n": 654
+    },
+    {
+      "cluster": 3,
+      "dec_share": 29.1,
+      "h1_share": 25.0,
+      "canon_dep": 19.8,
+      "canon_pc": 66.2,
+      "cap_pc": 1207.4,
+      "n": 644
+    }
+  ],
+  "anomalies": 57,
+  "contamination": 0.03,
+  "rf_test_r2": 0.116,
+  "rf_train_n": 1403,
+  "rf_test_n": 468,
+  "robustness_poverty": {
+    "municipalities": 1870,
+    "corr_poverty_dec_share": 0.004,
+    "poverty_median_by_cluster": {
+      "1": 31.4,
+      "2": 31.7,
+      "3": 38.6
+    },
+    "poverty_median_unusual": 28.5,
+    "poverty_median_typical": 34.6,
+    "rf_without_poverty": {
+      "test_r2": 0.128,
+      "importance": {
+        "log_canon_pc": 0.027,
+        "canon_dep": 0.058,
+        "log_cap_pc": 0.162,
+        "log_pop": 0.309
+      }
+    },
+    "rf_with_poverty": {
+      "test_r2": 0.122,
+      "importance": {
+        "log_canon_pc": 0.033,
+        "canon_dep": 0.063,
+        "log_cap_pc": 0.166,
+        "log_pop": 0.282,
+        "poverty": 0.022
+      }
+    },
+    "silhouette_with_poverty": {
+      "2": 0.181,
+      "3": 0.198,
+      "4": 0.183,
+      "5": 0.169,
+      "6": 0.164
+    }
+  }
+}

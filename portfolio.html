@@ -23,6 +23,7 @@
   <script defer src="js/charts.js"></script>
   <script defer src="js/portfolio.js"></script>
   <script defer src="js/cc4-improved.js"></script>
+  <script defer src="js/cc10-ml.js"></script>
   <script defer src="js/checks.js"></script>
 </head>
 <!--
@@ -257,8 +258,16 @@
             <h3>Machine learning</h3>
             <!-- TENGO PENDIENTE 15 · hipótesis, máx. 25 palabras -->
             <p class="author-text" data-limit="25" data-label="Hypothesis"></p>
-            <p><a class="notebook-link" href="#">Google Colab notebook: machine learning</a></p>
-            <figure class="figure"><div id="cc10-ml" class="chart" data-label="CC10 machine learning chart"></div></figure>
+            <p><a class="notebook-link" href="https://colab.research.google.com/github/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/notebooks/portfolio/cc10_machine_learning.ipynb">Google Colab notebook: machine learning</a></p>
+            <figure class="figure">
+              <div id="cc10-ml-views" class="sector-toggles" role="group" aria-label="Choose the machine learning model"></div>
+              <div id="cc10-ml" class="chart" data-label="CC10 machine learning chart"></div>
+              <figcaption class="figure__caption">
+                <span><strong>Models:</strong> k-means (groups), isolation forest (unusual cases) and random forest (prediction), scikit-learn, on 1,871 municipalities, 2019–2025. The buttons change the model.</span>
+                <span>Source: own estimates with MEF open data, INEI population and the INEI district poverty map 2018 (robustness check and tooltip).</span>
+                <span class="figure__links"><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/data/portfolio/cc10/ml_municipalities.csv">Data</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/scripts/portfolio/cc10_machine_learning.py">Code</a><a href="https://colab.research.google.com/github/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/notebooks/portfolio/cc10_machine_learning.ipynb">Notebook</a></span>
+              </figcaption>
+            </figure>
             <!-- TENGO PENDIENTE 16 · qué encontraste, máx. 25 palabras -->
             <p class="author-text" data-limit="25" data-label="Finding"></p>
           </div>

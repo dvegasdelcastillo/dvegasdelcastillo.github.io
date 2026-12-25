@@ -1,0 +1,32 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Machine learning, view 3 of 3: bar chart of permutation importance from a random forest that predicts the share of investment spent in December, with 95% intervals, measured on held-out municipalities.",
+  "padding": 5,
+  "width": "container",
+  "height": 340,
+  "autosize": { "type": "fit", "contains": "padding" },
+  "title": { "text": "Random forest: what predicts December spending?", "subtitle": "Permutation importance on held-out municipalities (fall in R² when a variable is shuffled), 95% interval", "anchor": "start", "fontSize": 15, "subtitleFontSize": 11 },
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc10/ml_importance.csv",
+    "format": { "type": "csv", "parse": { "importance": "number", "low": "number", "high": "number" } }
+  },
+  "encoding": {
+    "y": { "field": "variable", "type": "nominal", "sort": null, "axis": { "title": null, "labelLimit": 220 } }
+  },
+  "layer": [
+    {
+      "mark": { "type": "bar", "color": "#6CB8E6", "height": { "band": 0.6 } },
+      "encoding": {
+        "x": { "field": "importance", "type": "quantitative", "axis": { "title": "Fall in R² when shuffled", "format": ".2f" } },
+        "tooltip": [
+          { "field": "variable", "title": "Variable" },
+          { "field": "importance", "format": ".3f", "title": "Importance" },
+          { "field": "low", "format": ".3f", "title": "95% low" },
+          { "field": "high", "format": ".3f", "title": "95% high" }
+        ]
+      }
+    },
+    { "mark": { "type": "rule", "strokeWidth": 2 }, "encoding": { "x": { "field": "low", "type": "quantitative" }, "x2": { "field": "high" } } },
+    { "mark": { "type": "rule", "strokeDash": [3, 3], "opacity": 0.6 }, "encoding": { "x": { "datum": 0 } } }
+  ]
+}

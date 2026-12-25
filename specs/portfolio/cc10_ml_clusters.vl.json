@@ -1,0 +1,48 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "padding": 5,
+  "width": "container",
+  "height": 340,
+  "autosize": { "type": "fit", "contains": "padding" },
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc10/ml_municipalities.csv",
+    "format": { "type": "csv", "parse": { "cluster": "number", "anomaly_score": "number", "dec_share": "number", "h1_share": "number", "canon_dep": "number", "canon_pc": "number", "cap_pc": "number", "pop": "number", "poverty": "number" } }
+  },
+  "description": "Machine learning, view 1 of 3: scatter plot of 1,871 Peruvian municipalities, canon per person against the share of investment spent in December, 2019 to 2025, coloured by the three groups found by k-means.",
+  "title": { "text": "K-means: three groups of municipalities", "subtitle": "Grouped by timing and funding of investment, 2019–2025. Click the legend to isolate a group.", "anchor": "start", "fontSize": 15, "subtitleFontSize": 11 },
+  "transform": [
+    { "calculate": "datum.cluster == 1 ? 'Group 1' : datum.cluster == 2 ? 'Group 2' : 'Group 3'", "as": "group_label" },
+    { "calculate": "datum.anomaly == 'True' ? 'Unusual' : 'Typical'", "as": "anomaly_label" }
+  ],
+  "params": [{ "name": "pick", "select": { "type": "point", "fields": ["group_label"] }, "bind": "legend" }],
+  "mark": { "type": "circle", "size": 28, "stroke": "#ffffff", "strokeWidth": 0.3 },
+  "encoding": {
+    "x": {
+      "field": "canon_pc", "type": "quantitative",
+      "scale": { "type": "symlog", "constant": 1 },
+      "axis": { "title": "Canon per person per year, 2019–2025 (soles, symmetric log scale)", "values": [0, 10, 100, 1000, 10000], "format": ",.0f", "grid": false }
+    },
+    "y": {
+      "field": "dec_share", "type": "quantitative", "scale": { "domain": [0, 100] },
+      "axis": { "title": "Investment spent in December (%)" }
+    },
+    "tooltip": [
+      { "field": "district", "title": "District" },
+      { "field": "department", "title": "Department" },
+      { "field": "group_label", "title": "Group" },
+      { "field": "anomaly_label", "title": "Isolation forest" },
+      { "field": "dec_share", "format": ".1f", "title": "Spent in December (%)" },
+      { "field": "h1_share", "format": ".1f", "title": "Spent January–June (%)" },
+      { "field": "canon_dep", "format": ".1f", "title": "Investment paid with canon (%)" },
+      { "field": "canon_pc", "format": ",.0f", "title": "Canon per person (S/)" },
+      { "field": "pop", "format": ",.0f", "title": "Population" },
+      { "field": "poverty", "format": ".1f", "title": "Monetary poverty 2018 (%, INEI)" }
+    ],
+    "color": {
+      "field": "group_label", "type": "nominal", "title": null,
+      "scale": { "domain": ["Group 1", "Group 2", "Group 3"], "range": ["#6CB8E6", "#E07B00", "#4B1D7A"] },
+      "legend": { "orient": "top", "direction": "horizontal" }
+    },
+    "opacity": { "condition": { "param": "pick", "value": 0.8 }, "value": 0.08 }
+  }
+}

@@ -14,7 +14,7 @@
       "October 2025 to October 2026"
     ],
     "anchor": "middle",
-    "fontSize": 15,
+    "fontSize": 12,
     "color": "#323132",
     "subtitleFontSize": 11,
     "subtitleColor": "#666666",
@@ -152,7 +152,7 @@
           "type": "quantitative",
           "scale": {
             "domain": [
-              -0.25,
+              -0.5,
               1
             ],
             "nice": false

@@ -36,7 +36,7 @@ INEI's census boundaries have no demarcation effect ([Law 27795](https://www2.co
 
 Variables, units and transformations are in the [codebook](docs/codebook.md). Amounts are in current prices; per inhabitant, with the population of 2018 or the first year available.
 
-**Portfolio sources.** CC1: UK GDP<!-- TENGO PENDIENTE 04 · add the source of this series -->, and unemployment from the [Economics Observatory](https://www.economicsobservatory.com/) API. CC2: inflation from the same API. CC3: World Bank, World Development Indicators. CC4: [Office for National Statistics](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026). CC5: [Trading Economics](https://tradingeconomics.com/peru/indicators), by web scraping. CC9 and the heat map of CC10 reuse figures 1 to 3 of the project (S1–S3, S7). CC6 to CC8 and the machine learning part of CC10 are in progress.
+**Portfolio sources.** CC1: UK GDP (serie UKNGDP) from ONS via FRED API, and unemployment from the [Economics Observatory](https://www.economicsobservatory.com/) API. CC2: inflation from the same API. CC3: World Bank, World Development Indicators. CC4: [Office for National Statistics](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026). CC5: [Trading Economics](https://tradingeconomics.com/peru/indicators), by web scraping. CC9 and the heat map of CC10 reuse figures 1 to 3 of the project (S1–S3, S7). CC6 to CC8 and the machine learning part of CC10 are in progress.
 
 ## Method
 
