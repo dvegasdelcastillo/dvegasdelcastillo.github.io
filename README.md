@@ -17,7 +17,7 @@
 ## Key terms
 
 - **Mining canon:** half of the income tax paid by mining companies in Peru, shared with the governments of the area. Local governments must spend it on investment ([DS 005-2002-EF](https://www.mef.gob.pe/es/por-instrumento/decreto-supremo/1914-d-s-n-005-2002-ef/file), articles 2 and 8).
-- **Advance payment:** since 2019, part of the canon arrives early in the year ([DS 033-2019-EF](https://www.mef.gob.pe/es/por-instrumento/decreto-supremo/19236-decreto-supremo-n-033-2019-ef/file), [DU 016-2019](https://mef.gob.pe/es/normatividad-sp-9867/por-instrumento/decretos-de-urgencia/21199-decreto-de-urgencia-n-016-2019-2/file), fourth final complementary provision).
+- **Advance payment:** since 2019, part of the canon arrives early in the year ([DS 033-2019-EF](https://www.mef.gob.pe/es/por-instrumento/decreto-supremo/19236-decreto-supremo-n-033-2019-ef/file), [DU 016-2019](https://mef.gob.pe/es/normatividad-sp-9867/por-instrumento/decretos-de-urgencia/21199-decreto-de-urgencia-n-016-2019-2/file), which adds the fourth final provision to Legislative Decree 1441).
 - **EFS:** Exceptional Financial Support, agreed case by case with English councils (local authorities) that say they cannot balance their budget.
 
 ## Data
