@@ -213,10 +213,28 @@
         <section class="cc" id="cc9" aria-labelledby="cc9-title">
           <h2 class="cc__heading" id="cc9-title"><span class="cc__code">CC9<span class="visually-hidden">:</span></span> <span class="cc__name">Interactive charts</span></h2>
           <p class="cc__task">Two interactive charts.</p>
-          <!-- Slider, desplegable, leyenda clicable u otra interactividad. Tooltip y selección simple de color NO cuentan. -->
+          <!-- Cuentan: deslizador, menú, botones y leyenda clicable. Tooltip y selección simple de color NO cuentan. -->
           <div class="chart-grid chart-grid--two">
-            <figure class="figure"><div id="cc9-1" class="chart" data-label="CC9 interactive chart 1"></div></figure>
-            <figure class="figure"><div id="cc9-2" class="chart" data-label="CC9 interactive chart 2"></div></figure>
+            <figure class="figure">
+              <div id="cc9-1" class="chart" data-label="CC9 interactive chart 1"></div>
+              <!-- TENGO PENDIENTE 31 · qué ve el lector, máx. 25 palabras (la tarea no lo exige; si no lo quieres, borra este <p>) -->
+              <p class="commentary author-text" data-limit="25" data-label="Commentary on CC9 chart 1"></p>
+              <figcaption class="figure__caption">
+                <span><strong>Interactivity:</strong> slider to change year, 2012 to 2026.</span>
+                <span>Sources: MEF (canon); INEI (population and census boundaries). Same as figure 2 of the <a href="project.html#figure-2">project</a>.</span>
+                <span class="figure__links"><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/specs/project/p02_canon_map.vl.json">Spec</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/data/clean/peru_mef_canon_district_2012-2026.csv">Data</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/scripts/project/build_figures.py">Code</a><a href="https://colab.research.google.com/github/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/notebooks/project_replication.ipynb">Notebook</a></span>
+              </figcaption>
+            </figure>
+            <figure class="figure">
+              <div id="cc9-2" class="chart" data-label="CC9 interactive chart 2"></div>
+              <!-- TENGO PENDIENTE 32 · qué ve el lector, máx. 25 palabras (la tarea no lo exige; si no lo quieres, borra este <p>) -->
+              <p class="commentary author-text" data-limit="25" data-label="Commentary on CC9 chart 2"></p>
+              <figcaption class="figure__caption">
+                <span><strong>Interactivity:</strong> buttons to change the investment type, legend that isolates an specific period, and a guide line by month.</span>
+                <span>Source: own estimates with MEF open data, 1,859 municipalities. Same as 3 of the <a href="project.html#figure-3">project</a>.</span>
+                <span class="figure__links"><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/specs/project/p03_response_curve.vl.json">Spec</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/data/clean/peru_mef_cumulative_response_2014-2025.csv">Data</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/scripts/project/13_royalties_control.py">Code</a><a href="https://colab.research.google.com/github/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/notebooks/project_replication.ipynb">Notebook</a></span>
+              </figcaption>
+            </figure>
           </div>
         </section>
 
@@ -226,7 +244,16 @@
           <div class="cc__part">
             <h3>Advanced analytics chart</h3>
             <!-- Bubble, distribución, detrended/regresión, shock, DiD o heat map. -->
-            <figure class="figure"><div id="cc10-advanced" class="chart" data-label="CC10 advanced analytics chart"></div></figure>
+            <figure class="figure">
+              <div id="cc10-advanced" class="chart" data-label="CC10 advanced analytics chart"></div>
+              <!-- TENGO PENDIENTE 33 · qué ve el lector, máx. 25 palabras (la tarea no lo exige; si no lo quieres, borra este <p>) -->
+              <p class="commentary author-text" data-limit="25" data-label="Commentary on the CC10 heat map"></p>
+              <figcaption class="figure__caption">
+                <span><strong>Technique:</strong> heat map. Colour shows the share of the year’s canon paid in each month; the menu changes the department.</span>
+                <span>Source: MEF open data. Same as figure 1 of the <a href="project.html#figure-1">project</a>.</span>
+                <span class="figure__links"><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/specs/project/p01_canon_calendar.vl.json">Spec</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/data/clean/peru_mef_canon_department_month_2012-2026.csv">Data</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/scripts/project/build_figures.py">Code</a><a href="https://colab.research.google.com/github/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/notebooks/project_replication.ipynb">Notebook</a></span>
+              </figcaption>
+            </figure>
           </div>
           <div class="cc__part">
             <h3>Machine learning</h3>

@@ -27,11 +27,23 @@ const PORTFOLIO_CHARTS = [
 
   // CC7 — Maps (Scotland, Wales)
   // CC8 — Big Data (LRPD / AutoCPI)
-  // CC9 — Interactive charts
-  // CC10 — Advanced analytics and machine learning
+  // CC10 — Machine learning
 ];
 
 embedAll(PORTFOLIO_CHARTS);
+
+// CC9 and the advanced chart of CC10 reuse figures of the project, as the tasks
+// allow. They read the same specs as project.html, so both pages always match.
+// The district map is the heaviest chart, **lo pongo al final para que no demore lo otro**.
+const SHARED_FIGURES = [
+  { target: "#cc9-2", spec: "specs/project/p03_response_curve.vl.json" },
+  { target: "#cc10-advanced", spec: "specs/project/p01_canon_calendar.vl.json" },
+  { target: "#cc9-1", spec: "specs/project/p02_canon_map.vl.json" }
+];
+
+(async function () {
+  for (const figure of SHARED_FIGURES) await embedFigure(figure);
+})();
 
 // Highlight the challenge currently on screen in the CC1–CC10 navigation
 const ccLinks = document.querySelectorAll(".cc-nav a");

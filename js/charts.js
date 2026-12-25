@@ -101,10 +101,39 @@ function fitStackedChart(el, view) {
   new ResizeObserver(resize).observe(el);
 }
 
+// ---------- Local data and Safari ----------
+// Published specs point to raw.githubusercontent.com. When the site runs on
+// this computer (Live Server), read the local copies of the data instead, so
+// changes can be checked before pushing them.
+const RAW_BASE = "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/";
+const IS_LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname);
+
+async function loadSpec(path) {
+  if (!IS_LOCAL || typeof path !== "string") return path;
+  const text = await (await fetch(path)).text();
+  return JSON.parse(text.replaceAll(RAW_BASE, ""));
+}
+
+// Safari (and every browser on iPhone and iPad) can leave parts of an SVG chart
+// unpainted when a control changes it, so bars look cut until the page scrolls.
+// There, draw on canvas, which is repainted whole. Canvas text needs its font
+// loaded beforehand.
+const IS_WEBKIT = "GestureEvent" in window || /iP(hone|ad|od)/.test(navigator.userAgent);
+const FIGURE_OPTIONS = IS_WEBKIT ? { renderer: "canvas" } : {};
+const fontsReady = IS_WEBKIT && document.fonts
+  ? Promise.all(["400", "600", "700"].map((w) => document.fonts.load(`${w} 12px "Bricolage Grotesque"`))).catch(() => {})
+  : Promise.resolve();
+
+// For charts with menus, buttons or sliders (project.html; CC9 and CC10 in portfolio.html)
+async function embedFigure({ target, spec }) {
+  await fontsReady;
+  await embedChart(target, await loadSpec(spec).catch(() => spec), FIGURE_OPTIONS);
+}
+
 /**
  * Embed a list of charts with a single loop.
  * @param {{target: string, spec: string|object}[]} charts
  */
 function embedAll(charts) {
-  charts.forEach(({ target, spec }) => embedChart(target, spec));
+  charts.forEach(async ({ target, spec }) => embedChart(target, await loadSpec(spec).catch(() => spec)));
 }
