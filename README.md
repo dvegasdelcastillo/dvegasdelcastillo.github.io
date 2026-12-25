@@ -32,6 +32,8 @@
 | S6 | MHCLG (England), EFS decisions | 2020-21 to 2026-27 | Web scraping of [GOV.UK pages](https://www.gov.uk/government/collections/exceptional-financial-support-for-local-authorities) | `efs_all.csv` |
 | S7 | INEI (Peru), census boundaries, for reference only | Updated to 2023 | GeoPackage from [ide.inei.gob.pe](https://ide.inei.gob.pe/), 6 March 2026, read 25 December 2026 | In [`data/geo/`](data/geo/) |
 
+INEI's census boundaries have no demarcation effect ([Law 27795](https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/368F16CBD78F0968052586F20021A864/$FILE/LEY-27795.pdf), fifth transitional and final provision, as amended by Law 30918), but they are the ones used to share the canon among districts ([DS 005-2002-EF](https://www.mef.gob.pe/es/por-instrumento/decreto-supremo/1914-d-s-n-005-2002-ef/file), article 3).
+
 Variables, units and transformations are in the [codebook](docs/codebook.md). Amounts are in current prices; per inhabitant, with the population of 2018 or the first year available.
 
 **Portfolio sources.** CC1: UK GDP<!-- TENGO PENDIENTE 04 · add the source of this series -->, and unemployment from the [Economics Observatory](https://www.economicsobservatory.com/) API. CC2: inflation from the same API. CC3: World Bank, World Development Indicators. CC4: [Office for National Statistics](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/december2025). CC5: [Trading Economics](https://tradingeconomics.com/peru/indicators), by web scraping. CC6 to CC10 are in progress.
@@ -101,10 +103,13 @@ Clean files are tidy and named `{country}_{source}_{level}_{period}.csv`. Bootst
 
 ## Licence and attribution
 
-- **Code:** [MIT licence](LICENSE). It does not cover the written text or the photo.
-- **UK data:** contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/): MHCLG (S4–S6) and ONS (CC4, including the original chart).
-- **Peruvian data:** MEF and INEI (S1–S3, S7). INEI's census boundaries have no legal effect (Law 27795), but the canon is shared using them (DS 005-2002-EF, article 3).
-- **Other portfolio data:** terms of each source.
+- **Code** (HTML, CSS, JavaScript, Python, notebooks and Vega-Lite specs) **and its documentation:** [MIT licence](LICENSE).
+- **Website text and images of the figures** (except the original ONS chart in CC4): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit: Vegas Del Castillo, D. (2026), with a link to the site.
+- **Profile photo:** © David Vegas Del Castillo, all rights reserved.
+- **Data, original and derived** (`data/`): terms of each source. Please credit the source and this repository.
+  - **UK:** contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/): MHCLG (S4–S6) and ONS (CC4, including the original chart).
+  - **Peru:** MEF (S1, S2) and INEI (S3, S7), under the terms published by each institution.
+  - **Other portfolio sources:** see "Portfolio sources" above.
 
 ## Use of AI tools
 
