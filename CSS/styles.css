@@ -326,9 +326,9 @@ figure { margin: 0; }
   display: inline-flex; align-items: center; gap: 0.45rem;
   padding: 0.3rem 0.8rem; border-radius: 999px; cursor: pointer;
   font: inherit; font-size: 0.85rem; color: var(--muted);
-  background: transparent; border: 2px dashed var(--sector);
+  background: transparent; border: 2px dashed var(--sector); border-color: color-mix(in srgb, var(--sector) 60%, var(--muted));
 }
-.sector-toggle__dot { width: 0.65rem; height: 0.65rem; border-radius: 50%; border: 2px solid var(--sector); }
+.sector-toggle__dot { width: 0.65rem; height: 0.65rem; border-radius: 50%; border: 2px solid var(--sector); box-shadow: 0 0 0 1px var(--muted); }
 .sector-toggle[aria-pressed="true"] { border-style: solid; color: var(--text); font-weight: 700; }
 .sector-toggle[aria-pressed="true"] .sector-toggle__dot { background: var(--sector); }
 

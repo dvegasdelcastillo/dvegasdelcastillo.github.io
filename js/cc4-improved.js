@@ -1,17 +1,16 @@
 // ==========================================================================
 // cc4-improved.js — CC4 improved chart: buttons show or hide each sector.
 // Restored from the previous version (js/portfolio-charts.js, branch
-// archivo-intento-anterior). Changes: the data now come from the same CSV as
-// the replication (no hand-typed values), the spec lives in
-// specs/portfolio/cc4_2.vl.json, and the buttons are styled in CSS with
-// aria-pressed for screen readers.
-// AI-assisted: Claude (Anthropic), 2026-12-10, port of David's earlier code
+// archivo-intento-anterior). Changes: the spec lives in specs/portfolio/cc4_2.vl.json, 
+// and the buttons are styled in CSS with aria-pressed for screen readers.
+// Colours chosen to stay apart for colour-blind readers; keep them equal to
+// the range in the spec.
 // ==========================================================================
 
 const CC4_SECTORS = {
-  services:     { label: "Services",     color: "#179FDB", active: true },
-  production:   { label: "Production",   color: "#E6224B", active: true },
-  construction: { label: "Construction", color: "#00A767", active: true }
+  services:     { label: "Services",     color: "#6CB8E6", active: true },
+  production:   { label: "Production",   color: "#E07B00", active: true },
+  construction: { label: "Construction", color: "#4B1D7A", active: true }
 };
 
 let cc4BaseSpec = null;
@@ -21,8 +20,8 @@ async function renderCC4Improved() {
   if (!legendEl) return;
 
   if (!cc4BaseSpec) {
-    const res = await fetch("specs/portfolio/cc4_2.vl.json");
-    cc4BaseSpec = await res.json();
+    const source = await loadSpec("specs/portfolio/cc4_2.vl.json"); // local data in Live Server
+    cc4BaseSpec = typeof source === "string" ? await (await fetch(source)).json() : source;
   }
 
   legendEl.innerHTML = Object.entries(CC4_SECTORS).map(([key, s]) => `
