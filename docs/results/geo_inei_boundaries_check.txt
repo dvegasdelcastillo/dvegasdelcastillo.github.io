@@ -1,0 +1,16 @@
+Check of the INEI boundaries against the MEF district data
+Run: 2026-12-25
+Source: INEI, Infraestructura de Datos Espaciales (https://ide.inei.gob.pe/), Límites departamental, provincial y distrital (actualizado al 2023)
+
+INEI polygons: 25 departments, 196 provinces, 1890 districts
+MEF districts in peru_mef_canon_district_2012-2026.csv: 1892
+Matched: 1890
+In MEF data but not in the INEI map (2): 130112, 160405
+In the INEI map but not in MEF data (0):
+
+Previous map (juaneladio/peru-geojson, INEI 2007): 1826 districts
+New districts covered now: 66
+Codes of the previous map missing now: 160109, 160114
+
+Output: data/geo/peru_districts_departments.topojson (669 KB)
+Settings: quantize=10000, simplify=0.008

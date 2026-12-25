@@ -7,3 +7,6 @@ scipy>=1.11
 statsmodels>=0.14
 pyfixest==0.70.1
 beautifulsoup4>=4.12
+geopandas>=1.0
+pyogrio>=0.10
+topojson>=1.9

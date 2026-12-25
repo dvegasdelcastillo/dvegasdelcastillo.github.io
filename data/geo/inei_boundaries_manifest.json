@@ -1,0 +1,34 @@
+{
+  "source": "INEI, Infraestructura de Datos Espaciales (https://ide.inei.gob.pe/)",
+  "title": "Límites departamental, provincial y distrital (actualizado al 2023)",
+  "accessed": "2026-12-25",
+  "files": [
+    {
+      "level": "Departamento",
+      "url": "https://ide.inei.gob.pe/files/Departamento.rar",
+      "last_modified": "Fri, 06 Mar 2026 20:13:48 GMT",
+      "bytes": 2763519,
+      "sha256": "c6c2b3075229e1b4bfb33e9bfe4979d0a71dbf452f4b04b7c831928bdfc574da",
+      "gpkg": "DEPARTAMENTO.gpkg",
+      "gpkg_sha256": "6666b1d5b2c4a5512a3f6f26f4b6260dcf969436df3de92cde6cb034d7c83931"
+    },
+    {
+      "level": "Provincia",
+      "url": "https://ide.inei.gob.pe/files/Provincia.rar",
+      "last_modified": "Fri, 06 Mar 2026 20:13:47 GMT",
+      "bytes": 5591257,
+      "sha256": "e267ab37ecbce3ed351e983a498ead730eeba08158238bcb1c192442402ebd8d",
+      "gpkg": "PROVINCIA.gpkg",
+      "gpkg_sha256": "7018ffe870f56a439245f9a8073346ef815f0bb36228abd70fc6f5decbf81da6"
+    },
+    {
+      "level": "Distrito",
+      "url": "https://ide.inei.gob.pe/files/Distrito.rar",
+      "last_modified": "Fri, 06 Mar 2026 20:13:47 GMT",
+      "bytes": 13053124,
+      "sha256": "ae22428029000d801b3d68afd0914ba94ca40a789a9b56231f6131a75abb9654",
+      "gpkg": "DISTRITO.gpkg",
+      "gpkg_sha256": "b4b6485e4161ce4413bf118f39411071f7627d979a4c271acb35103f1d3e2756"
+    }
+  ]
+}

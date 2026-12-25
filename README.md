@@ -87,7 +87,7 @@ The same steps run in the browser with `notebooks/project_replication.ipynb` (Co
 | S4 | MHCLG (England), revenue outturn | CSV and XLSX | `data/raw/t1/eng_panel_largo.csv` |
 | S5 | MHCLG (England), capital payments and receipts | ODS | `data/raw/t1/eng_cap_trim.csv` |
 | S6 | MHCLG (England), Exceptional Financial Support | Web scraping of GOV.UK pages: `00_scrape_efs.py`, `notebooks/efs_scraper.ipynb` | `data/raw/t1/efs_all.csv` |
-| S7 | juaneladio/peru-geojson, district boundaries (unofficial) | GitHub | `data/geo/peru_districts_departments.topojson` |
+| S7 | INEI (Peru), departmental, provincial and district census boundaries, updated to 2023 (reference only, no legal demarcation effect: Law 27795) | GeoPackage, `ide.inei.gob.pe`, published Fri, 06 Mar 2026 20:13:47 GMT, accessed 2026-12-25 | `data/geo/peru_districts_departments.topojson`, `data/geo/inei_boundaries_manifest.json` |
 
 ## Use of AI tools
 

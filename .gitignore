@@ -23,3 +23,6 @@ desktop.ini
 scripts/project/*.pkl
 scripts/project/*.csv
 scripts/project/*.gz
+
+# INEI boundary downloads (rebuilt by notebooks/project_boundaries_inei.ipynb)
+data/raw/geo_inei/
