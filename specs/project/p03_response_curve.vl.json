@@ -1,13 +1,14 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Line chart of cumulative municipal investment per sol of canon received in the year, by month. By June it is 0.06 soles in 2014 to 2018 and 0.28 in 2019 to 2025. By December both periods reach just over 0.8. Shaded bands show 95% confidence intervals.",
+  "description": "Line chart of cumulative municipal investment per sol of canon received in the year, by month. Counting all investment, by June it is about zero in 2014 to 2018 and 0.30 in 2019 to 2025; by December it is 0.51 and 0.85. Counting only investment paid with canon and royalties, by June it is 0.01 and 0.22; by December, 0.70 and 0.75. Shaded bands show 95% confidence intervals.",
   "title": {
     "text": [
       "Investment to date per sol of canon",
       "received that year"
     ],
     "subtitle": [
-      "Estimates with 95% confidence bands."
+      "Estimates with 95% bands, holding mining",
+      "royalties and similar transfers constant."
     ],
     "offset": 12
   },
@@ -94,7 +95,7 @@
           "title": "Soles invested per sol",
           "scale": {
             "domain": [
-              -0.1,
+              -0.2,
               1.15
             ],
             "nice": false

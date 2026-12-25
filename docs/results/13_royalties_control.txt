@@ -1,0 +1,64 @@
+control: canon del archivo vs panel, dif max pc 0.0
+N 22029 muni 1859
+correlacion dentro de municipio y anio
+        c    rm    fo    ot
+c   1.00  0.45  0.01  0.01
+rm  0.45  1.00  0.01  0.02
+fo  0.01  0.01  1.00  0.01
+ot  0.01  0.02  0.01  1.00
+regalia minera ~ canon 0.228 (0.058)
+## 1. Absorcion en el mismo anio
+cap18_an  sin control            ub+ano  canon=0.892 (0.060)
+cap18_an  sin control            ub+dy   canon=0.875 (0.046)
+cap18_an  + regalias mineras     ub+ano  canon=0.689 (0.061) regalia=0.417 (0.087)
+cap18_an  + regalias mineras     ub+dy   canon=0.686 (0.060) regalia=0.428 (0.113)
+cap18_an  + otras por formula    ub+ano  canon=0.699 (0.063) regalia=0.364 (0.078) otras=0.593 (0.061)
+cap18_an  + otras por formula    ub+dy   canon=0.687 (0.061) regalia=0.389 (0.107) otras=0.618 (0.066)
+cap18_an  + todo el rubro 18     ub+ano  canon=0.689 (0.065) regalia=0.334 (0.073) otras=0.595 (0.066)
+cap18_an  + todo el rubro 18     ub+dy   canon=0.681 (0.060) regalia=0.362 (0.104) otras=0.622 (0.070)
+cap_an    sin control            ub+ano  canon=0.855 (0.077)
+cap_an    sin control            ub+dy   canon=0.804 (0.070)
+cap_an    + regalias mineras     ub+ano  canon=0.741 (0.111) regalia=0.024 (0.251)
+cap_an    + regalias mineras     ub+dy   canon=0.693 (0.095) regalia=0.208 (0.208)
+cap_an    + otras por formula    ub+ano  canon=0.751 (0.113) regalia=-0.028 (0.248) otras=0.629 (0.083)
+cap_an    + otras por formula    ub+dy   canon=0.693 (0.096) regalia=0.170 (0.201) otras=0.660 (0.083)
+cap_an    + todo el rubro 18     ub+ano  canon=0.742 (0.119) regalia=-0.054 (0.249) otras=0.630 (0.092)
+cap_an    + todo el rubro 18     ub+dy   canon=0.688 (0.097) regalia=0.146 (0.198) otras=0.664 (0.093)
+## 2. Por tramo del anio y periodo
+cap18  2014-18 sin control            s1=0.090 (0.035) jn=0.445 (0.044) dic=0.367 (0.036) an=0.902 (0.100)
+cap18  2014-18 + regalias             s1=0.024 (0.031) jn=0.372 (0.061) dic=0.336 (0.030) an=0.732 (0.098)
+cap18  2014-18 + regalias y formula   s1=0.008 (0.034) jn=0.353 (0.050) dic=0.334 (0.029) an=0.695 (0.084)
+cap18  2019-25 sin control            s1=0.254 (0.026) jn=0.386 (0.017) dic=0.213 (0.023) an=0.853 (0.045)
+cap18  2019-25 + regalias             s1=0.216 (0.029) jn=0.327 (0.017) dic=0.180 (0.023) an=0.724 (0.044)
+cap18  2019-25 + regalias y formula   s1=0.221 (0.029) jn=0.340 (0.016) dic=0.184 (0.022) an=0.746 (0.039)
+cap    2014-18 sin control            s1=0.056 (0.044) jn=0.440 (0.031) dic=0.315 (0.047) an=0.812 (0.105)
+cap    2014-18 + regalias             s1=-0.041 (0.045) jn=0.313 (0.053) dic=0.277 (0.041) an=0.548 (0.098)
+cap    2014-18 + regalias y formula   s1=-0.058 (0.043) jn=0.296 (0.045) dic=0.275 (0.041) an=0.513 (0.085)
+cap    2019-25 sin control            s1=0.282 (0.028) jn=0.356 (0.041) dic=0.217 (0.032) an=0.856 (0.071)
+cap    2019-25 + regalias             s1=0.294 (0.043) jn=0.339 (0.056) dic=0.193 (0.037) an=0.827 (0.111)
+cap    2019-25 + regalias y formula   s1=0.300 (0.044) jn=0.351 (0.053) dic=0.196 (0.038) an=0.848 (0.110)
+## 3. Cambio en 2019 (modelo conjunto)
+cap18  sin control            ub+ano s1=0.091 (0.052) jn=-0.018 (0.049) dic=-0.143 (0.036) an=-0.069 (0.103)
+cap18  sin control            ub+dy s1=0.088 (0.043) jn=-0.033 (0.043) dic=-0.151 (0.045) an=-0.096 (0.101)
+cap18  + regalias             ub+ano s1=0.142 (0.040) jn=0.014 (0.050) dic=-0.121 (0.042) an=0.035 (0.084)
+cap18  + regalias             ub+dy s1=0.172 (0.041) jn=0.050 (0.046) dic=-0.100 (0.044) an=0.122 (0.087)
+cap18  + regalias y formula   ub+ano s1=0.163 (0.039) jn=0.048 (0.037) dic=-0.110 (0.042) an=0.101 (0.068)
+cap18  + regalias y formula   ub+dy s1=0.169 (0.039) jn=0.048 (0.048) dic=-0.100 (0.045) an=0.117 (0.091)
+cap    sin control            ub+ano s1=0.178 (0.055) jn=0.004 (0.069) dic=-0.058 (0.049) an=0.124 (0.129)
+cap    sin control            ub+dy s1=0.124 (0.052) jn=-0.023 (0.062) dic=-0.067 (0.064) an=0.034 (0.117)
+cap    + regalias             ub+ano s1=0.314 (0.078) jn=0.098 (0.102) dic=-0.048 (0.063) an=0.364 (0.197)
+cap    + regalias             ub+dy s1=0.173 (0.048) jn=-0.025 (0.082) dic=-0.067 (0.074) an=0.081 (0.135)
+cap    + regalias y formula   ub+ano s1=0.336 (0.073) jn=0.131 (0.087) dic=-0.039 (0.061) an=0.428 (0.171)
+cap    + regalias y formula   ub+dy s1=0.170 (0.049) jn=-0.028 (0.086) dic=-0.067 (0.076) an=0.076 (0.146)
+## 4. Ingreso minero total (canon + regalias mineras) como tratamiento
+cap18  2014-25 s1=0.142 (0.015) jn=0.276 (0.011) dic=0.205 (0.016) an=0.624 (0.035)
+cap18  2014-18 s1=0.028 (0.018) jn=0.279 (0.020) dic=0.270 (0.022) an=0.577 (0.037)
+cap18  2019-25 s1=0.187 (0.022) jn=0.286 (0.014) dic=0.175 (0.016) an=0.648 (0.035)
+cap18  cambio 2019 s1=0.107 (0.028) jn=0.041 (0.033) dic=-0.090 (0.032) an=0.058 (0.052)
+cap    2014-25 s1=0.144 (0.020) jn=0.244 (0.021) dic=0.175 (0.027) an=0.563 (0.057)
+cap    2014-18 s1=0.018 (0.038) jn=0.285 (0.044) dic=0.226 (0.030) an=0.529 (0.086)
+cap    2019-25 s1=0.196 (0.028) jn=0.254 (0.023) dic=0.163 (0.029) an=0.613 (0.056)
+cap    cambio 2019 s1=0.149 (0.043) jn=0.044 (0.062) dic=-0.034 (0.038) an=0.159 (0.109)
+## 5. Placebo: canon del anio siguiente
+cap18_an propio 0.751 (0.069) futuro canon -0.091 (0.035) futuro regalia -0.004 (0.039)
+cap_an propio 0.663 (0.096) futuro canon 0.141 (0.111) futuro regalia -0.128 (0.255)

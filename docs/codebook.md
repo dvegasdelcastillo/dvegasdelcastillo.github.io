@@ -13,7 +13,7 @@ One row per variable in `data/clean/`. Update it in the same commit as the data.
 | `peru_mef_cumulative_response_2014-2025.csv` | period | text |  | 2014–2018 or 2019–2025 | S1, S2 | README |  |
 | `peru_mef_cumulative_response_2014-2025.csv` | measure | text |  | All investment, or investment paid with rubro 18 (canon and royalties) | S1 | README |  |
 | `peru_mef_cumulative_response_2014-2025.csv` | month | integer |  | Month up to which investment is added | S1 | README |  |
-| `peru_mef_cumulative_response_2014-2025.csv` | soles, low, high | number | soles per sol | Estimate and 95% interval | S1, S2 | README | Municipality-month and year-month fixed effects; canon of the two previous years; errors clustered by department |
+| `peru_mef_cumulative_response_2014-2025.csv` | soles, low, high | number | soles per sol | Estimate and 95% interval | S1, S2 | README | Municipality and year fixed effects; controls for canon of the two previous years, mining royalties, and oil, gas, hydropower and customs transfers (same year and two previous); errors clustered by department |
 | `peru_mef_timing_by_dependence_2012-2025.csv` | canon_weight | text |  | Canon as a share of 2012–2018 investment | S1, S2 | README | Fixed before the 2019 change |
 | `peru_mef_timing_by_dependence_2012-2025.csv` | part | text |  | Last quarter, December, or January to June | S1 | README |  |
 | `peru_mef_timing_by_dependence_2012-2025.csv` | share | number | % | Share of the investment of the year | S1 | README | Sum in soles within the group |

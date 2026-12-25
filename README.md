@@ -63,7 +63,7 @@ The same steps run in the browser with `notebooks/project_replication.ipynb` (Co
 |---|---|---|---|
 | 1 | `p01_canon_calendar` | `peru_mef_canon_department_month_2012-2026.csv` | `build_figures.py` |
 | 2 | `p02_canon_map` | `peru_mef_canon_district_2012-2026.csv` | `build_figures.py` |
-| 3 | `p03_response_curve` | `peru_mef_cumulative_response_2014-2025.csv` | `04_monthly_curve_budget.py` |
+| 3 | `p03_response_curve` | `peru_mef_cumulative_response_2014-2025.csv` | `13_royalties_control.py`, `build_figures.py` |
 | 4 | `p04_timing_by_dependence` | `peru_mef_timing_by_dependence_2012-2025.csv` | `build_figures.py` |
 | 5 | `p05_peru_england` | `peru_england_investment_by_quarter_2022-2025.csv` | `build_figures.py` |
 | 6 | `p06_england_efs` | `england_mhclg_first_efs_by_reserves_2020-2026.csv` | `10_england_efs_risk.py`, `build_figures.py` |
@@ -80,7 +80,7 @@ The same steps run in the browser with `notebooks/project_replication.ipynb` (Co
 | ID | Source | Access | Files |
 |---|---|---|---|
 | S1 | MEF (Peru), monthly accrued spending | CSV per year, `fs.datosabiertos.mef.gob.pe` | `data/raw/t1/panel.csv.gz`, `ppto.csv` |
-| S2 | MEF (Peru), transfers to municipalities | CSV per year, same server | `data/raw/t1/panel.csv.gz` |
+| S2 | MEF (Peru), transfers to municipalities | CSV per year, same server; `12_royalties_colab.py` | `data/raw/t1/panel.csv.gz`, `rubro18_muni_mes.csv.gz` |
 | S3 | INEI (Peru), district population | XLSX | `data/raw/t1/panel.csv.gz` |
 | S4 | MHCLG (England), revenue outturn | CSV and XLSX | `data/raw/t1/eng_panel_largo.csv` |
 | S5 | MHCLG (England), capital payments and receipts | ODS | `data/raw/t1/eng_cap_trim.csv` |

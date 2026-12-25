@@ -2,7 +2,7 @@
 """Builds the tidy CSVs that the six project figures read (data/clean/).
 Run after ann.py, 03, 04 and 10_england_efs_risk.py (see run_all.sh).
 Sources: MEF open data (monthly accrued spending, transfers), INEI (population), MHCLG (revenue outturn, capital, EFS)."""
-import json, os
+import importlib, json, os
 from ann import *
 OUT='../../data/clean/'; os.makedirs(OUT,exist_ok=True)
 def save(name,df): df.to_csv(OUT+name,index=False); print(name,len(df),round(os.path.getsize(OUT+name)/1024),'KB')
@@ -19,12 +19,17 @@ c=c[c.canon>0].rename(columns={'ano':'year','mes':'month'})[['department','year'
 # Figure 2. Canon per inhabitant by district and year (population fixed at 2018 or first year available)
 d=W.groupby(['ub','ano']).canon_pc.sum().round(1).reset_index(); d.columns=['geo_code','year','canon_pc']; save('peru_mef_canon_district_2012-2026.csv',d)
 
-# Figure 3. Cumulative investment per sol of canon (output of 04)
-q=[]
-for (l,y),(_,cum) in pd.read_pickle('perfil.pkl').items():
-    if l in('2014-2018','2019-2025'):
-        for i,(b,s) in enumerate(cum): q.append((l.replace('-','–'),'All investment' if y=='cap_pc' else 'Investment paid with canon and royalties',i+1,round(b,3),round(b-1.96*s,3),round(b+1.96*s,3)))
-save('peru_mef_cumulative_response_2014-2025.csv',pd.DataFrame(q,columns=['period','measure','month','soles','low','high']))
+# Figure 3. Cumulative investment per sol of canon, holding mining royalties and other formula transfers constant (model of 13)
+r13=importlib.import_module('13_royalties_control'); X=r13.C+r13.R+r13.F
+T=r13.add(o); T=T[T.ok&T.ano.between(2014,2025)].dropna(subset=X).copy(); q=[]
+for v,lab in (('cap','All investment'),('cap18','Investment paid with canon and royalties')):
+    acc=0
+    for m in range(1,13):
+        acc=acc+T[f'{v}_m{m}']; T['acc']=acc
+        for per,sel in (('2014–2018',T.ano<=2018),('2019–2025',T.ano>=2019)):
+            b,se=lin(reg(T[sel],'acc',X),['c']); q.append((per,lab,m,round(b,3),round(b-1.96*se,3),round(b+1.96*se,3)))
+print('Figure 3 sample:',T.ub.nunique(),'municipalities')
+save('peru_mef_cumulative_response_2014-2025.csv',pd.DataFrame(q,columns=['period','measure','month','soles','low','high']).sort_values(['measure','period','month']))
 
 # Figure 4. Timing of investment by dependence on canon (weight of canon in 2012-2018 investment)
 x=o[o.ano<=2025].copy(); p=x[x.ano<=2018].groupby('ub').apply(lambda t:(t.c*t.pob).sum()/max((t.cap_an*t.pob).sum(),1)); x['E']=x.ub.map(p); x=x[x.E.notna()]
