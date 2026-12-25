@@ -3,14 +3,17 @@
   "description": "Replica of the interactive ONS chart: stacked bars with the contributions of services, production and construction to UK three-month GDP growth, October 2025 to October 2026, and a line for total growth, which peaks at 0.8 percent in April 2026. Pointing at a month highlights it and lists its four values.",
   "title": {
     "text": [
-      "Figure 1: Real GDP grew by 0.6%",
-      "in the three months to October 2026"
+      "Figure 1: Real GDP grew by 0.6% in the three",
+      "months to October 2026, following a growth of",
+      "0.7% in the three months to September 2026",
+      "and a growth of 0.6% in the three months to",
+      "August 2026"
     ],
     "subtitle": [
-      "Contributions to three-month GDP growth, UK,",
+      "Contributions to three-month GDP growth, UK,", 
       "October 2025 to October 2026"
     ],
-    "anchor": "start",
+    "anchor": "middle",
     "fontSize": 15,
     "color": "#323132",
     "subtitleFontSize": 11,
@@ -69,7 +72,15 @@
             "labelFontSize": 10,
             "labelSeparation": 3,
             "labelOverlap": true,
-            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
+            "values": [
+              "Oct 2025",
+              "Dec 2025",
+              "Feb 2026",
+              "Apr 2026",
+              "Jun 2026",
+              "Aug 2026",
+              "Oct 2026"
+            ]
           }
         },
         "y": {
@@ -89,14 +100,14 @@
             ]
           },
           "legend": {
-            "orient": "top",
+            "orient": "bottom",
             "symbolType": "stroke",
             "symbolSize": 200,
             "symbolStrokeWidth": 3,
             "symbolOpacity": 1,
             "labelColor": "#666666",
             "labelFontSize": 10,
-            "offset": 26
+            "offset": 8
           }
         }
       }
@@ -134,19 +145,6 @@
           "scale": {
             "paddingInner": 0.2,
             "paddingOuter": 0.1
-          },
-          "axis": {
-            "title": null,
-            "labelAngle": 0,
-            "grid": false,
-            "domainColor": "#ccd6eb",
-            "tickColor": "#ccd6eb",
-            "tickSize": 10,
-            "labelColor": "#666666",
-            "labelFontSize": 10,
-            "labelSeparation": 3,
-            "labelOverlap": true,
-            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
           }
         },
         "y": {
@@ -165,16 +163,15 @@
             "titleAlign": "left",
             "titleAnchor": "end",
             "titleX": 0,
-            "titleY": -12,
+            "titleY": 0,
             "titleFontWeight": "normal",
             "titleColor": "#666666",
             "titleFontSize": 11,
             "values": [
-              -0.25,
+              -0.5,
               0,
-              0.25,
               0.5,
-              0.75,
+              0.5,
               1
             ],
             "format": ".2f",
@@ -203,7 +200,7 @@
             ]
           },
           "legend": {
-            "orient": "top",
+            "orient": "bottom",
             "symbolType": "circle",
             "symbolSize": 80,
             "symbolStrokeWidth": 0,
@@ -211,7 +208,7 @@
             "labelColor": "#666666",
             "labelFontSize": 10,
             "columnPadding": 6,
-            "offset": 26
+            "offset": 8
           }
         },
         "order": {
@@ -242,19 +239,6 @@
           "scale": {
             "paddingInner": 0.2,
             "paddingOuter": 0.1
-          },
-          "axis": {
-            "title": null,
-            "labelAngle": 0,
-            "grid": false,
-            "domainColor": "#ccd6eb",
-            "tickColor": "#ccd6eb",
-            "tickSize": 10,
-            "labelColor": "#666666",
-            "labelFontSize": 10,
-            "labelSeparation": 3,
-            "labelOverlap": true,
-            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
           }
         },
         "y": {
@@ -287,19 +271,6 @@
           "scale": {
             "paddingInner": 0.2,
             "paddingOuter": 0.1
-          },
-          "axis": {
-            "title": null,
-            "labelAngle": 0,
-            "grid": false,
-            "domainColor": "#ccd6eb",
-            "tickColor": "#ccd6eb",
-            "tickSize": 10,
-            "labelColor": "#666666",
-            "labelFontSize": 10,
-            "labelSeparation": 3,
-            "labelOverlap": true,
-            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
           }
         },
         "y": {
@@ -334,19 +305,6 @@
           "scale": {
             "paddingInner": 0.2,
             "paddingOuter": 0.1
-          },
-          "axis": {
-            "title": null,
-            "labelAngle": 0,
-            "grid": false,
-            "domainColor": "#ccd6eb",
-            "tickColor": "#ccd6eb",
-            "tickSize": 10,
-            "labelColor": "#666666",
-            "labelFontSize": 10,
-            "labelSeparation": 3,
-            "labelOverlap": true,
-            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
           }
         },
         "y": {
@@ -384,19 +342,6 @@
           "scale": {
             "paddingInner": 0.2,
             "paddingOuter": 0.1
-          },
-          "axis": {
-            "title": null,
-            "labelAngle": 0,
-            "grid": false,
-            "domainColor": "#ccd6eb",
-            "tickColor": "#ccd6eb",
-            "tickSize": 10,
-            "labelColor": "#666666",
-            "labelFontSize": 10,
-            "labelSeparation": 3,
-            "labelOverlap": true,
-            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
           }
         },
         "y": {
