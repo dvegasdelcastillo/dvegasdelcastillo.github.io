@@ -1,103 +1,119 @@
-# dvegasdelcastillo.github.io
+# PP434: project and portfolio
 
-Website for PP434 Automated Data Visualisation for Policymaking (LSE).
-Live site: https://dvegasdelcastillo.github.io
+<!-- TENGO PENDIENTE 01 · Replace the title above with the title of the project, the same as in project.html -->
 
-| Page | File | Graded |
-|---|---|---|
-| Home (personal site: about, research, contact) | `index.html` | No |
-| Portfolio (CC1–CC10) | `portfolio.html` | Yes, 20% |
-| Project | `project.html` | Yes, 80% |
+[Live site](https://dvegasdelcastillo.github.io) · [Project](https://dvegasdelcastillo.github.io/project.html) · [Portfolio](https://dvegasdelcastillo.github.io/portfolio.html) · [Regression tables](docs/regressions.md) · [Codebook](docs/codebook.md)
 
-<!-- TEXTO DE DAVID: 2–3 líneas sobre el proyecto (pregunta y alcance). -->
+<!-- TENGO PENDIENTE 02 · Summary: question and why it matters -->
 
-## Repository structure
+[![Line chart of municipal investment to date per sol of mining canon, by month. By June it is about zero in 2014–2018 and 0.30 in 2019–2025.](assets/images/readme_figure3.png)](https://dvegasdelcastillo.github.io/project.html#figure-3)
 
-```
-index.html  portfolio.html  project.html
-CSS/styles.css            one stylesheet for all pages
-js/theme.js               dark (default) / light theme switch
-js/home.js                live chart preview on the home page
-js/charts.js              shared vegaEmbed helper and chart theme
-js/portfolio.js           list of portfolio charts (CC1–CC10)
-js/cc4-improved.js        CC4 improved chart with sector buttons
-js/project.js             list of project figures
-js/checks.js              development checks (console only)
-specs/portfolio/          Vega-Lite specs for the portfolio (ccN_*.vl.json)
-specs/project/            Vega-Lite specs for the project (pNN_*.vl.json)
-data/raw/                 inputs of the project scripts (never edited by hand)
-data/clean/               tidy (long) data used by the project charts
-data/geo/                 boundary files (GeoJSON/TopoJSON) with source and licence
-data/portfolio/ccN/       data for each portfolio challenge
-notebooks/                public Colab notebooks (project)
-notebooks/portfolio/      public Colab notebooks (portfolio)
-scripts/project/          analysis scripts of the project (run_all.sh runs them in order)
-scripts/project/fetch/    scripts that download the sources and build data/raw/t1/ (see its README)
-docs/regressions.md       regression tables behind figures 3 and 6
-docs/results/             output of each analysis script
-docs/codebook.md          variables, units, sources and transformations
-LICENSE                   licence of the code
-```
+*Figure 3 of the project. Select it to open the interactive version.*
 
-## Profile photo
+## Findings
 
-Save the photo as `assets/images/david-vegas.jpg` (square, at least 600x600 px, under 200 KB). Until the file exists, the home page shows the initials.
+<!-- TENGO PENDIENTE 03 · Three to five findings -->
 
-## Run the site locally
+## Key terms
 
-1. Clone: `git clone https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io.git`
-2. Open the folder in Visual Studio Code.
-3. Right-click `index.html` → **Open with Live Server**. Opening the HTML file directly (`file://`) blocks the chart specs from loading.
+- **Mining canon:** half of the income tax paid by mining companies in Peru, shared with the governments of the area. Local governments must spend it on investment ([DS 005-2002-EF](https://www.mef.gob.pe/es/por-instrumento/decreto-supremo/1914-d-s-n-005-2002-ef/file), articles 2 and 8).
+- **Advance payment:** since 2019, part of the canon arrives early in the year ([DS 033-2019-EF](https://www.mef.gob.pe/es/por-instrumento/decreto-supremo/19236-decreto-supremo-n-033-2019-ef/file), [DU 016-2019](https://mef.gob.pe/es/normatividad-sp-9867/por-instrumento/decretos-de-urgencia/21199-decreto-de-urgencia-n-016-2019-2/file), fourth final complementary provision).
+- **EFS:** Exceptional Financial Support, agreed case by case with English councils (local authorities) that say they cannot balance their budget.
 
-## Update the data
+## Data
+
+| ID | Source | Period | Access | Files in [`data/raw/t1/`](data/raw/t1/) |
+|---|---|---|---|---|
+| S1 | MEF (Peru), monthly accrued spending | 2012–2026 | One CSV per year, for example [2025](https://fs.datosabiertos.mef.gob.pe/datastorefiles/2025-Gasto-Devengado-Mensual.csv) | `panel.csv.gz`, `ppto.csv` |
+| S2 | MEF (Peru), transfers to municipalities | 2012–2026 | One CSV per year, for example [2025](https://fs.datosabiertos.mef.gob.pe/datastorefiles/2025-Transferencias.csv) | `panel.csv.gz`, `rubro18_muni_mes.csv.gz` |
+| S3 | INEI (Peru), district population | 2018–2026 | [XLSX](https://www.gob.pe/institucion/inei/informes-publicaciones/6894980-peru-poblacion-total-proyectada-al-30-de-junio-de-cada-ano-segun-departamento-provincia-y-distrito-2018-2026) | `pob.xlsx`, `panel.csv.gz` |
+| S4 | MHCLG (England), revenue outturn | 2012-13 to 2025-26 | [CSV from 2017-18](https://assets.publishing.service.gov.uk/media/6b1963d0aa474bcabefc4493/Revenue_Outturn_time_series_data_v4.1.csv); earlier years in [`descargar_eng.sh`](scripts/project/fetch/descargar_eng.sh) | `eng_panel_largo.csv` |
+| S5 | MHCLG (England), capital spending | From 2012-13; quarterly from 2022-23 | [Quarterly ODS](https://assets.publishing.service.gov.uk/media/6afc385c45d3e238322843f9/CPR2_2026-27.ods); [yearly series](https://www.gov.uk/government/statistics/local-authority-capital-expenditure-and-receipts-in-england-final-outturn-time-series) | `eng_cap_trim.csv`, `eng_panel_largo.csv` |
+| S6 | MHCLG (England), EFS decisions | 2020-21 to 2026-27 | Web scraping of [GOV.UK pages](https://www.gov.uk/government/collections/exceptional-financial-support-for-local-authorities) | `efs_all.csv` |
+| S7 | INEI (Peru), census boundaries, for reference only | Updated to 2023 | GeoPackage from [ide.inei.gob.pe](https://ide.inei.gob.pe/), 6 March 2026, read 25 December 2026 | In [`data/geo/`](data/geo/) |
+
+Variables, units and transformations are in the [codebook](docs/codebook.md). Amounts are in current prices; per inhabitant, with the population of 2018 or the first year available.
+
+**Portfolio sources.** CC1: UK GDP<!-- TENGO PENDIENTE 04 · add the source of this series -->, and unemployment from the [Economics Observatory](https://www.economicsobservatory.com/) API. CC2: inflation from the same API. CC3: World Bank, World Development Indicators. CC4: [Office for National Statistics](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/december2025). CC5: [Trading Economics](https://tradingeconomics.com/peru/indicators), by web scraping. CC6 to CC10 are in progress.
+
+## Method
+
+1. **Investment and canon, Peru (figure 3).** Panel of 1,859 municipalities, 2014–2025: investment on the canon of the year and the two previous ones, with municipality and year effects, holding mining royalties and similar transfers constant. Errors clustered by department (25); wild cluster bootstrap for the change in 2019. Scripts `13`, `14`.
+2. **Timing of investment (figures 1, 2, 4, 5).** Descriptive. Scripts `08`, `09`, `build_figures.py`.
+3. **First-time EFS, England (figure 6).** Observed rates by quartile of earlier reserves, backed by a discrete-time hazard model tested on the 2025-26 and 2026-27 decisions. Script `10`.
+4. **Robustness.** Event studies, exposure designs, break dates, placebos and investment after EFS. Scripts `01`–`07`, `11`.
+
+Tables: [`docs/regressions.md`](docs/regressions.md). Output of every script: [`docs/results/`](docs/results/).
+
+## Reproduce
+
+Python 3.11 or later; no API keys. Create an environment first, so the libraries do not go into the system Python:
 
 ```
 python -m venv .venv
 .venv\Scripts\activate          # Windows  (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
-bash scripts/project/run_all.sh    # rebuilds docs/results/, docs/regressions.md and data/clean/ from data/raw/t1/
-bash scripts/project/run_all.sh --scrape    # the same, after refreshing the EFS list from GOV.UK
 ```
 
-`run_all.sh` starts from `data/raw/t1/`. To rebuild those files from the original sources, or to add a new year, follow [`scripts/project/fetch/README.md`](scripts/project/fetch/README.md).
+In VS Code, select `.venv` as the notebook kernel.
 
-The same steps run in the browser with `notebooks/project_replication.ipynb` (Colab).
+- **Any system:** run [`project_replication.ipynb`](notebooks/project_replication.ipynb), also in [Colab](https://colab.research.google.com/github/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/notebooks/project_replication.ipynb). Section 5 confirms that the results match the repository.
+- **Terminal (macOS, Linux, Git Bash):** `bash scripts/project/run_all.sh`. It takes a few minutes.
+- **View the site:** open the folder in VS Code and use **Open with Live Server**. Double-clicking the HTML files does not load the charts.
 
-| Figure | Spec | Data | Script |
-|---|---|---|---|
-| 1 | `p01_canon_calendar` | `peru_mef_canon_department_month_2012-2026.csv` | `build_figures.py` |
-| 2 | `p02_canon_map` | `peru_mef_canon_district_2012-2026.csv` | `build_figures.py` |
-| 3 | `p03_response_curve` | `peru_mef_cumulative_response_2014-2025.csv` | `13_royalties_control.py`, `build_figures.py` |
-| 4 | `p04_timing_by_dependence` | `peru_mef_timing_by_dependence_2012-2025.csv` | `build_figures.py` |
-| 5 | `p05_peru_england` | `peru_england_investment_by_quarter_2022-2025.csv` | `build_figures.py` |
-| 6 | `p06_england_efs` | `england_mhclg_first_efs_by_reserves_2020-2026.csv` | `10_england_efs_risk.py`, `build_figures.py` |
+| Figure | Data | Script |
+|---|---|---|
+| [1 · Canon calendar](specs/project/p01_canon_calendar.vl.json) | [`peru_mef_canon_department_month_2012-2026.csv`](data/clean/peru_mef_canon_department_month_2012-2026.csv) | `build_figures.py` |
+| [2 · Canon map](specs/project/p02_canon_map.vl.json) | [`peru_mef_canon_district_2012-2026.csv`](data/clean/peru_mef_canon_district_2012-2026.csv) | `build_figures.py` |
+| [3 · Investment per sol of canon](specs/project/p03_response_curve.vl.json) | [`peru_mef_cumulative_response_2014-2025.csv`](data/clean/peru_mef_cumulative_response_2014-2025.csv) | `13_royalties_control.py`, `build_figures.py` |
+| [4 · Timing by dependence on canon](specs/project/p04_timing_by_dependence.vl.json) | [`peru_mef_timing_by_dependence_2012-2025.csv`](data/clean/peru_mef_timing_by_dependence_2012-2025.csv) | `build_figures.py` |
+| [5 · Peru and England by quarter](specs/project/p05_peru_england.vl.json) | [`peru_england_investment_by_quarter_2022-2025.csv`](data/clean/peru_england_investment_by_quarter_2022-2025.csv) | `build_figures.py` |
+| [6 · First-time EFS](specs/project/p06_england_efs.vl.json) | [`england_mhclg_first_efs_by_reserves_2020-2026.csv`](data/clean/england_mhclg_first_efs_by_reserves_2020-2026.csv) | `10_england_efs_risk.py`, `build_figures.py` |
 
-## Conventions
+## Update
 
-- Charts read their data by URL (relative path or `raw.githubusercontent.com`); no hand-typed data inside specs, except reference lines and labels.
-- Clean file names: `{country}_{source}_{level}_{period}.csv`.
-- Tidy data: one observation per row. The variables of each file are in [`docs/codebook.md`](docs/codebook.md).
-- Bootstraps use a fixed seed, so running the scripts again gives the same results.
+Nothing updates on its own: the charts change when the scripts run again and the result is pushed.
 
-## Sources
+| New data | Run |
+|---|---|
+| EFS decisions, mostly in February | `run_all.sh --scrape` or [`efs_scraper.ipynb`](notebooks/efs_scraper.ipynb); it finds new years by itself |
+| Canon, spending and population, Peru | [`fetch/build_raw.sh peru`](scripts/project/fetch/README.md) and [`12_royalties_colab.py`](scripts/project/12_royalties_colab.py), then `run_all.sh` |
+| Council finances, England | [`fetch/build_raw.sh england`](scripts/project/fetch/README.md) with the address of the new release, then `run_all.sh` |
+| INEI boundaries | [`project_boundaries_inei.ipynb`](notebooks/project_boundaries_inei.ipynb) |
 
-| ID | Source | Access | Files |
-|---|---|---|---|
-| S1 | MEF (Peru), monthly accrued spending | One CSV per year, 2012–2026, for example [2025](https://fs.datosabiertos.mef.gob.pe/datastorefiles/2025-Gasto-Devengado-Mensual.csv) | `data/raw/t1/panel.csv.gz`, `ppto.csv` |
-| S2 | MEF (Peru), transfers to municipalities | One CSV per year, 2012–2026, for example [2025](https://fs.datosabiertos.mef.gob.pe/datastorefiles/2025-Transferencias.csv); `12_royalties_colab.py` | `data/raw/t1/panel.csv.gz`, `rubro18_muni_mes.csv.gz` |
-| S3 | INEI (Peru), district population | [XLSX, 2018–2026](https://www.gob.pe/institucion/inei/informes-publicaciones/6894980-peru-poblacion-total-proyectada-al-30-de-junio-de-cada-ano-segun-departamento-provincia-y-distrito-2018-2026) | `data/raw/t1/pob.xlsx`, `panel.csv.gz` |
-| S4 | MHCLG (England), revenue outturn | [CSV, 2017-18 to 2025-26](https://assets.publishing.service.gov.uk/media/6b1963d0aa474bcabefc4493/Revenue_Outturn_time_series_data_v4.1.csv); one workbook per year before that, listed in `fetch/descargar_eng.sh` | `data/raw/t1/eng_panel_largo.csv` |
-| S5 | MHCLG (England), capital payments and receipts | [ODS, quarterly by council](https://assets.publishing.service.gov.uk/media/6afc385c45d3e238322843f9/CPR2_2026-27.ods); [yearly series](https://www.gov.uk/government/statistics/local-authority-capital-expenditure-and-receipts-in-england-final-outturn-time-series) | `data/raw/t1/eng_cap_trim.csv` |
-| S6 | MHCLG (England), Exceptional Financial Support | Web scraping of [GOV.UK pages](https://www.gov.uk/government/collections/exceptional-financial-support-for-local-authorities): `00_scrape_efs.py`, `notebooks/efs_scraper.ipynb` | `data/raw/t1/efs_all.csv` |
-| S7 | INEI (Peru), departmental, provincial and district census boundaries, updated to 2023 (reference only, no legal demarcation effect: Law 27795) | GeoPackage, [`ide.inei.gob.pe`](https://ide.inei.gob.pe/), published Fri, 06 Mar 2026 20:13:47 GMT, accessed 2026-12-25 | `data/geo/peru_districts_departments.topojson`, `data/geo/inei_boundaries_manifest.json` |
+## Repository
+
+```
+index.html, portfolio.html, project.html   pages (CSS/ and js/ hold styles and code)
+specs/project/, specs/portfolio/           chart specifications in Vega-Lite
+data/raw/t1/                               inputs of the analysis, built from the sources
+data/clean/, data/geo/, data/portfolio/    data read by the charts
+scripts/project/                           analysis, in numbered order; fetch/ rebuilds data/raw/t1/
+notebooks/                                 replication, EFS scraper and boundaries
+docs/                                      codebook, regression tables and script outputs
+```
+
+Clean files are tidy and named `{country}_{source}_{level}_{period}.csv`. Bootstraps use a fixed seed.
+
+## Limitations
+
+<!-- TENGO PENDIENTE 05 · Limitations -->
 
 ## Licence and attribution
 
-- The code is under the [MIT licence](LICENSE).
-- Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/): MHCLG (S4, S5, S6) and the Office for National Statistics (portfolio, CC4, including the original chart image).
-- Peruvian data come from the MEF and INEI (S1, S2, S3, S7). Census boundaries are for reference only.
-- Data from other sources in the portfolio keep the terms of each source.
+- **Code:** [MIT licence](LICENSE). It does not cover the written text or the photo.
+- **UK data:** contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/): MHCLG (S4–S6) and ONS (CC4, including the original chart).
+- **Peruvian data:** MEF and INEI (S1–S3, S7). INEI's census boundaries have no legal effect (Law 27795), but the canon is shared using them (DS 005-2002-EF, article 3).
+- **Other portfolio data:** terms of each source.
 
 ## Use of AI tools
 
-<!-- TEXTO DE DAVID: declaración de uso de IA (misma que en el sitio). -->
+<!-- TENGO PENDIENTE 06 · AI-use declaration, the same as in the footer of project.html -->
+
+## Author
+
+David Vegas Del Castillo ([LinkedIn](https://www.linkedin.com/in/david-vegas)), for PP434 Automated Data Visualisation for Policymaking, LSE.
+
+![Last updated](https://img.shields.io/github/last-commit/dvegasdelcastillo/dvegasdelcastillo.github.io/main?label=last%20updated&color=2a3180)
+
+To cite: Vegas Del Castillo, D. (2026). *PP434: project and portfolio*. https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io
