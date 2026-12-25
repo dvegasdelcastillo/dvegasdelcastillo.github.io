@@ -1,6 +1,6 @@
 # Codebook
 
-One row per variable. First the files behind the figures (`data/clean/`), then the inputs of the analysis (`data/raw/t1/`). MEF links open the 2025 file; the other years follow the same address.
+One row per variable. First the files behind the figures (`data/clean/`), then the map boundaries (`data/geo/`) and the inputs of the analysis (`data/raw/t1/`).. MEF links open the 2025 file; the other years follow the same address.
 
 | File | Variable | Type | Unit | Description | Source ID | Source URL | Transformation |
 |---|---|---|---|---|---|---|---|
