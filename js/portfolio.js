@@ -34,16 +34,40 @@ embedAll(PORTFOLIO_CHARTS);
 
 // CC9 and the advanced chart of CC10 reuse figures of the project, as the tasks
 // allow. They read the same specs as project.html, so both pages always match.
-// The district map is the heaviest chart, **lo pongo al final para que no demore lo otro**.
+// The district map is the heaviest chart, so it loads last to avoid delaying the others.
+// CC9 shows the map and the curve side by side, so both get the same plot height.
+const CC9_PLOT = 440;
+const CC9_HEIGHT = { patch: (s) => ({ ...s, height: CC9_PLOT }) };
 const SHARED_FIGURES = [
-  { target: "#cc9-2", spec: "specs/project/p03_response_curve.vl.json" },
+  { target: "#cc9-2", spec: "specs/project/p03_response_curve.vl.json", options: CC9_HEIGHT },
   { target: "#cc10-advanced", spec: "specs/project/p01_canon_calendar.vl.json" },
-  { target: "#cc9-1", spec: "specs/project/p02_canon_map.vl.json" }
+  { target: "#cc9-1", spec: "specs/project/p02_canon_map.vl.json", options: CC9_HEIGHT }
 ];
 
 (async function () {
-  for (const figure of SHARED_FIGURES) await embedFigure(figure);
+  const views = {};
+  for (const figure of SHARED_FIGURES) views[figure.target] = (await embedFigure(figure))?.view;
+  matchHeights(views["#cc9-1"], views["#cc9-2"]);
 })();
+
+// Titles, legends and buttons differ between the two CC9 charts, so the same plot height
+// still gives different total heights. Grow the shorter plot until both charts are equal,
+// and repeat when the width changes (legends can wrap onto a new line).
+function matchHeights(a, b) {
+  if (!a || !b) return;
+  const total = (v) => v.container().getBoundingClientRect().height;
+  const sync = async () => {
+    for (const v of [a, b]) v.height(CC9_PLOT); // reset to the base height
+    await Promise.all([a.runAsync(), b.runAsync()]);
+    const diff = total(a) - total(b);
+    const shorter = diff > 0 ? b : a;
+    shorter.height(CC9_PLOT + Math.abs(diff));
+    await shorter.runAsync();
+  };
+  sync();
+  let timer;
+  window.addEventListener("resize", () => { clearTimeout(timer); timer = setTimeout(sync, 200); });
+}
 
 // Highlight the challenge currently on screen in the CC1–CC10 navigation
 const ccLinks = document.querySelectorAll(".cc-nav a");

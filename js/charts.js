@@ -44,6 +44,7 @@ async function embedChart(target, spec, options = {}) {
     enableTapTooltips(el);
     el.querySelector("details > summary")?.setAttribute("aria-label", "Chart options: save the image or open the spec");
     if (result.spec.vconcat) fitStackedChart(el, result.view);
+    return result;
   } catch (err) {
     el.classList.add("has-error");
     const where = typeof spec === "string" ? spec : "inline spec";
@@ -125,9 +126,9 @@ const fontsReady = IS_WEBKIT && document.fonts
   : Promise.resolve();
 
 // For charts with menus, buttons or sliders (project.html; CC9 and CC10 in portfolio.html)
-async function embedFigure({ target, spec }) {
+async function embedFigure({ target, spec, options = {} }) {
   await fontsReady;
-  await embedChart(target, await loadSpec(spec).catch(() => spec), FIGURE_OPTIONS);
+  return embedChart(target, await loadSpec(spec).catch(() => spec), { ...FIGURE_OPTIONS, ...options });
 }
 
 /**
