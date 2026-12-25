@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Replica of the ONS chart: stacked bars with the contributions of services, production and construction to UK three-month GDP growth, October 2025 to October 2026, and a line for total growth, which peaks at 0.8 percent in April 2026.",
+  "description": "Replica of the interactive ONS chart: stacked bars with the contributions of services, production and construction to UK three-month GDP growth, October 2025 to October 2026, and a line for total growth, which peaks at 0.8 percent in April 2026. Pointing at a month highlights it and lists its four values.",
   "title": {
     "text": [
       "Figure 1: Real GDP grew by 0.6%",
@@ -10,13 +10,12 @@
       "Contributions to three-month GDP growth, UK,",
       "October 2025 to October 2026"
     ],
-    "anchor": "middle",
+    "anchor": "start",
     "fontSize": 15,
-    "fontWeight": "normal",
     "color": "#323132",
     "subtitleFontSize": 11,
     "subtitleColor": "#666666",
-    "offset": 26
+    "offset": 10
   },
   "width": "container",
   "height": 400,
@@ -39,17 +38,17 @@
   },
   "layer": [
     {
-      "mark": {
-        "type": "line",
-        "strokeWidth": 3,
-        "opacity": 0
-      },
       "transform": [
         {
           "calculate": "'GDP'",
           "as": "total"
         }
       ],
+      "mark": {
+        "type": "line",
+        "strokeWidth": 3,
+        "opacity": 0
+      },
       "encoding": {
         "x": {
           "field": "month",
@@ -68,9 +67,9 @@
             "tickSize": 10,
             "labelColor": "#666666",
             "labelFontSize": 10,
-            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''",
+            "labelSeparation": 3,
             "labelOverlap": true,
-            "labelSeparation": 3
+            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
           }
         },
         "y": {
@@ -90,13 +89,14 @@
             ]
           },
           "legend": {
-            "orient": "bottom",
+            "orient": "top",
             "symbolType": "stroke",
             "symbolSize": 200,
             "symbolStrokeWidth": 3,
             "symbolOpacity": 1,
             "labelColor": "#666666",
-            "labelFontSize": 10
+            "labelFontSize": 10,
+            "offset": 26
           }
         }
       }
@@ -144,9 +144,9 @@
             "tickSize": 10,
             "labelColor": "#666666",
             "labelFontSize": 10,
-            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''",
+            "labelSeparation": 3,
             "labelOverlap": true,
-            "labelSeparation": 3
+            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
           }
         },
         "y": {
@@ -154,7 +154,7 @@
           "type": "quantitative",
           "scale": {
             "domain": [
-              -0.5,
+              -0.25,
               1
             ],
             "nice": false
@@ -170,9 +170,11 @@
             "titleColor": "#666666",
             "titleFontSize": 11,
             "values": [
-              -0.5,
+              -0.25,
               0,
+              0.25,
               0.5,
+              0.75,
               1
             ],
             "format": ".2f",
@@ -201,35 +203,29 @@
             ]
           },
           "legend": {
-            "orient": "bottom",
+            "orient": "top",
             "symbolType": "circle",
             "symbolSize": 80,
             "symbolStrokeWidth": 0,
+            "symbolOpacity": 1,
             "labelColor": "#666666",
+            "labelFontSize": 10,
             "columnPadding": 6,
-            "labelFontSize": 10
+            "offset": 26
           }
         },
         "order": {
           "field": "sector_order",
           "type": "quantitative"
         },
-        "tooltip": [
-          {
-            "field": "month",
-            "title": "Month"
+        "opacity": {
+          "condition": {
+            "param": "month_hover",
+            "empty": false,
+            "value": 0.75
           },
-          {
-            "field": "sector",
-            "title": "Sector"
-          },
-          {
-            "field": "contribution",
-            "type": "quantitative",
-            "format": ".2f",
-            "title": "Contribution (pp)"
-          }
-        ]
+          "value": 1
+        }
       }
     },
     {
@@ -242,22 +238,201 @@
         "x": {
           "field": "month",
           "type": "ordinal",
-          "sort": null
+          "sort": null,
+          "scale": {
+            "paddingInner": 0.2,
+            "paddingOuter": 0.1
+          },
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "grid": false,
+            "domainColor": "#ccd6eb",
+            "tickColor": "#ccd6eb",
+            "tickSize": 10,
+            "labelColor": "#666666",
+            "labelFontSize": 10,
+            "labelSeparation": 3,
+            "labelOverlap": true,
+            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
+          }
         },
         "y": {
           "field": "gdp",
           "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "param": "month_hover",
+            "empty": false
+          }
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "color": "#206095",
+        "opacity": 0.25,
+        "size": 420
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": null,
+          "scale": {
+            "paddingInner": 0.2,
+            "paddingOuter": 0.1
+          },
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "grid": false,
+            "domainColor": "#ccd6eb",
+            "tickColor": "#ccd6eb",
+            "tickSize": 10,
+            "labelColor": "#666666",
+            "labelFontSize": 10,
+            "labelSeparation": 3,
+            "labelOverlap": true,
+            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
+          }
+        },
+        "y": {
+          "field": "gdp",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "param": "month_hover",
+            "empty": false
+          }
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "fill": "#206095",
+        "stroke": "#ffffff",
+        "strokeWidth": 1.5,
+        "opacity": 1,
+        "size": 90
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": null,
+          "scale": {
+            "paddingInner": 0.2,
+            "paddingOuter": 0.1
+          },
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "grid": false,
+            "domainColor": "#ccd6eb",
+            "tickColor": "#ccd6eb",
+            "tickSize": 10,
+            "labelColor": "#666666",
+            "labelFontSize": 10,
+            "labelSeparation": 3,
+            "labelOverlap": true,
+            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
+          }
+        },
+        "y": {
+          "field": "gdp",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "params": [
+        {
+          "name": "month_hover",
+          "select": {
+            "type": "point",
+            "fields": [
+              "month"
+            ],
+            "on": "pointerover",
+            "clear": "pointerout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "bar",
+        "opacity": 0,
+        "width": {
+          "band": 1.25
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": null,
+          "scale": {
+            "paddingInner": 0.2,
+            "paddingOuter": 0.1
+          },
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "grid": false,
+            "domainColor": "#ccd6eb",
+            "tickColor": "#ccd6eb",
+            "tickSize": 10,
+            "labelColor": "#666666",
+            "labelFontSize": 10,
+            "labelSeparation": 3,
+            "labelOverlap": true,
+            "labelExpr": "indexof(['Oct', 'Dec', 'Feb', 'Apr', 'Jun', 'Aug'], slice(datum.label, 0, 3)) >= 0 ? datum.label : ''"
+          }
+        },
+        "y": {
+          "datum": -0.25
+        },
+        "y2": {
+          "datum": 1
         },
         "tooltip": [
           {
             "field": "month",
-            "title": "Month"
+            "title": "title"
           },
           {
             "field": "gdp",
             "type": "quantitative",
-            "format": ".1f",
-            "title": "GDP growth (%)"
+            "format": ".2f",
+            "title": "GDP"
+          },
+          {
+            "field": "services",
+            "type": "quantitative",
+            "format": ".2f",
+            "title": "Services"
+          },
+          {
+            "field": "production",
+            "type": "quantitative",
+            "format": ".2f",
+            "title": "Production"
+          },
+          {
+            "field": "construction",
+            "type": "quantitative",
+            "format": ".2f",
+            "title": "Construction"
           }
         ]
       }

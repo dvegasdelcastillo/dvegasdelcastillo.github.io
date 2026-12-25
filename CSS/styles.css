@@ -332,6 +332,15 @@ figure { margin: 0; }
 .sector-toggle[aria-pressed="true"] { border-style: solid; color: var(--text); font-weight: 700; }
 .sector-toggle[aria-pressed="true"] .sector-toggle__dot { background: var(--sector); }
 
+/* CC4 replica: tooltip like the one on the ONS site (grey box, one colour dot per series) */
+body:has(#cc4-1:hover) #vg-tooltip-element { background: #e8e8e8; border: 1px solid #c4c4c4; border-radius: 0; color: #323132; }
+body:has(#cc4-1:hover) #vg-tooltip-element td { padding: 0 6px 0 0; line-height: 1.35; color: #323132; text-align: left; }
+body:has(#cc4-1:hover) #vg-tooltip-element td.key::before { content: "\25CF\00A0"; color: var(--dot); }
+body:has(#cc4-1:hover) #vg-tooltip-element tr:nth-child(1) { --dot: #206095; }
+body:has(#cc4-1:hover) #vg-tooltip-element tr:nth-child(2) { --dot: #27a0cc; }
+body:has(#cc4-1:hover) #vg-tooltip-element tr:nth-child(3) { --dot: #871a5b; }
+body:has(#cc4-1:hover) #vg-tooltip-element tr:nth-child(4) { --dot: #a8bd3a; }
+
 /* API description (CC5) */
 .api-spec {
   display: grid; grid-template-columns: 1fr; gap: 0.25rem 1rem;

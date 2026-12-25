@@ -83,7 +83,7 @@
         "y": {
           "field": "contribution",
           "type": "quantitative",
-          "title": "percentaje (%)",
+          "title": "percentage (%)",
           "scale": {
             "domain": [
               -0.25,
