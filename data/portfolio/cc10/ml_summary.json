@@ -38,6 +38,26 @@
     "canon_share": 0.001,
     "population": 0.001
   },
+  "invested_more_2023": {
+    "by_canon_per_person": {
+      "Lowest": 33.3,
+      "2": 35.2,
+      "3": 35.7,
+      "4": 34.8,
+      "Highest": 23.6
+    },
+    "by_budget_spent": {
+      "Lowest": 66.3,
+      "2": 45.3,
+      "3": 23.3,
+      "4": 16.5,
+      "Highest": 11.2
+    },
+    "highest_canon_fifth_vs_rest": [
+      23.6,
+      34.8
+    ]
+  },
   "checks_auc": {
     "train 2014, test 2018": {
       "Logistic regression": 0.765,

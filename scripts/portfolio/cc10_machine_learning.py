@@ -143,6 +143,22 @@ importance = dict(zip(FEATURES, perm.importances_mean.round(3).tolist()))
 use = pd.DataFrame({"input": FEATURES, "logit_coefficient": coef, "forest_importance": importance})
 print(use.sort_values("forest_importance", ascending=False).to_string(index=False))
 
+
+def share_by_fifth(values):
+    """% of test districts that invested more, from the lowest fifth to the highest."""
+    fifth = pd.qcut(values.rank(method="first"), 5, labels=LABELS)
+    return (test.more.groupby(fifth, observed=False).mean() * 100).round(1).to_dict()
+
+
+# The hypothesis is about canon: compare the districts by canon per person and by budget spent
+top = test.canon_pc.rank(method="first") > len(test) * 0.8
+simple = {
+    "by_canon_per_person": share_by_fifth(test.canon_pc),
+    "by_budget_spent": share_by_fifth(test.spent),
+    "highest_canon_fifth_vs_rest": [round(float(test.more[top].mean() * 100), 1), round(float(test.more[~top].mean() * 100), 1)],
+}
+print(json.dumps(simple, indent=1))
+
 # %% 6. Checks: other training years, a 5% threshold and all districts
 def check(tr, te):
     return {n: round(float(roc_auc_score(te.more, m.fit(tr[list(FEATURES)].to_numpy(), tr.more).predict_proba(
@@ -188,7 +204,7 @@ summary = {
     "train_n": len(train), "test_n": len(test), "test_invested_more": round(float(y_test.mean()), 3),
     "ranking_auc": {n: ranking(s) for n, s in score.items()}, "ranking_auc_canon_only": ranking(test.canon.to_numpy()),
     "accuracy": accuracy, "accuracy_always_no": round(float(1 - y_test.mean()), 3),
-    "logit_coefficients": coef, "forest_importance": importance, "checks_auc": checks,
+    "logit_coefficients": coef, "forest_importance": importance, "invested_more_2023": simple, "checks_auc": checks,
     "forecast_2027": {"districts": len(forecast), "mean": round(float(now.probability.mean()), 3),
                       "above_50": int((now.probability > .5).sum())},
 }
