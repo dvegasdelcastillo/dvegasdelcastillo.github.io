@@ -1,0 +1,247 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Grouped bar chart. Districts are split into five groups by their predicted chance of investing more the next year. The bars show the percentage that did invest more in 2023 than in 2022. For the three methods it rises from about 12 percent in the lowest group to about 64 percent in the highest; the figure for all districts is 33 percent.",
+  "title": {
+    "text": [
+      "Predicted and real: districts that",
+      "invested more in 2023 than in 2022"
+    ],
+    "subtitle": [
+      "% that did, in each group. 1,334 districts with canon,",
+      "in a year the models never saw"
+    ],
+    "anchor": "start",
+    "fontSize": 15,
+    "subtitleFontSize": 11,
+    "offset": 10
+  },
+  "width": "container",
+  "height": 400,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc10/ml_groups.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "invested_more": "number",
+        "districts": "number"
+      }
+    }
+  },
+  "layer": [
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "invested_more",
+              "as": "all"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "color": "#15172b",
+        "strokeDash": [
+          5,
+          4
+        ]
+      },
+      "encoding": {
+        "y": {
+          "field": "all",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "group",
+          "type": "ordinal",
+          "sort": [
+            "Lowest",
+            "2",
+            "3",
+            "4",
+            "Highest"
+          ],
+          "title": "Predicted chance of investing more",
+          "axis": {
+            "labelAngle": 0,
+            "grid": false,
+            "ticks": false
+          }
+        },
+        "xOffset": {
+          "field": "model",
+          "sort": [
+            "Unspent budget only",
+            "Logistic regression",
+            "Random forest"
+          ]
+        },
+        "y": {
+          "field": "invested_more",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              0,
+              80
+            ]
+          },
+          "axis": {
+            "tickCount": 5,
+            "labelExpr": "datum.label + '%'"
+          }
+        },
+        "color": {
+          "field": "model",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Unspent budget only",
+              "Logistic regression",
+              "Random forest"
+            ],
+            "range": [
+              "#9a9db0",
+              "#2a3180",
+              "#e07b00"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "columns": 2,
+            "symbolType": "circle",
+            "symbolSize": 90,
+            "columnPadding": 8,
+            "labelLimit": 200
+          }
+        },
+        "tooltip": [
+          {
+            "field": "model",
+            "title": "Method"
+          },
+          {
+            "field": "group",
+            "title": "Group"
+          },
+          {
+            "field": "invested_more",
+            "type": "quantitative",
+            "format": ".0f",
+            "title": "Invested more (%)"
+          },
+          {
+            "field": "districts",
+            "type": "quantitative",
+            "title": "Districts"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -6,
+        "fontSize": 10,
+        "color": "#15172b"
+      },
+      "encoding": {
+        "x": {
+          "field": "group",
+          "type": "ordinal",
+          "sort": [
+            "Lowest",
+            "2",
+            "3",
+            "4",
+            "Highest"
+          ],
+          "title": "Predicted chance of investing more",
+          "axis": {
+            "labelAngle": 0,
+            "grid": false,
+            "ticks": false
+          }
+        },
+        "xOffset": {
+          "field": "model",
+          "sort": [
+            "Unspent budget only",
+            "Logistic regression",
+            "Random forest"
+          ]
+        },
+        "y": {
+          "field": "invested_more",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              0,
+              80
+            ]
+          },
+          "axis": {
+            "tickCount": 5,
+            "labelExpr": "datum.label + '%'"
+          }
+        },
+        "text": {
+          "field": "invested_more",
+          "type": "quantitative",
+          "format": ".0f"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "invested_more",
+              "as": "all"
+            }
+          ]
+        },
+        {
+          "calculate": "'All districts: ' + format(datum.all, '.0f') + '%'",
+          "as": "tag"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "x": 4,
+        "dy": -7,
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#15172b"
+      },
+      "encoding": {
+        "y": {
+          "field": "all",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "tag"
+        }
+      }
+    }
+  ]
+}

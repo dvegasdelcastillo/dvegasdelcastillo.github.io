@@ -1,0 +1,16 @@
+model,group,invested_more,districts
+Logistic regression,Lowest,12.0,267
+Logistic regression,2,17.2,267
+Logistic regression,3,30.1,266
+Logistic regression,4,42.3,267
+Logistic regression,Highest,61.0,267
+Random forest,Lowest,14.6,267
+Random forest,2,17.6,267
+Random forest,3,22.2,266
+Random forest,4,43.4,267
+Random forest,Highest,64.8,267
+Unspent budget only,Lowest,11.2,267
+Unspent budget only,2,16.5,267
+Unspent budget only,3,23.3,266
+Unspent budget only,4,45.3,267
+Unspent budget only,Highest,66.3,267

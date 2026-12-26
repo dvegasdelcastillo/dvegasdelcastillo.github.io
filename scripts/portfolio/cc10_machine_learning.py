@@ -1,37 +1,47 @@
-"""CC10 machine learning: three models on the same municipal data.
+"""CC10 machine learning: which districts will invest more next year?
 
-1. K-means: groups municipalities by when and how they spend on investment.
-2. Isolation forest: flags municipalities whose pattern is far from the rest.
-3. Random forest: predicts the share of investment spent in December and
-   ranks the variables by permutation importance on held-out data.
+Question. Among Peruvian districts that receive mining canon, can we tell in
+advance which ones will invest more than the year before? The forecast of
+interest is 2027, the first year of the mayors elected in 2026. Investment
+fell in the three previous first years (2015, 2019, 2023), so the models learn
+from changes of mayor only.
 
-Data: MEF open data (monthly execution and canon) and INEI population, the
-municipal panel used in the project (data/raw/t1/panel.csv.gz). Years
-2019-2025, the period after the 2019 change in canon payment dates.
+Design. Two supervised classifiers (logistic regression and random forest) with
+standardised inputs. Trained on 2014-2015 and 2018-2019; tested on 2022-2023,
+which they never see. They are compared with a rule that uses one number: the
+share of the investment budget spent by November.
 
-Output (read by the CC10 charts):
-    data/portfolio/cc10/ml_municipalities.csv  one row per municipality
-    data/portfolio/cc10/ml_importance.csv      random forest importance
-    data/portfolio/cc10/ml_summary.json        k, silhouette, test R2, etc.
+All inputs stop in November, so that the forecast for 2027 uses the same
+information for 2026 (December 2026 was not complete when the data were read).
 
-Runs locally from the repository root, or in Colab with the notebook
-notebooks/portfolio/cc10_machine_learning.ipynb (same code).
+Data: MEF open data (monthly spending, canon and budget) and INEI population,
+the municipal panel of the project (data/raw/t1). Soles are current.
+
+Output, in data/portfolio/cc10:
+    ml_groups.csv         share that invested more in 2023, by predicted group (chart)
+    ml_forecast_2027.csv  probability of investing more in 2027, by district
+    ml_summary.json       sample sizes, accuracy, coefficients, checks
+
+Runs from the repository, or in Colab with notebooks/portfolio/cc10_machine_learning.ipynb.
+AI-assisted: Claude (Anthropic), 2026-12-25 (code only).
 """
 
+# %% Setup
 import json
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from sklearn.cluster import KMeans
-from sklearn.ensemble import IsolationForest, RandomForestRegressor
+from sklearn.ensemble import RandomForestClassifier
 from sklearn.inspection import permutation_importance
-from sklearn.metrics import r2_score, silhouette_score
-from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score, roc_auc_score
+from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 SEED = 434
-YEARS = range(2019, 2026)
+MIN_CANON = 10                 # soles per person: districts that do receive canon
+TRAIN, TEST, NOW = [2014, 2018], 2022, 2026   # last year of each mayor's term
 RAW = "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/"
 ROOT = Path(__file__).resolve().parents[2] if "__file__" in globals() else Path(".")
 OUT = ROOT / "data" / "portfolio" / "cc10"
@@ -43,144 +53,144 @@ def source(path):
     return local if local.exists() else RAW + path
 
 
-# --------------------------------------------------------------------------
-# 1. Municipal features, 2019-2025
-# --------------------------------------------------------------------------
+# %% 1. One row per district and year
 panel = pd.read_csv(source("data/raw/t1/panel.csv.gz"), dtype={"ub": str})
-panel = panel[panel.ano.isin(YEARS) & (panel.pob > 0)]
+budget = pd.read_csv(source("data/raw/t1/ppto.csv"), dtype={"ub": str})
+budget = (budget[budget.CATEGORIA_GASTO == 6].groupby(["ub", "ANO"]).MONTO_PIM.sum()
+          .rename("budget").rename_axis(["ub", "ano"]))
 
-# keep municipalities observed in every month of every year
-months = panel.groupby("ub").size()
-panel = panel[panel.ub.isin(months[months == 12 * len(YEARS)].index)]
+year = panel.groupby(["ub", "ano"]).agg(inv=("cap", "sum"), canon=("canon", "sum"), pop=("pob", "mean"))
+to_nov = panel[panel.mes <= 11].groupby(["ub", "ano"]).agg(inv_nov=("cap", "sum"), inv_canon=("cap18", "sum"))
+d = year.join(to_nov).join(budget).reset_index()
+d = d[d["pop"] > 0].sort_values(["ub", "ano"])
 
-annual = panel.groupby(["ub", "ano"]).agg(cap=("cap", "sum"), cap18=("cap18", "sum"),
-                                          canon=("canon", "sum"), pob=("pob", "mean"))
-dec = panel[panel.mes == 12].groupby(["ub", "ano"]).cap.sum().rename("cap_dec")
-h1 = panel[panel.mes <= 6].groupby(["ub", "ano"]).cap.sum().rename("cap_h1")
-annual = annual.join(dec).join(h1)
+by = d.groupby("ub")
+past = by.inv_nov.transform(lambda s: s.shift(1).rolling(3, min_periods=2).mean())  # average of the 3 previous years
+canon_pc, canon_before = d.canon / d["pop"], by.canon.shift(1) / d["pop"]
+d["canon_pc"] = canon_pc
 
-# totals over the seven years, so that years with little investment weigh less
-tot = annual.groupby("ub").sum()
-pop = annual.groupby("ub").pob.mean()
-feat = pd.DataFrame({
-    "dec_share": tot.cap_dec / tot.cap * 100,          # % of investment spent in December
-    "h1_share": tot.cap_h1 / tot.cap * 100,            # % spent January to June
-    "canon_dep": tot.cap18 / tot.cap * 100,            # % of investment paid with canon
-    "canon_pc": tot.canon / len(YEARS) / pop,          # canon per person per year (soles)
-    "cap_pc": tot.cap / len(YEARS) / pop,              # investment per person per year (soles)
-    "pop": pop,
-})
-# drop municipalities with no or negative net investment (reversals make shares meaningless)
-feat = feat[(tot.cap > 0) & feat.dec_share.between(0, 100) & feat.h1_share.between(0, 100)
-            & feat.canon_dep.between(0, 100)].dropna()
-feat["log_canon_pc"] = np.log1p(feat.canon_pc.clip(lower=0))
-feat["log_cap_pc"] = np.log(feat.cap_pc)
-feat["log_pop"] = np.log(feat["pop"])
-print(f"Municipalities: {len(feat)}")
+FEATURES = {
+    "spent": "Share of the investment budget spent by November",
+    "vs_past": "Investment compared with its own last three years (log)",
+    "inv_pc": "Investment per person (log)",
+    "canon": "Canon per person (log)",
+    "canon_change": "Change in canon (log)",
+    "canon_share": "Share of investment paid with canon",
+    "population": "Population (log)",
+}
+d["spent"] = (d.inv_nov / d.budget.where(d.budget > 0)).clip(0, 1.2)
+d["vs_past"] = np.log((d.inv_nov + 1e4) / (past + 1e4))
+d["inv_pc"] = np.log((d.inv_nov / d["pop"]).clip(lower=1))
+d["canon"] = np.log1p(canon_pc.clip(lower=0))
+d["canon_change"] = d.canon - np.log1p(canon_before.clip(lower=0))
+d["canon_share"] = (d.inv_canon / d.inv_nov.where(d.inv_nov > 0)).clip(0, 1)
+d["population"] = np.log(d["pop"])
 
-# names and departments from the INEI boundaries used in the map
+# target: 1 if the district invests more the next year
+d["next_inv"] = by.inv.shift(-1)
+d["more"] = (d.next_inv > d.inv).astype(int)
+d = d[(d.canon_pc >= MIN_CANON) & (d.inv > 0)].dropna(subset=list(FEATURES))
+
+known = d[d.next_inv.notna()]
+train, test = known[known.ano.isin(TRAIN)], known[known.ano == TEST]
+print(f"Train: {len(train)} district-years ({train.more.mean():.0%} invested more). "
+      f"Test: {len(test)} districts ({test.more.mean():.0%}).")
+
+# %% 2. Matrices: X standardised, y as a vector of 0 and 1
+X_train, y_train = train[list(FEATURES)].to_numpy(), train.more.to_numpy()
+X_test, y_test = test[list(FEATURES)].to_numpy(), test.more.to_numpy()
+
+
+def models():
+    """StandardScaler learns the mean and deviation from the training data only."""
+    return {
+        "Logistic regression": make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000)),
+        "Random forest": make_pipeline(StandardScaler(), RandomForestClassifier(
+            n_estimators=500, min_samples_leaf=20, random_state=SEED, n_jobs=-1)),
+    }
+
+
+# %% 3. Train on 2014-2015 and 2018-2019, test on 2022-2023
+fitted = {name: m.fit(X_train, y_train) for name, m in models().items()}
+score = {name: m.predict_proba(X_test)[:, 1] for name, m in fitted.items()}
+score["Unspent budget only"] = 1 - test.spent.to_numpy()   # the one-number rule
+
+
+def ranking(s):
+    """Chance that a district that did invest more was ranked above one that did not (AUC)."""
+    return round(float(roc_auc_score(y_test, s)), 3)
+
+
+accuracy = {n: round(float(accuracy_score(y_test, score[n] > 0.5)), 3) for n in fitted}
+print("Ranking quality (0.5 = chance, 1 = perfect):", {n: ranking(s) for n, s in score.items()})
+print("Accuracy:", accuracy, "| always saying 'no':", round(1 - y_test.mean(), 3))
+
+# %% 4. Chart data: five groups, from the lowest to the highest predicted chance
+LABELS = ["Lowest", "2", "3", "4", "Highest"]
+rows = []
+for name, s in score.items():
+    group = pd.qcut(pd.Series(s).rank(method="first"), 5, labels=LABELS)
+    for label in LABELS:
+        hit = y_test[(group == label).to_numpy()]
+        rows.append({"model": name, "group": label, "invested_more": round(hit.mean() * 100, 1), "districts": len(hit)})
+groups = pd.DataFrame(rows)
+print(groups.pivot(index="group", columns="model", values="invested_more").loc[LABELS])
+
+# %% 5. What the models use
+coef = dict(zip(FEATURES, fitted["Logistic regression"][-1].coef_[0].round(2).tolist()))
+perm = permutation_importance(fitted["Random forest"], X_test, y_test, scoring="roc_auc", n_repeats=20, random_state=SEED)
+importance = dict(zip(FEATURES, perm.importances_mean.round(3).tolist()))
+use = pd.DataFrame({"input": FEATURES, "logit_coefficient": coef, "forest_importance": importance})
+print(use.sort_values("forest_importance", ascending=False).to_string(index=False))
+
+# %% 6. Checks: other training years, a 5% threshold and all districts
+def check(tr, te):
+    return {n: round(float(roc_auc_score(te.more, m.fit(tr[list(FEATURES)].to_numpy(), tr.more).predict_proba(
+        te[list(FEATURES)].to_numpy())[:, 1])), 3) for n, m in models().items()}
+
+
+more5 = known.assign(more=(known.next_inv > known.inv * 1.05).astype(int))
+checks = {
+    "train 2014, test 2018": check(known[known.ano == 2014], known[known.ano == 2018]),
+    "train 2018, test 2022": check(known[known.ano == 2018], test),
+    "train every year 2014-2021, test 2022": check(known[known.ano.between(2014, 2021)], test),
+    "target: at least 5% more": check(more5[more5.ano.isin(TRAIN)], more5[more5.ano == TEST]),
+}
+print(json.dumps(checks, indent=1))
+
+# %% 7. Forecast for 2027: train on the three changes of mayor, apply to 2026
+changes = known[known.ano.isin(TRAIN + [TEST])]
+now = d[d.ano == NOW].copy()
+for name, m in models().items():
+    now[name] = m.fit(changes[list(FEATURES)].to_numpy(), changes.more).predict_proba(now[list(FEATURES)].to_numpy())[:, 1]
+now["probability"] = now[["Logistic regression", "Random forest"]].mean(axis=1)
+
 topo = pd.read_json(source("data/geo/peru_districts_departments.topojson"), typ="series")
 names = pd.DataFrame([g["properties"] for g in topo["objects"]["districts"]["geometries"]])
 names = names.set_index(names.code.astype(str).str.zfill(6))[["district", "department"]]
-feat = feat.join(names)
+forecast = now.set_index("ub").join(names)
+forecast = pd.DataFrame({
+    "district": forecast.district, "department": forecast.department,
+    "probability_2027": (forecast.probability * 100).round(0),
+    "budget_spent_nov_2026": (forecast.spent * 100).round(0),
+    "canon_pc_2026": forecast.canon_pc.round(0),
+}).sort_values("probability_2027", ascending=False)
+print(f"2027: {len(forecast)} districts, average chance {now.probability.mean():.0%}, "
+      f"above 50% in {(now.probability > .5).mean():.0%}")
+print(forecast.head(5).to_string())
 
-# INEI district poverty map 2018 (latest at district level). The annex gives only the
-# 95% interval of monetary poverty, so the midpoint is used as the estimate. It is
-# measured before 2019, so it cannot be a result of how municipalities spend.
-# https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1718/Anexos.xlsx
-pov = pd.read_excel(source("data/raw/inei_pobreza/mapa_pobreza_2018_anexos.xlsx"), "Anexo1",
-                    header=None, skiprows=6).iloc[:, [0, 5, 6]]
-pov.columns = ["ub", "low", "high"]
-pov = pov[pd.to_numeric(pov.ub, errors="coerce").notna()]
-pov.index = pov.ub.astype(int).astype(str).str.zfill(6)
-feat["poverty"] = ((pov.low.astype(float) + pov.high.astype(float)) / 2).reindex(feat.index)
-
-# --------------------------------------------------------------------------
-# 2. K-means on timing and funding (standardised)
-# --------------------------------------------------------------------------
-CLUSTER_VARS = ["dec_share", "h1_share", "canon_dep", "log_canon_pc", "log_cap_pc"]
-Z = StandardScaler().fit_transform(feat[CLUSTER_VARS])
-
-silhouette = {}
-for k in range(2, 7):
-    labels = KMeans(n_clusters=k, n_init=20, random_state=SEED).fit_predict(Z)
-    silhouette[k] = silhouette_score(Z, labels, random_state=SEED)
-k_best = max(silhouette, key=silhouette.get)
-km = KMeans(n_clusters=k_best, n_init=20, random_state=SEED).fit(Z)
-
-# number groups from the lowest to the highest December share, so labels are stable
-order = feat.groupby(km.labels_).dec_share.mean().sort_values().index
-feat["cluster"] = pd.Series(km.labels_, index=feat.index).map({c: i + 1 for i, c in enumerate(order)})
-print("Silhouette by k:", {k: round(v, 3) for k, v in silhouette.items()}, "-> k =", k_best)
-
-# --------------------------------------------------------------------------
-# 3. Isolation forest on the same variables
-# --------------------------------------------------------------------------
-iso = IsolationForest(n_estimators=500, contamination=0.03, random_state=SEED).fit(Z)
-feat["anomaly_score"] = -iso.score_samples(Z)        # higher = more unusual
-feat["anomaly"] = iso.predict(Z) == -1
-print(f"Unusual municipalities: {feat.anomaly.sum()}")
-
-# --------------------------------------------------------------------------
-# 4. Random forest: what predicts the December share?
-# --------------------------------------------------------------------------
-RF_VARS = {"log_canon_pc": "Canon per person (log)",
-           "canon_dep": "Canon share of investment",
-           "log_cap_pc": "Investment per person (log)",
-           "log_pop": "Population (log)"}
-X, y = feat[list(RF_VARS)], feat.dec_share
-X_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.25, random_state=SEED)
-rf = RandomForestRegressor(n_estimators=500, min_samples_leaf=10, random_state=SEED, n_jobs=-1).fit(X_tr, y_tr)
-r2_test = r2_score(y_te, rf.predict(X_te))
-perm = permutation_importance(rf, X_te, y_te, n_repeats=30, random_state=SEED, n_jobs=-1)
-importance = pd.DataFrame({"variable": [RF_VARS[v] for v in RF_VARS],
-                           "importance": perm.importances_mean,
-                           "low": perm.importances_mean - 1.96 * perm.importances_std,
-                           "high": perm.importances_mean + 1.96 * perm.importances_std})
-importance = importance.sort_values("importance", ascending=False)
-print(f"Random forest test R2: {r2_test:.3f}")
-print(importance.round(4).to_string(index=False))
-
-# --------------------------------------------------------------------------
-# 5. Robustness: add district poverty (INEI 2018)
-# --------------------------------------------------------------------------
-rob = feat.dropna(subset=["poverty"])
-robust = {"municipalities": int(len(rob)),
-          "corr_poverty_dec_share": round(rob.poverty.corr(rob.dec_share), 3),
-          "poverty_median_by_cluster": rob.groupby("cluster").poverty.median().round(1).to_dict(),
-          "poverty_median_unusual": round(rob[rob.anomaly].poverty.median(), 1),
-          "poverty_median_typical": round(rob[~rob.anomaly].poverty.median(), 1)}
-for label, cols_rf in (("without_poverty", list(RF_VARS)), ("with_poverty", list(RF_VARS) + ["poverty"])):
-    a, b, c_, d = train_test_split(rob[cols_rf], rob.dec_share, test_size=0.25, random_state=SEED)
-    m = RandomForestRegressor(n_estimators=500, min_samples_leaf=10, random_state=SEED, n_jobs=-1).fit(a, c_)
-    pi = permutation_importance(m, b, d, n_repeats=30, random_state=SEED, n_jobs=-1)
-    robust[f"rf_{label}"] = {"test_r2": round(r2_score(d, m.predict(b)), 3),
-                             "importance": dict(zip(cols_rf, np.round(pi.importances_mean, 3).tolist()))}
-Zp = StandardScaler().fit_transform(rob[CLUSTER_VARS + ["poverty"]])
-robust["silhouette_with_poverty"] = {k: round(silhouette_score(
-    Zp, KMeans(n_clusters=k, n_init=20, random_state=SEED).fit_predict(Zp), random_state=SEED), 3) for k in range(2, 7)}
-print("Robustness with poverty:", json.dumps(robust, indent=1))
-
-# --------------------------------------------------------------------------
-# 6. Save
-# --------------------------------------------------------------------------
+# %% 8. Save
 OUT.mkdir(parents=True, exist_ok=True)
-cols = ["district", "department", "cluster", "anomaly", "anomaly_score",
-        "dec_share", "h1_share", "canon_dep", "canon_pc", "cap_pc", "pop", "poverty"]
-(feat[cols].round({"anomaly_score": 3, "dec_share": 1, "h1_share": 1, "canon_dep": 1,
-                   "canon_pc": 1, "cap_pc": 1, "pop": 0, "poverty": 1})
-     .rename_axis("code").reset_index().to_csv(OUT / "ml_municipalities.csv", index=False))
-importance.round(4).to_csv(OUT / "ml_importance.csv", index=False)
-
-profile = feat.groupby("cluster")[CLUSTER_VARS[:3] + ["canon_pc", "cap_pc"]].median().round(1)
-profile["n"] = feat.cluster.value_counts().sort_index()
+groups.to_csv(OUT / "ml_groups.csv", index=False)
+forecast.rename_axis("code").to_csv(OUT / "ml_forecast_2027.csv")
 summary = {
-    "years": f"{min(YEARS)}-{max(YEARS)}", "municipalities": int(len(feat)), "seed": SEED,
-    "k": int(k_best), "silhouette": {int(k): round(v, 3) for k, v in silhouette.items()},
-    "cluster_medians": profile.reset_index().to_dict(orient="records"),
-    "anomalies": int(feat.anomaly.sum()), "contamination": 0.03,
-    "rf_test_r2": round(r2_test, 3), "rf_train_n": int(len(X_tr)), "rf_test_n": int(len(X_te)),
-    "robustness_poverty": robust,
+    "seed": SEED, "min_canon_pc": MIN_CANON, "train_years": TRAIN, "test_year": TEST,
+    "train_n": len(train), "test_n": len(test), "test_invested_more": round(float(y_test.mean()), 3),
+    "ranking_auc": {n: ranking(s) for n, s in score.items()}, "ranking_auc_canon_only": ranking(test.canon.to_numpy()),
+    "accuracy": accuracy, "accuracy_always_no": round(float(1 - y_test.mean()), 3),
+    "logit_coefficients": coef, "forest_importance": importance, "checks_auc": checks,
+    "forecast_2027": {"districts": len(forecast), "mean": round(float(now.probability.mean()), 3),
+                      "above_50": int((now.probability > .5).sum())},
 }
 (OUT / "ml_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-print(profile.to_string())
+print("Saved in", OUT)

@@ -1,84 +1,64 @@
 {
-  "years": "2019-2025",
-  "municipalities": 1871,
   "seed": 434,
-  "k": 3,
-  "silhouette": {
-    "2": 0.211,
-    "3": 0.229,
-    "4": 0.21,
-    "5": 0.2,
-    "6": 0.197
-  },
-  "cluster_medians": [
-    {
-      "cluster": 1,
-      "dec_share": 19.7,
-      "h1_share": 37.3,
-      "canon_dep": 14.0,
-      "canon_pc": 1.8,
-      "cap_pc": 599.6,
-      "n": 573
-    },
-    {
-      "cluster": 2,
-      "dec_share": 20.3,
-      "h1_share": 34.5,
-      "canon_dep": 60.8,
-      "canon_pc": 312.2,
-      "cap_pc": 1410.2,
-      "n": 654
-    },
-    {
-      "cluster": 3,
-      "dec_share": 29.1,
-      "h1_share": 25.0,
-      "canon_dep": 19.8,
-      "canon_pc": 66.2,
-      "cap_pc": 1207.4,
-      "n": 644
-    }
+  "min_canon_pc": 10,
+  "train_years": [
+    2014,
+    2018
   ],
-  "anomalies": 57,
-  "contamination": 0.03,
-  "rf_test_r2": 0.116,
-  "rf_train_n": 1403,
-  "rf_test_n": 468,
-  "robustness_poverty": {
-    "municipalities": 1870,
-    "corr_poverty_dec_share": 0.004,
-    "poverty_median_by_cluster": {
-      "1": 31.4,
-      "2": 31.7,
-      "3": 38.6
+  "test_year": 2022,
+  "train_n": 2398,
+  "test_n": 1334,
+  "test_invested_more": 0.325,
+  "ranking_auc": {
+    "Logistic regression": 0.741,
+    "Random forest": 0.744,
+    "Unspent budget only": 0.762
+  },
+  "ranking_auc_canon_only": 0.458,
+  "accuracy": {
+    "Logistic regression": 0.719,
+    "Random forest": 0.743
+  },
+  "accuracy_always_no": 0.675,
+  "logit_coefficients": {
+    "spent": -0.87,
+    "vs_past": -0.27,
+    "inv_pc": -0.33,
+    "canon": -0.11,
+    "canon_change": 0.18,
+    "canon_share": 0.01,
+    "population": -0.1
+  },
+  "forest_importance": {
+    "spent": 0.184,
+    "vs_past": 0.003,
+    "inv_pc": 0.01,
+    "canon": 0.002,
+    "canon_change": 0.002,
+    "canon_share": 0.001,
+    "population": 0.001
+  },
+  "checks_auc": {
+    "train 2014, test 2018": {
+      "Logistic regression": 0.765,
+      "Random forest": 0.775
     },
-    "poverty_median_unusual": 28.5,
-    "poverty_median_typical": 34.6,
-    "rf_without_poverty": {
-      "test_r2": 0.128,
-      "importance": {
-        "log_canon_pc": 0.027,
-        "canon_dep": 0.058,
-        "log_cap_pc": 0.162,
-        "log_pop": 0.309
-      }
+    "train 2018, test 2022": {
+      "Logistic regression": 0.758,
+      "Random forest": 0.738
     },
-    "rf_with_poverty": {
-      "test_r2": 0.122,
-      "importance": {
-        "log_canon_pc": 0.033,
-        "canon_dep": 0.063,
-        "log_cap_pc": 0.166,
-        "log_pop": 0.282,
-        "poverty": 0.022
-      }
+    "train every year 2014-2021, test 2022": {
+      "Logistic regression": 0.737,
+      "Random forest": 0.74
     },
-    "silhouette_with_poverty": {
-      "2": 0.181,
-      "3": 0.198,
-      "4": 0.183,
-      "5": 0.169,
-      "6": 0.164
+    "target: at least 5% more": {
+      "Logistic regression": 0.744,
+      "Random forest": 0.745
     }
+  },
+  "forecast_2027": {
+    "districts": 1465,
+    "mean": 0.298,
+    "above_50": 265
   }
 }

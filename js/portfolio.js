@@ -22,12 +22,14 @@ const PORTFOLIO_CHARTS = [
   // CC4 — Replication (restored; the improved chart is in js/cc4-improved.js)
   { target: "#cc4-1", spec: "specs/portfolio/cc4_1.vl.json" },
 
-  // CC5 — Scraper (restored). The API chart is pending: it must call a live API.
+  // CC5 — API (live: the chart calls the UNESCO API on every visit) and scraper
+  { target: "#cc5-api", spec: "specs/portfolio/cc5_api.vl.json" },
   { target: "#cc5-scraper", spec: "specs/portfolio/cc5_scraper.vl.json" },
 
   // CC7 — Maps (Scotland, Wales)
   // CC8 — Big Data (LRPD / AutoCPI)
   // CC10 — Machine learning
+  { target: "#cc10-ml", spec: "specs/portfolio/cc10_ml.vl.json" },
 ];
 
 embedAll(PORTFOLIO_CHARTS);

@@ -23,7 +23,6 @@
   <script defer src="js/charts.js"></script>
   <script defer src="js/portfolio.js"></script>
   <script defer src="js/cc4-improved.js"></script>
-  <script defer src="js/cc10-ml.js"></script>
   <script defer src="js/checks.js"></script>
 </head>
 <!--
@@ -143,14 +142,14 @@
           <p class="cc__task">Scraper and API.</p>
           <div class="cc__part">
             <h3>API task</h3>
-            <!-- PENDIENTE (PF-CC5-01): el gráfico debe pedir los datos a la API EN VIVO. La versión anterior (FRED) leía un archivo del repo y no se restauró. -->
+            <!-- El gráfico pide los datos a la API cada vez que se abre la página. La URL de la tabla es la misma de la spec. -->
             <figure class="figure"><div id="cc5-api" class="chart" data-label="CC5 chart with a live API link"></div></figure>
             <dl class="api-spec">
-              <dt>API</dt><dd data-label="API name and provider"></dd>
-              <dt>Base URL</dt><dd><code data-label="Base URL"></code></dd>
-              <dt>Elements of the call</dt><dd data-label="Path elements and query parameters, one by one"></dd>
-              <dt>Response</dt><dd data-label="Format returned and how the chart reads it"></dd>
-              <dt>Full URL used in the chart</dt><dd><code data-label="Full URL"></code></dd>
+              <dt>API</dt><dd><a href="https://api.uis.unesco.org/api/public/documentation/">UNESCO Institute for Statistics (UIS) Data API</a>. Free, no key.</dd>
+              <dt>Base URL</dt><dd><code>https://api.uis.unesco.org/api/public/data/indicators</code></dd>
+              <dt>Elements of the call</dt><dd><code>indicator</code>: series to download, repeated once per series. <code>CR.3.Q1</code> and <code>CR.3.Q5</code> are the upper secondary completion rates of the poorest and the richest fifth of households.<br><code>geoUnit</code>: country, ISO code of three letters (<code>PER</code>).</dd>
+              <dt>Response</dt><dd>JSON. The data are in <code>records</code>, in tidy format: one row per indicator, country and year (<code>indicatorId</code>, <code>geoUnit</code>, <code>year</code>, <code>value</code>).</dd>
+              <dt>Full URL used in the chart</dt><dd><code><a href="https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.3.Q1&amp;indicator=CR.3.Q5&amp;geoUnit=PER">https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.3.Q1&amp;indicator=CR.3.Q5&amp;geoUnit=PER</a></code></dd>
             </dl>
           </div>
 
@@ -260,12 +259,11 @@
             <p class="author-text" data-limit="25" data-label="Hypothesis"></p>
             <p><a class="notebook-link" href="https://colab.research.google.com/github/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/notebooks/portfolio/cc10_machine_learning.ipynb">Google Colab notebook: machine learning</a></p>
             <figure class="figure">
-              <div id="cc10-ml-views" class="sector-toggles" role="group" aria-label="Choose the machine learning model"></div>
               <div id="cc10-ml" class="chart" data-label="CC10 machine learning chart"></div>
               <figcaption class="figure__caption">
-                <span><strong>Models:</strong> k-means (groups), isolation forest (unusual cases) and random forest (prediction), scikit-learn, on 1,871 municipalities, 2019–2025. The buttons change the model.</span>
-                <span>Source: own estimates with MEF open data, INEI population and the INEI district poverty map 2018 (robustness check and tooltip).</span>
-                <span class="figure__links"><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/data/portfolio/cc10/ml_municipalities.csv">Data</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/scripts/portfolio/cc10_machine_learning.py">Code</a><a href="https://colab.research.google.com/github/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/notebooks/portfolio/cc10_machine_learning.ipynb">Notebook</a></span>
+                <span><strong>Models:</strong> logistic regression and random forest (scikit-learn, standardised inputs), trained on the changes of mayor of 2015 and 2019 and tested on 2023. The grey bars rank the districts with one number: the share of the investment budget not spent by November.</span>
+                <span>Source: own estimates with MEF open data and INEI population. Districts with at least S/10 of canon per person; current soles.</span>
+                <span class="figure__links"><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/specs/portfolio/cc10_ml.vl.json">Spec</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/data/portfolio/cc10/ml_groups.csv">Data</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/scripts/portfolio/cc10_machine_learning.py">Code</a><a href="https://colab.research.google.com/github/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/notebooks/portfolio/cc10_machine_learning.ipynb">Notebook</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/data/portfolio/cc10/ml_forecast_2027.csv">Forecast for 2027, by district</a></span>
               </figcaption>
             </figure>
             <!-- TENGO PENDIENTE 16 · qué encontraste, máx. 25 palabras -->

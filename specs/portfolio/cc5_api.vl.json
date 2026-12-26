@@ -1,0 +1,314 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Line chart of the share of young people in Peru who finished upper secondary school, for the poorest and the richest fifth of households, by year. The shaded area is the gap between both. The data are read live from the UNESCO Institute for Statistics API.",
+  "title": {
+    "text": [
+      "Upper secondary completion rate, Peru"
+    ],
+    "subtitle": [
+      "% of young people, by household wealth",
+      "Source: UNESCO Institute for Statistics API, live"
+    ],
+    "anchor": "start",
+    "fontSize": 15,
+    "subtitleFontSize": 11,
+    "offset": 12
+  },
+  "width": "container",
+  "height": 340,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "data": {
+    "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.3.Q1&indicator=CR.3.Q5&geoUnit=PER",
+    "format": {
+      "type": "json",
+      "property": "records"
+    }
+  },
+  "transform": [
+    {
+      "calculate": "datum.indicatorId === 'CR.3.Q1' ? 'poorest' : 'richest'",
+      "as": "group"
+    },
+    {
+      "pivot": "group",
+      "value": "value",
+      "groupby": [
+        "year"
+      ]
+    },
+    {
+      "calculate": "datum.richest - datum.poorest",
+      "as": "gap"
+    }
+  ],
+  "layer": [
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.poorest) && isValid(datum.richest)"
+        }
+      ],
+      "mark": {
+        "type": "area",
+        "color": "#2a3180",
+        "opacity": 0.08
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "nice": false
+          },
+          "axis": {
+            "format": "d",
+            "grid": false,
+            "tickCount": 6,
+            "labelOverlap": true
+          }
+        },
+        "y": {
+          "field": "poorest",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "axis": {
+            "tickCount": 5,
+            "labelExpr": "datum.label + '%'"
+          }
+        },
+        "y2": {
+          "field": "richest"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "fold": [
+            "richest",
+            "poorest"
+          ],
+          "as": [
+            "key",
+            "rate"
+          ]
+        },
+        {
+          "filter": "isValid(datum.rate)"
+        },
+        {
+          "calculate": "datum.key === 'richest' ? 'Richest 20%' : 'Poorest 20%'",
+          "as": "household"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.5,
+        "point": {
+          "filled": true,
+          "size": 26
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "rate",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "household",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Richest 20%",
+              "Poorest 20%"
+            ],
+            "range": [
+              "#2a3180",
+              "#e07b00"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "symbolType": "circle",
+            "symbolSize": 90
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.richest)"
+        },
+        {
+          "window": [
+            {
+              "op": "rank",
+              "as": "r"
+            }
+          ],
+          "sort": [
+            {
+              "field": "year",
+              "order": "descending"
+            }
+          ]
+        },
+        {
+          "filter": "datum.r === 1"
+        },
+        {
+          "calculate": "format(datum.richest, '.0f') + '%'",
+          "as": "tag"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "dx": -6,
+        "dy": -13,
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "color": "#2a3180"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "richest",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "tag"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.poorest)"
+        },
+        {
+          "window": [
+            {
+              "op": "rank",
+              "as": "r"
+            }
+          ],
+          "sort": [
+            {
+              "field": "year",
+              "order": "descending"
+            }
+          ]
+        },
+        {
+          "filter": "datum.r === 1"
+        },
+        {
+          "calculate": "format(datum.poorest, '.0f') + '%'",
+          "as": "tag"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "dx": -6,
+        "dy": 19,
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "color": "#b85f00"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "poorest",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "tag"
+        }
+      }
+    },
+    {
+      "params": [
+        {
+          "name": "year_hover",
+          "select": {
+            "type": "point",
+            "encodings": [
+              "x"
+            ],
+            "nearest": true,
+            "on": "pointerover",
+            "clear": "pointerout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "color": "#5a5d73"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative"
+        },
+        "opacity": {
+          "condition": {
+            "param": "year_hover",
+            "empty": false,
+            "value": 0.7
+          },
+          "value": 0
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "type": "quantitative",
+            "format": "d",
+            "title": "Year"
+          },
+          {
+            "field": "richest",
+            "type": "quantitative",
+            "format": ".1f",
+            "title": "Richest 20% (%)"
+          },
+          {
+            "field": "poorest",
+            "type": "quantitative",
+            "format": ".1f",
+            "title": "Poorest 20% (%)"
+          },
+          {
+            "field": "gap",
+            "type": "quantitative",
+            "format": ".1f",
+            "title": "Gap (points)"
+          }
+        ]
+      }
+    }
+  ]
+}
