@@ -36,7 +36,7 @@ INEI's census boundaries have no demarcation effect ([Law 27795](https://www2.co
 
 Variables, units and transformations are in the [codebook](docs/codebook.md). Amounts are in current prices; per inhabitant, with the population of 2018 or the first year available.
 
-**Portfolio sources.** CC1: UK GDP (serie UKNGDP) from ONS via FRED API, and unemployment from the [Economics Observatory](https://www.economicsobservatory.com/) API. CC2: inflation from the same API. CC3: World Bank, World Development Indicators. CC4: [Office for National Statistics](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026). CC5: [UNESCO Institute for Statistics API](https://api.uis.unesco.org/api/public/documentation/), read live, and [Trading Economics](https://tradingeconomics.com/peru/indicators), by web scraping. CC9 and the heat map of CC10 reuse figures 1 to 3 of the project (S1–S3, S7). CC6 to CC8 and the machine learning part of CC10 are in progress.
+**Portfolio sources.** CC1: UK GDP (serie UKNGDP) from ONS via FRED API, and unemployment from the [Economics Observatory](https://www.economicsobservatory.com/) API. CC2: inflation from the same API. CC3: World Bank, World Development Indicators. CC4: [Office for National Statistics](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026). CC5: [UNESCO Institute for Statistics API](https://api.uis.unesco.org/api/public/documentation/), read live; and weekly wholesale food prices in Lima from the [MIDAGRI daily bulletins](https://www.gob.pe/institucion/midagri/colecciones/335-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima) (data from EMMSA), collected by web scraping of the gob.pe pages and PDFs, November 2019 to December 2026 ([`cc5_gmml_scraper.py`](scripts/portfolio/cc5_gmml_scraper.py), [notebook](notebooks/portfolio/cc5_gmml_scraper.ipynb)). CC9 and the heat map of CC10 reuse figures 1 to 3 of the project (S1–S3, S7). The machine learning part of CC10 asks which districts with canon will invest more the year after a change of mayor: a logistic regression and a random forest (scikit-learn), trained on the changes of 2015 and 2019, tested on 2023 and compared with a one-number rule (share of the investment budget unspent by November); it also gives a forecast for 2027, by district ([`cc10_machine_learning.py`](scripts/portfolio/cc10_machine_learning.py), [notebook](notebooks/portfolio/cc10_machine_learning.ipynb)). Data: the MEF and INEI panel of the project. CC6 to CC8 are in progress.
 
 ## Method
 
@@ -74,7 +74,7 @@ In VS Code, select `.venv` as the notebook kernel.
 
 ## Update
 
-Nothing updates on its own: the charts change when the scripts run again and the result is pushed.
+Two parts update on their own: the CC1 GDP series, which a [GitHub Action](.github/workflows/update-fred.yml) downloads from the FRED API every Monday until 17 January 2027 (the submission date), and the CC5 API chart, which calls the UNESCO API on every visit. Everything else changes only when the scripts run again and the result is pushed.
 
 | New data | Run |
 |---|---|
@@ -82,6 +82,8 @@ Nothing updates on its own: the charts change when the scripts run again and the
 | Canon, spending and population, Peru | [`fetch/build_raw.sh peru`](scripts/project/fetch/README.md) and [`12_royalties_colab.py`](scripts/project/12_royalties_colab.py), then `run_all.sh` |
 | Council finances, England | [`fetch/build_raw.sh england`](scripts/project/fetch/README.md) with the address of the new release, then `run_all.sh` |
 | INEI boundaries | [`project_boundaries_inei.ipynb`](notebooks/project_boundaries_inei.ipynb) |
+| Wholesale food prices (CC5) | [`cc5_gmml_scraper.ipynb`](notebooks/portfolio/cc5_gmml_scraper.ipynb); it finds new bulletins by itself |
+| Machine learning (CC10) | [`cc10_machine_learning.ipynb`](notebooks/portfolio/cc10_machine_learning.ipynb), after updating the project panel |
 
 ## Repository
 
@@ -91,7 +93,9 @@ specs/project/, specs/portfolio/           chart specifications in Vega-Lite
 data/raw/t1/                               inputs of the analysis, built from the sources
 data/clean/, data/geo/, data/portfolio/    data read by the charts
 scripts/project/                           analysis, in numbered order; fetch/ rebuilds data/raw/t1/
-notebooks/                                 replication, EFS scraper and boundaries
+scripts/portfolio/                         CC5 scraper and CC10 machine learning
+scripts/update_fred_ukngdp.py              CC1 data from the FRED API (run by .github/workflows/)
+notebooks/                                 replication, EFS scraper and boundaries; portfolio/ has CC5 and CC10
 docs/                                      codebook, regression tables and script outputs
 ```
 

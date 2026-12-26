@@ -29,3 +29,6 @@ data/raw/_work/
 
 # INEI boundary downloads (rebuilt by notebooks/project_boundaries_inei.ipynb)
 data/raw/geo_inei/
+
+# CC5 scraper: local cache of the MIDAGRI PDFs
+gmml_cache/

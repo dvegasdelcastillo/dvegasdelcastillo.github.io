@@ -1,88 +1,77 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Bar chart comparing the latest and previous values of six economic indicators for Peru, in percent. Government debt to GDP is the largest, 32.8 percent.",
+  "description": "Two stacked charts for one product chosen in a menu, weekly from November 2019 to December 2026: above, the average wholesale price per kilogram in the Gran Mercado Mayorista de Lima; below, the tonnes that entered the market that day. Data collected by web scraping of the daily MIDAGRI bulletins.",
   "title": {
-    "text": "Peru: Key Macroeconomic Indicators",
-    "subtitle": [
-      "Latest vs Previous values",
-      "Source: Trading Economics (scraped via Python)",
-      "Data: tradingeconomics.com/peru/indicators"
-    ],
-    "anchor": "start",
-    "fontSize": 15,
-    "subtitleFontSize": 11
+    "text": ["Wholesale food prices in Lima, weekly"],
+    "subtitle": ["Gran Mercado Mayorista de Lima, 2019–2026. Choose a product below the chart.",
+                 "Source: MIDAGRI daily bulletins (data from EMMSA), collected by web scraping"],
+    "anchor": "start", "fontSize": 15, "subtitleFontSize": 11, "offset": 10
   },
-  "width": "container",
-  "height": 300,
+  "padding": 5,
+  "autosize": { "type": "fit", "contains": "padding" },
   "data": {
-    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc5/peru_indicators_scraped.json"
+    "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc5/gmml_weekly_prices.csv",
+    "format": { "type": "csv", "parse": { "date": "date", "price": "number", "price_kg": "number", "kg_per_unit": "number", "volume_t": "number" } }
   },
-  "mark": {
-    "type": "bar",
-    "opacity": 0.85
-  },
-  "encoding": {
-    "y": {
-      "field": "indicator",
-      "type": "nominal",
-      "title": null,
-      "sort": "-x",
-      "axis": {
-        "labelFontSize": 10,
-        "labelLimit": 200
+  "params": [
+    {
+      "name": "product",
+      "value": "Limon Sutil Cajon",
+      "bind": {
+        "input": "select",
+        "name": "Product: ",
+        "options": ["Limon Sutil Cajon", "Papa Blanca", "Papa Amarilla", "Tomate", "Cebolla Cabeza Roja", "Zanahoria",
+                    "Choclo (Tipo Cusco)", "Yuca Amarilla", "Camote Amarillo", "Ajo Criollo O Napuri", "Arveja Verde Americana", "Aji Rocoto"],
+        "labels": ["Lime (crate)", "White potato", "Yellow potato", "Tomato", "Red onion", "Carrot",
+                   "Corn on the cob (Cusco)", "Cassava", "Yellow sweet potato", "Garlic", "Green peas", "Rocoto pepper"]
       }
-    },
-    "x": {
-      "field": "value",
-      "type": "quantitative",
-      "title": "Value",
-      "axis": {
-        "grid": true,
-        "gridOpacity": 0.2,
-        "labelFontSize": 9
-      },
-      "stack": null
-    },
-    "color": {
-      "field": "period",
-      "type": "nominal",
-      "title": null,
-      "scale": {
-        "domain": [
-          "Latest",
-          "Previous"
-        ],
-        "range": [
-          "#179FDB",
-          "#aaa"
-        ]
-      },
-      "legend": {
-        "orient": "top",
-        "labelFontSize": 10
-      }
-    },
-    "tooltip": [
-      {
-        "field": "indicator",
-        "title": "Indicator"
-      },
-      {
-        "field": "period",
-        "title": "Period"
-      },
-      {
-        "field": "value",
-        "format": ".2f",
-        "title": "Value"
-      }
-    ],
-    "yOffset": {
-      "field": "period"
     }
-  },
-  "autosize": {
-    "type": "fit",
-    "contains": "padding"
-  }
+  ],
+  "transform": [{ "filter": "datum.product === product" }],
+  "vconcat": [
+    {
+      "width": "container",
+      "height": 220,
+      "layer": [
+        {
+          "mark": { "type": "line", "color": "#179FDB", "strokeWidth": 1.8, "interpolate": "monotone" },
+          "encoding": {
+            "x": { "field": "date", "type": "temporal", "axis": { "title": null, "format": "%Y", "labels": false, "ticks": false, "grid": false } },
+            "y": { "field": "price_kg", "type": "quantitative", "axis": { "title": "S/ per kg", "format": ".2f" }, "scale": { "zero": true } }
+          }
+        },
+        {
+          "params": [{ "name": "hover", "select": { "type": "point", "encodings": ["x"], "on": "pointerover", "nearest": true, "clear": "pointerout" } }],
+          "mark": { "type": "point", "filled": true, "color": "#179FDB", "size": 50 },
+          "encoding": {
+            "x": { "field": "date", "type": "temporal" },
+            "y": { "field": "price_kg", "type": "quantitative" },
+            "opacity": { "condition": { "param": "hover", "empty": false, "value": 1 }, "value": 0 },
+            "tooltip": [
+              { "field": "date", "type": "temporal", "format": "%d %b %Y", "title": "Day of the bulletin" },
+              { "field": "product", "title": "Product (as in the bulletin)" },
+              { "field": "price_kg", "format": ".2f", "title": "Price, S/ per kg" },
+              { "field": "price", "format": ".2f", "title": "Price, S/ per unit" },
+              { "field": "unit", "title": "Unit" },
+              { "field": "kg_per_unit", "format": ".2f", "title": "kg per unit" },
+              { "field": "volume_t", "format": ",.0f", "title": "Tonnes entered that day" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "width": "container",
+      "height": 90,
+      "mark": { "type": "bar", "color": "#8a8f98", "opacity": 0.8 },
+      "encoding": {
+        "x": { "field": "date", "type": "temporal", "axis": { "title": null, "format": "%Y", "grid": false } },
+        "y": { "field": "volume_t", "type": "quantitative", "axis": { "title": "Tonnes", "tickCount": 3 } },
+        "tooltip": [
+          { "field": "date", "type": "temporal", "format": "%d %b %Y", "title": "Day of the bulletin" },
+          { "field": "volume_t", "format": ",.0f", "title": "Tonnes entered that day" }
+        ]
+      }
+    }
+  ]
 }

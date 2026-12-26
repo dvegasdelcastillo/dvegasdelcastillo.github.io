@@ -155,11 +155,17 @@
 
           <div class="cc__part">
             <h3>Scraper task</h3>
-            <p><a class="notebook-link" href="https://colab.research.google.com/drive/1BwHQhPoo6QK80fienirXj476qkMzPbQg?usp=sharing">Google Colab notebook: Trading Economics scraper</a></p>
-            <!-- PENDIENTE (PF-CC5-04): en el JSON exportado, las columnas "unit" y "reference" tienen valores de otras columnas (máximos y mínimos históricos). Corregir el notebook y volver a exportar. -->
-            <figure class="figure"><div id="cc5-scraper" class="chart" data-label="CC5 chart built from scraped tidy data"></div></figure>
-            <!-- TEXTO RESTAURADO del intento anterior (rama archivo-intento-anterior): David confirma que lo escribió él, o lo reescribe -->
-            <p class="commentary author-text" data-limit="25" data-label="Comment on the scraper">Scraped Trading Economics macroeconomic table for Peru using Python requests and pandas; data pivoted to tidy format for Vega-Lite visualisation.</p>
+<p><a class="notebook-link" href="https://colab.research.google.com/github/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/notebooks/portfolio/cc5_gmml_scraper.ipynb">Google Colab notebook: MIDAGRI wholesale price scraper</a></p>
+            <figure class="figure">
+              <div id="cc5-scraper" class="chart" data-label="CC5 chart built from scraped tidy data"></div>
+              <figcaption class="figure__caption">
+                <span><strong>Scraping:</strong> the code reads the gob.pe collection pages, then each month page, then one daily PDF per week, and extracts its table with pdfplumber. Tidy panel: one row per product and week, November 2019 to December 2026.</span>
+                <span>Source: MIDAGRI, Reporte de Ingreso y Precios en el Gran Mercado Mayorista de Lima (data from EMMSA). The menu changes the product.</span>
+                <span class="figure__links"><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/specs/portfolio/cc5_scraper.vl.json">Spec</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/data/portfolio/cc5/gmml_weekly_prices.csv">Data</a><a href="https://github.com/dvegasdelcastillo/dvegasdelcastillo.github.io/blob/main/scripts/portfolio/cc5_gmml_scraper.py">Code</a><a href="https://www.gob.pe/institucion/midagri/colecciones/335-reporte-de-ingreso-y-precios-en-el-gran-mercado-mayorista-de-lima">Source pages</a></span>
+              </figcaption>
+            </figure>
+            <!-- TENGO PENDIENTE 34 · qué muestra el gráfico del scraper, máx. 25 palabras (el texto anterior describía Trading Economics) -->
+            <p class="commentary author-text" data-limit="25" data-label="Comment on the scraper"></p>
           </div>
         </section>
 

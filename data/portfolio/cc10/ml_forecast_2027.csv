@@ -1,1466 +1,1466 @@
 code,district,department,probability_2027,budget_spent_nov_2026,canon_pc_2026
-200505,La Huaca,Piura,88.0,18.0,14.0
 020905,La Pampa,Ancash,88.0,0.0,571.0
+200505,La Huaca,Piura,88.0,18.0,14.0
 060609,San Juan de Cutervo,Cajamarca,87.0,3.0,329.0
 120708,San Pedro de Cajas,Junin,87.0,7.0,149.0
 090303,Callanmarca,Huancavelica,86.0,7.0,84.0
-120407,El Mantaro,Junin,85.0,17.0,104.0
 051105,Huambalpa,Ayacucho,85.0,3.0,50.0
+120407,El Mantaro,Junin,85.0,17.0,104.0
 151004,Ayaviri,Lima,85.0,14.0,222.0
 120117,Hualhuas,Junin,84.0,14.0,118.0
 130302,Bambamarca,La Libertad,84.0,9.0,177.0
-200108,El Tallan,Piura,83.0,11.0,31.0
-150302,Copa,Lima,83.0,11.0,252.0
-060305,Jorge Chavez,Cajamarca,83.0,10.0,398.0
-151024,Quinches,Lima,83.0,6.0,372.0
 020107,La Libertad,Ancash,83.0,5.0,890.0
+060305,Jorge Chavez,Cajamarca,83.0,10.0,398.0
+150302,Copa,Lima,83.0,11.0,252.0
 151011,Colonia,Lima,83.0,7.0,723.0
+151024,Quinches,Lima,83.0,6.0,372.0
+200108,El Tallan,Piura,83.0,11.0,31.0
 021703,Cotaparaco,Ancash,82.0,4.0,307.0
 190205,San Pedro de Pillao,Pasco,82.0,9.0,419.0
-110504,Independencia,Ica,81.0,17.0,315.0
-030610,El Porvenir,Apurimac,81.0,15.0,727.0
-120705,La Union,Junin,81.0,12.0,228.0
-090118,Ascension,Huancavelica,81.0,25.0,125.0
-050413,Putis,Ayacucho,81.0,5.0,322.0
-050805,Marcabamba,Ayacucho,81.0,6.0,1995.0
 021403,Cajamarquilla,Ancash,81.0,9.0,799.0
 030609,Rocchacc,Apurimac,81.0,14.0,845.0
-150506,Coayllo,Lima,81.0,15.0,171.0
+030610,El Porvenir,Apurimac,81.0,15.0,727.0
+050413,Putis,Ayacucho,81.0,5.0,322.0
+050805,Marcabamba,Ayacucho,81.0,6.0,1995.0
+090118,Ascension,Huancavelica,81.0,25.0,125.0
 090722,Pichos,Huancavelica,81.0,14.0,64.0
-090403,Aurahua,Huancavelica,80.0,10.0,220.0
-211307,Unicachi,Puno,80.0,22.0,182.0
+110504,Independencia,Ica,81.0,17.0,315.0
+120705,La Union,Junin,81.0,12.0,228.0
+150506,Coayllo,Lima,81.0,15.0,171.0
 040118,San Juan de Siguas,Arequipa,80.0,15.0,762.0
+090109,Laria,Huancavelica,80.0,22.0,57.0
+090403,Aurahua,Huancavelica,80.0,10.0,220.0
 120424,Pancan,Junin,80.0,8.0,182.0
 210107,Coata,Puno,80.0,22.0,116.0
-090109,Laria,Huancavelica,80.0,22.0,57.0
-120127,Quichuay,Junin,79.0,24.0,109.0
-150722,San Mateo,Lima,79.0,22.0,306.0
-020502,Abelardo Pardo Lezameta,Ancash,79.0,20.0,608.0
-190107,Paucartambo,Pasco,79.0,24.0,470.0
+211307,Unicachi,Puno,80.0,22.0,182.0
 020304,Chingas,Ancash,79.0,18.0,572.0
-120136,Viques,Junin,79.0,26.0,127.0
+020502,Abelardo Pardo Lezameta,Ancash,79.0,20.0,608.0
 022008,Yanama,Ancash,79.0,19.0,362.0
+120127,Quichuay,Junin,79.0,24.0,109.0
+120136,Viques,Junin,79.0,26.0,127.0
+150722,San Mateo,Lima,79.0,22.0,306.0
+190107,Paucartambo,Pasco,79.0,24.0,470.0
 050514,Ninabamba,Ayacucho,78.0,21.0,107.0
-110109,San Jose de los Molinos,Ica,78.0,18.0,285.0
 050903,Chalcos,Ayacucho,78.0,22.0,34.0
+110109,San Jose de los Molinos,Ica,78.0,18.0,285.0
 120417,Masma Chicche,Junin,78.0,9.0,244.0
 170302,Iberia,Madre de Dios,78.0,28.0,27.0
 021702,Catac,Ancash,77.0,21.0,459.0
-131202,Chao,La Libertad,76.0,27.0,159.0
+020515,Ticllos,Ancash,76.0,6.0,942.0
 021105,Malvas,Ancash,76.0,5.0,723.0
 130904,Curgos,La Libertad,76.0,25.0,275.0
-020515,Ticllos,Ancash,76.0,6.0,942.0
+131202,Chao,La Libertad,76.0,27.0,159.0
 040201,Camana,Arequipa,75.0,28.0,205.0
 050513,Rio Magdalena,Ayacucho,75.0,29.0,277.0
 120403,Apata,Junin,75.0,18.0,147.0
-061105,El Prado,Cajamarca,74.0,15.0,1000.0
 051011,Sarhua,Ayacucho,74.0,20.0,245.0
+061105,El Prado,Cajamarca,74.0,15.0,1000.0
 120204,Chambara,Junin,74.0,34.0,75.0
 151025,Quinocay,Lima,74.0,20.0,220.0
-120427,Ricran,Junin,73.0,24.0,127.0
-151032,Viñac,Lima,73.0,16.0,583.0
-150406,San Buenaventura,Lima,73.0,16.0,96.0
 021304,Fidel Olivas Escudero,Ancash,73.0,12.0,783.0
-090615,Santo Domingo de Capillas,Huancavelica,73.0,10.0,223.0
-060204,Sitacocha,Cajamarca,73.0,20.0,620.0
 060109,Magdalena,Cajamarca,73.0,11.0,368.0
+060204,Sitacocha,Cajamarca,73.0,20.0,620.0
+090615,Santo Domingo de Capillas,Huancavelica,73.0,10.0,223.0
+120427,Ricran,Junin,73.0,24.0,127.0
 120707,Palcamayo,Junin,73.0,15.0,203.0
-120504,Ulcumayo,Junin,72.0,12.0,275.0
-050611,Lucanas,Ayacucho,72.0,16.0,380.0
-050203,Los Morochucos,Ayacucho,72.0,20.0,103.0
+150406,San Buenaventura,Lima,73.0,16.0,96.0
+151032,Viñac,Lima,73.0,16.0,583.0
 020514,San Miguel de Corpanqui,Ancash,72.0,14.0,1318.0
-110210,Sunampe,Ica,71.0,29.0,346.0
-150703,Callahuanca,Lima,71.0,31.0,300.0
-230205,Huanuara,Tacna,71.0,11.0,1171.0
-151003,Allauca,Lima,71.0,22.0,493.0
-120211,Mito,Junin,71.0,27.0,108.0
+050203,Los Morochucos,Ayacucho,72.0,20.0,103.0
+050611,Lucanas,Ayacucho,72.0,16.0,380.0
+120504,Ulcumayo,Junin,72.0,12.0,275.0
 080402,Coya,Cusco,71.0,21.0,200.0
+110210,Sunampe,Ica,71.0,29.0,346.0
+120211,Mito,Junin,71.0,27.0,108.0
+150703,Callahuanca,Lima,71.0,31.0,300.0
+151003,Allauca,Lima,71.0,22.0,493.0
+230205,Huanuara,Tacna,71.0,11.0,1171.0
 021407,Llipa,Ancash,70.0,6.0,764.0
-060416,San Juan de Licupis,Cajamarca,69.0,17.0,407.0
-022007,Shupluy,Ancash,69.0,23.0,557.0
-210603,Huatasani,Puno,69.0,29.0,117.0
 021306,Llumpa,Ancash,69.0,24.0,823.0
+022007,Shupluy,Ancash,69.0,23.0,557.0
 030710,Santa Rosa,Apurimac,69.0,29.0,480.0
+060416,San Juan de Licupis,Cajamarca,69.0,17.0,407.0
+210603,Huatasani,Puno,69.0,29.0,117.0
+020402,Acochaca,Ancash,68.0,20.0,410.0
+030203,Chiara,Apurimac,68.0,24.0,650.0
+050407,Sivia,Ayacucho,68.0,33.0,243.0
 050704,Pacapausa,Ayacucho,68.0,23.0,114.0
 130105,La Esperanza,La Libertad,68.0,31.0,71.0
-020402,Acochaca,Ancash,68.0,20.0,410.0
-170303,Tahuamanu,Madre de Dios,68.0,33.0,45.0
-050407,Sivia,Ayacucho,68.0,33.0,243.0
-190203,Goyllarisquizga,Pasco,68.0,24.0,559.0
 151001,Yauyos,Lima,68.0,20.0,291.0
-030203,Chiara,Apurimac,68.0,24.0,650.0
 151028,Tanta,Lima,68.0,33.0,266.0
-040803,Charcana,Arequipa,67.0,35.0,592.0
+170303,Tahuamanu,Madre de Dios,68.0,33.0,45.0
+190203,Goyllarisquizga,Pasco,68.0,24.0,559.0
+021604,Quinuabamba,Ancash,67.0,25.0,879.0
+022003,Mancos,Ancash,67.0,31.0,389.0
 040504,Callalli,Arequipa,67.0,25.0,736.0
-190202,Chacayan,Pasco,67.0,19.0,374.0
+040803,Charcana,Arequipa,67.0,35.0,592.0
+060503,Cupisnique,Cajamarca,67.0,30.0,198.0
+061203,San Luis,Cajamarca,67.0,32.0,917.0
+061302,Andabamba,Cajamarca,67.0,22.0,257.0
+080406,San Salvador,Cusco,67.0,25.0,223.0
 120702,Acobamba,Junin,67.0,36.0,112.0
 150805,Hualmay,Lima,67.0,39.0,49.0
-060503,Cupisnique,Cajamarca,67.0,30.0,198.0
-022003,Mancos,Ancash,67.0,31.0,389.0
-080406,San Salvador,Cusco,67.0,25.0,223.0
-061203,San Luis,Cajamarca,67.0,32.0,917.0
-021604,Quinuabamba,Ancash,67.0,25.0,879.0
-061302,Andabamba,Cajamarca,67.0,22.0,257.0
-150514,San Luis,Lima,66.0,29.0,120.0
-090718,Tintay Puncu,Huancavelica,66.0,27.0,50.0
-050607,Huac-Huas,Ayacucho,66.0,23.0,466.0
-131102,Lucma,La Libertad,66.0,19.0,106.0
-200603,Ignacio Escudero,Piura,66.0,30.0,11.0
+190202,Chacayan,Pasco,67.0,19.0,374.0
 030101,Abancay,Apurimac,66.0,28.0,681.0
-060112,San Juan,Cajamarca,65.0,37.0,355.0
-120501,Junin,Junin,65.0,39.0,107.0
-050806,Oyolo,Ayacucho,65.0,13.0,14437.0
-090202,Andabamba,Huancavelica,65.0,39.0,71.0
-060108,Los Baños del Inca,Cajamarca,65.0,26.0,441.0
+050607,Huac-Huas,Ayacucho,66.0,23.0,466.0
+090718,Tintay Puncu,Huancavelica,66.0,27.0,50.0
+131102,Lucma,La Libertad,66.0,19.0,106.0
+150514,San Luis,Lima,66.0,29.0,120.0
+200603,Ignacio Escudero,Piura,66.0,30.0,11.0
 021507,Llapo,Ancash,65.0,11.0,243.0
+050806,Oyolo,Ayacucho,65.0,13.0,14437.0
+060108,Los Baños del Inca,Cajamarca,65.0,26.0,441.0
+060112,San Juan,Cajamarca,65.0,37.0,355.0
 060418,Tocmoche,Cajamarca,65.0,19.0,365.0
+090202,Andabamba,Huancavelica,65.0,39.0,71.0
 120302,Perene,Junin,65.0,36.0,254.0
 120411,Janjaillo,Junin,65.0,31.0,277.0
-130803,Chillia,La Libertad,64.0,25.0,1497.0
-120107,Chilca,Junin,64.0,37.0,98.0
+120501,Junin,Junin,65.0,39.0,107.0
+021901,Sihuas,Ancash,64.0,25.0,481.0
 030602,Anco_Huallo,Apurimac,64.0,32.0,859.0
 040408,Machaguay,Arequipa,64.0,28.0,413.0
-021901,Sihuas,Ancash,64.0,25.0,481.0
+120107,Chilca,Junin,64.0,37.0,98.0
 120704,Huasahuasi,Junin,64.0,31.0,182.0
-120903,Chongos Bajo,Junin,63.0,30.0,92.0
-150812,Vegueta,Lima,63.0,36.0,134.0
+130803,Chillia,La Libertad,64.0,25.0,1497.0
 021001,Huari,Ancash,63.0,21.0,4702.0
-151016,Huantan,Lima,63.0,31.0,885.0
-090612,San Isidro,Huancavelica,63.0,34.0,363.0
-130107,Moche,La Libertad,63.0,37.0,71.0
-051101,Vilcas Huaman,Ayacucho,63.0,32.0,104.0
-120301,Chanchamayo,Junin,63.0,29.0,171.0
 030703,Gamarra,Apurimac,63.0,29.0,813.0
-190101,Chaupimarca,Pasco,63.0,30.0,429.0
+051101,Vilcas Huaman,Ayacucho,63.0,32.0,104.0
+090612,San Isidro,Huancavelica,63.0,34.0,363.0
 110402,Llipata,Ica,63.0,23.0,443.0
+120301,Chanchamayo,Junin,63.0,29.0,171.0
 120431,Sincos,Junin,63.0,25.0,162.0
+120903,Chongos Bajo,Junin,63.0,30.0,92.0
+130107,Moche,La Libertad,63.0,37.0,71.0
+150812,Vegueta,Lima,63.0,36.0,134.0
+151016,Huantan,Lima,63.0,31.0,885.0
+190101,Chaupimarca,Pasco,63.0,30.0,429.0
 021601,Pomabamba,Ancash,62.0,28.0,571.0
 060611,Santa Cruz,Cajamarca,62.0,26.0,456.0
 060701,Bambamarca,Cajamarca,62.0,33.0,852.0
-150811,Sayan,Lima,62.0,33.0,138.0
-120404,Ataura,Junin,62.0,32.0,172.0
 090613,Santiago de Chocorvos,Huancavelica,62.0,22.0,181.0
-060606,Pimpingos,Cajamarca,61.0,31.0,444.0
+120404,Ataura,Junin,62.0,32.0,172.0
+150811,Sayan,Lima,62.0,33.0,138.0
+020106,Jangas,Ancash,61.0,27.0,445.0
+030106,Lambrama,Apurimac,61.0,31.0,969.0
 040301,Caraveli,Arequipa,61.0,36.0,752.0
-050810,Sara Sara,Ayacucho,61.0,30.0,1671.0
 050406,Santillana,Ayacucho,61.0,33.0,86.0
 050803,Corculla,Ayacucho,61.0,25.0,3913.0
-210104,Atuncolla,Puno,61.0,28.0,164.0
-020106,Jangas,Ancash,61.0,27.0,445.0
-200208,Sapillica,Piura,61.0,39.0,26.0
+050810,Sara Sara,Ayacucho,61.0,30.0,1671.0
+060606,Pimpingos,Cajamarca,61.0,31.0,444.0
 110202,Alto Laran,Ica,61.0,37.0,439.0
 200111,Las Lomas,Piura,61.0,26.0,12.0
-030106,Lambrama,Apurimac,61.0,31.0,969.0
-131104,Sayapullo,La Libertad,60.0,32.0,177.0
-090101,Huancavelica,Huancavelica,60.0,37.0,96.0
+200208,Sapillica,Piura,61.0,39.0,26.0
+210104,Atuncolla,Puno,61.0,28.0,164.0
 050605,Chaviña,Ayacucho,60.0,28.0,413.0
+090101,Huancavelica,Huancavelica,60.0,37.0,96.0
 090601,Huaytara,Huancavelica,60.0,30.0,133.0
-090609,Quito-Arma,Huancavelica,59.0,30.0,198.0
+131104,Sayapullo,La Libertad,60.0,32.0,177.0
+021210,Yuracmarca,Ancash,59.0,30.0,633.0
 021305,Llama,Ancash,59.0,32.0,1115.0
 022004,Matacoto,Ancash,59.0,33.0,556.0
+050802,Colta,Ayacucho,59.0,17.0,2559.0
+090609,Quito-Arma,Huancavelica,59.0,30.0,198.0
 120410,Huertas,Junin,59.0,40.0,164.0
 120414,Llocllapampa,Junin,59.0,35.0,137.0
-021210,Yuracmarca,Ancash,59.0,30.0,633.0
-050802,Colta,Ayacucho,59.0,17.0,2559.0
-190106,Pallanchacra,Pasco,59.0,14.0,561.0
 150305,Manas,Lima,59.0,29.0,193.0
-130813,Urpay,La Libertad,58.0,33.0,1129.0
-110505,Paracas,Ica,58.0,32.0,698.0
-090404,Capillas,Huancavelica,58.0,31.0,1018.0
-090409,Mollepampa,Huancavelica,58.0,33.0,350.0
+190106,Pallanchacra,Pasco,59.0,14.0,561.0
 021302,Casca,Ancash,58.0,25.0,1400.0
 030105,Huanipaca,Apurimac,58.0,29.0,883.0
-101003,Jivia,Huanuco,58.0,35.0,30.0
-200702,El Alto,Piura,58.0,38.0,10.0
-040310,Jaqui,Arequipa,58.0,34.0,643.0
 030204,Huancarama,Apurimac,58.0,33.0,938.0
 030219,Kaquiabamba,Apurimac,58.0,36.0,408.0
-030713,Virundo,Apurimac,57.0,38.0,768.0
-021804,Macate,Ancash,57.0,29.0,427.0
-061002,Chancay,Cajamarca,57.0,46.0,159.0
-210110,Paucarcolla,Puno,57.0,24.0,140.0
-180206,Lloque,Moquegua,57.0,31.0,1063.0
-030107,Pichirhua,Apurimac,57.0,34.0,865.0
-120105,Chacapampa,Junin,57.0,31.0,55.0
+040310,Jaqui,Arequipa,58.0,34.0,643.0
+090404,Capillas,Huancavelica,58.0,31.0,1018.0
+090409,Mollepampa,Huancavelica,58.0,33.0,350.0
+101003,Jivia,Huanuco,58.0,35.0,30.0
+110505,Paracas,Ica,58.0,32.0,698.0
+130813,Urpay,La Libertad,58.0,33.0,1129.0
+200702,El Alto,Piura,58.0,38.0,10.0
 020603,Amashca,Ancash,57.0,19.0,674.0
-170201,Manu,Madre de Dios,56.0,36.0,161.0
-060403,Chadin,Cajamarca,56.0,30.0,333.0
-120418,Molinos,Junin,56.0,42.0,121.0
-061201,San Pablo,Cajamarca,56.0,25.0,1392.0
-120401,Jauja,Junin,56.0,38.0,91.0
-120210,Matahuasi,Junin,56.0,41.0,93.0
-040514,San Antonio de Chuca,Arequipa,56.0,32.0,1025.0
+021804,Macate,Ancash,57.0,29.0,427.0
+030107,Pichirhua,Apurimac,57.0,34.0,865.0
+030713,Virundo,Apurimac,57.0,38.0,768.0
+061002,Chancay,Cajamarca,57.0,46.0,159.0
+120105,Chacapampa,Junin,57.0,31.0,55.0
+180206,Lloque,Moquegua,57.0,31.0,1063.0
+210110,Paucarcolla,Puno,57.0,24.0,140.0
+021701,Recuay,Ancash,56.0,30.0,486.0
 040405,Chilcaymarca,Arequipa,56.0,31.0,2418.0
-210210,Saman,Puno,56.0,37.0,157.0
-190206,Santa Ana de Tusi,Pasco,56.0,24.0,888.0
+040514,San Antonio de Chuca,Arequipa,56.0,32.0,1025.0
+060403,Chadin,Cajamarca,56.0,30.0,333.0
+061201,San Pablo,Cajamarca,56.0,25.0,1392.0
+081201,Urcos,Cusco,56.0,34.0,179.0
 120120,Huasicancha,Junin,56.0,30.0,142.0
 120124,Pariahuanca,Junin,56.0,34.0,212.0
-021701,Recuay,Ancash,56.0,30.0,486.0
-081201,Urcos,Cusco,56.0,34.0,179.0
+120210,Matahuasi,Junin,56.0,41.0,93.0
+120401,Jauja,Junin,56.0,38.0,91.0
+120418,Molinos,Junin,56.0,42.0,121.0
+170201,Manu,Madre de Dios,56.0,36.0,161.0
+190206,Santa Ana de Tusi,Pasco,56.0,24.0,888.0
+210210,Saman,Puno,56.0,37.0,157.0
 211104,Caracoto,Puno,56.0,34.0,174.0
+020103,Colcabamba,Ancash,55.0,31.0,277.0
+021508,Pallasca,Ancash,55.0,36.0,478.0
+030417,Yanaca,Apurimac,55.0,31.0,1192.0
+040306,Cahuacho,Arequipa,55.0,34.0,717.0
+050606,Chipao,Ayacucho,55.0,46.0,295.0
+061309,Sexi,Cajamarca,55.0,35.0,208.0
+090113,Nuevo Occoro,Huancavelica,55.0,35.0,138.0
+090607,Pilpichaca,Huancavelica,55.0,34.0,216.0
 120215,Santa Rosa de Ocopa,Junin,55.0,35.0,75.0
+120706,Palca,Junin,55.0,35.0,188.0
 190109,Simon Bolivar,Pasco,55.0,33.0,778.0
 230101,Tacna,Tacna,55.0,38.0,412.0
-050606,Chipao,Ayacucho,55.0,46.0,295.0
-030417,Yanaca,Apurimac,55.0,31.0,1192.0
-090607,Pilpichaca,Huancavelica,55.0,34.0,216.0
-061309,Sexi,Cajamarca,55.0,35.0,208.0
-040306,Cahuacho,Arequipa,55.0,34.0,717.0
-021508,Pallasca,Ancash,55.0,36.0,478.0
-020103,Colcabamba,Ancash,55.0,31.0,277.0
-090113,Nuevo Occoro,Huancavelica,55.0,35.0,138.0
-120706,Palca,Junin,55.0,35.0,188.0
-150513,San Antonio,Lima,54.0,39.0,155.0
-020902,Aco,Ancash,54.0,35.0,435.0
-130810,Pias,La Libertad,54.0,25.0,826.0
-200202,Frias,Piura,54.0,42.0,15.0
-190113,Yanacancha,Pasco,54.0,37.0,404.0
-150727,Santa Cruz de Cocachacra,Lima,54.0,41.0,232.0
-090603,Cordova,Huancavelica,54.0,36.0,187.0
-021209,Santo Toribio,Ancash,54.0,28.0,468.0
-150401,Canta,Lima,54.0,43.0,113.0
-090206,Paucara,Huancavelica,54.0,32.0,55.0
 020609,Shilla,Ancash,54.0,25.0,386.0
-190207,Tapuc,Pasco,54.0,32.0,242.0
-200606,Miguel Checa,Piura,54.0,50.0,22.0
+020902,Aco,Ancash,54.0,35.0,435.0
+021209,Santo Toribio,Ancash,54.0,28.0,468.0
+090206,Paucara,Huancavelica,54.0,32.0,55.0
+090603,Cordova,Huancavelica,54.0,36.0,187.0
 120605,Pampa Hermosa,Junin,54.0,30.0,271.0
+130810,Pias,La Libertad,54.0,25.0,826.0
+150401,Canta,Lima,54.0,43.0,113.0
+150513,San Antonio,Lima,54.0,39.0,155.0
+150727,Santa Cruz de Cocachacra,Lima,54.0,41.0,232.0
 151019,Lincha,Lima,54.0,32.0,615.0
-030218,Turpo,Apurimac,53.0,36.0,789.0
-120303,Pichanaqui,Junin,53.0,47.0,251.0
-130102,El Porvenir,La Libertad,53.0,43.0,42.0
-090505,La Merced,Huancavelica,53.0,34.0,262.0
-030202,Andarapa,Apurimac,53.0,31.0,705.0
+190113,Yanacancha,Pasco,54.0,37.0,404.0
+190207,Tapuc,Pasco,54.0,32.0,242.0
+200202,Frias,Piura,54.0,42.0,15.0
+200606,Miguel Checa,Piura,54.0,50.0,22.0
 021504,Huacaschuque,Ancash,53.0,34.0,562.0
+030202,Andarapa,Apurimac,53.0,31.0,705.0
+030218,Turpo,Apurimac,53.0,36.0,789.0
+090505,La Merced,Huancavelica,53.0,34.0,262.0
+120303,Pichanaqui,Junin,53.0,47.0,251.0
 120904,Huachac,Junin,53.0,34.0,93.0
-061305,La Esperanza,Cajamarca,52.0,40.0,261.0
+130102,El Porvenir,La Libertad,53.0,43.0,42.0
 050506,Luis Carranza,Ayacucho,52.0,36.0,124.0
-090301,Lircay,Huancavelica,52.0,41.0,144.0
+060307,Miguel Iglesias,Cajamarca,52.0,39.0,630.0
+060812,Santa Rosa,Cajamarca,52.0,39.0,415.0
 061005,Ichocan,Cajamarca,52.0,36.0,142.0
+061204,Tumbaden,Cajamarca,52.0,31.0,2987.0
+061305,La Esperanza,Cajamarca,52.0,40.0,261.0
+090301,Lircay,Huancavelica,52.0,41.0,144.0
 090713,Quishuar,Huancavelica,52.0,43.0,61.0
 150806,Huaura,Lima,52.0,48.0,77.0
-061204,Tumbaden,Cajamarca,52.0,31.0,2987.0
-060307,Miguel Iglesias,Cajamarca,52.0,39.0,630.0
 200701,Pariñas,Piura,52.0,46.0,12.0
-060812,Santa Rosa,Cajamarca,52.0,39.0,415.0
-130704,Pacasmayo,La Libertad,51.0,43.0,53.0
-050505,Chungui,Ayacucho,51.0,46.0,150.0
 020508,Huallanca,Ancash,51.0,33.0,1120.0
-030104,Curahuasi,Apurimac,51.0,37.0,862.0
-120810,Yauli,Junin,51.0,28.0,4284.0
 020901,Corongo,Ancash,51.0,41.0,468.0
-120421,Muquiyauyo,Junin,51.0,32.0,81.0
-040311,Lomas,Arequipa,51.0,26.0,1386.0
 021009,Masin,Ancash,51.0,33.0,4663.0
-051003,Apongo,Ayacucho,51.0,37.0,160.0
-130602,Agallpampa,La Libertad,51.0,35.0,137.0
-211203,Limbani,Puno,51.0,29.0,437.0
+030104,Curahuasi,Apurimac,51.0,37.0,862.0
 040304,Atiquipa,Arequipa,51.0,27.0,4729.0
+040311,Lomas,Arequipa,51.0,26.0,1386.0
+050505,Chungui,Ayacucho,51.0,46.0,150.0
+051003,Apongo,Ayacucho,51.0,37.0,160.0
 120132,Saño,Junin,51.0,46.0,135.0
+120421,Muquiyauyo,Junin,51.0,32.0,81.0
+120810,Yauli,Junin,51.0,28.0,4284.0
+130602,Agallpampa,La Libertad,51.0,35.0,137.0
+130704,Pacasmayo,La Libertad,51.0,43.0,53.0
+211203,Limbani,Puno,51.0,29.0,437.0
 021807,Samanco,Ancash,50.0,41.0,783.0
-120607,Rio Negro,Junin,50.0,40.0,466.0
-050515,Patibamba,Ayacucho,50.0,47.0,105.0
-110502,Huancano,Ica,50.0,33.0,267.0
-150502,Asia,Lima,50.0,42.0,156.0
-210305,Corani,Puno,50.0,36.0,854.0
-050603,Cabana,Ayacucho,50.0,47.0,146.0
-090405,Chupamarca,Huancavelica,50.0,37.0,147.0
-200607,Querecotillo,Piura,50.0,58.0,12.0
-120901,Chupaca,Junin,50.0,40.0,79.0
 030605,Ocobamba,Apurimac,50.0,34.0,636.0
-190201,Yanahuanca,Pasco,50.0,32.0,546.0
+050515,Patibamba,Ayacucho,50.0,47.0,105.0
+050603,Cabana,Ayacucho,50.0,47.0,146.0
 060505,San Benito,Cajamarca,50.0,29.0,284.0
-120905,Huamancaca Chico,Junin,49.0,43.0,203.0
-060801,Jaen,Cajamarca,49.0,43.0,214.0
+090405,Chupamarca,Huancavelica,50.0,37.0,147.0
+110502,Huancano,Ica,50.0,33.0,267.0
+120607,Rio Negro,Junin,50.0,40.0,466.0
+120901,Chupaca,Junin,50.0,40.0,79.0
+150502,Asia,Lima,50.0,42.0,156.0
+190201,Yanahuanca,Pasco,50.0,32.0,546.0
+200607,Querecotillo,Piura,50.0,58.0,12.0
+210305,Corani,Puno,50.0,36.0,854.0
 020606,Marcara,Ancash,49.0,40.0,599.0
-021007,Huachis,Ancash,49.0,29.0,6728.0
-210901,Moho,Puno,49.0,41.0,145.0
 020804,Yautan,Ancash,49.0,37.0,627.0
-150604,Aucallama,Lima,49.0,40.0,242.0
-120434,Yauyos,Junin,49.0,40.0,109.0
-120430,Sausa,Junin,49.0,42.0,137.0
+021007,Huachis,Ancash,49.0,29.0,6728.0
 030213,San Jeronimo,Apurimac,49.0,44.0,794.0
-151030,Tomas,Lima,49.0,32.0,562.0
+060801,Jaen,Cajamarca,49.0,43.0,214.0
+120430,Sausa,Junin,49.0,42.0,137.0
+120434,Yauyos,Junin,49.0,40.0,109.0
 120808,Santa Rosa de Sacco,Junin,49.0,33.0,3093.0
-120805,Morococha,Junin,48.0,26.0,12814.0
-170204,Huepetuhe,Madre de Dios,48.0,41.0,356.0
-120113,Cullhuas,Junin,48.0,40.0,132.0
-050809,San Jose de Ushua,Ayacucho,48.0,29.0,5832.0
+120905,Huamancaca Chico,Junin,49.0,43.0,203.0
+150604,Aucallama,Lima,49.0,40.0,242.0
+151030,Tomas,Lima,49.0,32.0,562.0
+210901,Moho,Puno,49.0,41.0,145.0
+020110,Pariacoto,Ancash,48.0,39.0,469.0
 021704,Huayllapampa,Ancash,48.0,39.0,648.0
+050809,San Jose de Ushua,Ayacucho,48.0,29.0,5832.0
+081002,Accha,Cusco,48.0,45.0,161.0
+081211,Oropesa,Cusco,48.0,42.0,162.0
+101007,San Miguel de Cauri,Huanuco,48.0,37.0,139.0
+120113,Cullhuas,Junin,48.0,40.0,132.0
+120701,Tarma,Junin,48.0,45.0,119.0
+120805,Morococha,Junin,48.0,26.0,12814.0
 130202,Chicama,La Libertad,48.0,42.0,68.0
 131101,Cascas,La Libertad,48.0,45.0,97.0
-170102,Inambari,Madre de Dios,48.0,41.0,66.0
-101007,San Miguel de Cauri,Huanuco,48.0,37.0,139.0
 150205,Supe Puerto,Lima,48.0,40.0,107.0
-120701,Tarma,Junin,48.0,45.0,119.0
 150711,Langa,Lima,48.0,45.0,380.0
-020110,Pariacoto,Ancash,48.0,39.0,469.0
-081211,Oropesa,Cusco,48.0,42.0,162.0
-081002,Accha,Cusco,48.0,45.0,161.0
-040104,Cerro Colorado,Arequipa,47.0,40.0,539.0
+170102,Inambari,Madre de Dios,48.0,41.0,66.0
+170204,Huepetuhe,Madre de Dios,48.0,41.0,356.0
 030302,El Oro,Apurimac,47.0,33.0,1905.0
 030407,Huayllo,Apurimac,47.0,40.0,723.0
+040104,Cerro Colorado,Arequipa,47.0,40.0,539.0
 040506,Coporaque,Arequipa,47.0,42.0,669.0
-200506,Tamarindo,Piura,47.0,39.0,19.0
-211005,Sina,Puno,47.0,38.0,722.0
 080102,Ccorca,Cusco,47.0,42.0,214.0
-130907,Sarin,La Libertad,47.0,39.0,313.0
 130504,Huaso,La Libertad,47.0,42.0,229.0
+130907,Sarin,La Libertad,47.0,39.0,313.0
+200506,Tamarindo,Piura,47.0,39.0,19.0
 210114,Tiquillaca,Puno,47.0,36.0,148.0
-090503,Chinchihuasi,Huancavelica,46.0,38.0,261.0
-050302,Carapo,Ayacucho,46.0,51.0,67.0
-230103,Calana,Tacna,46.0,41.0,926.0
-040810,Tomepampa,Arequipa,46.0,45.0,588.0
-110205,El Carmen,Ica,46.0,48.0,258.0
-030712,Vilcabamba,Apurimac,46.0,43.0,607.0
-210211,San Anton,Puno,46.0,39.0,363.0
-060309,Sorochuco,Cajamarca,46.0,38.0,1053.0
-130306,Ucuncha,La Libertad,46.0,28.0,142.0
-120608,Rio Tambo,Junin,46.0,37.0,419.0
-060614,Socota,Cajamarca,46.0,38.0,330.0
-060610,San Luis de Lucma,Cajamarca,46.0,39.0,322.0
-021207,Pueblo Libre,Ancash,46.0,38.0,794.0
-060103,Chetilla,Cajamarca,46.0,32.0,1811.0
+211005,Sina,Puno,47.0,38.0,722.0
 020504,Aquia,Ancash,46.0,39.0,715.0
-130112,,,46.0,48.0,92.0
-210504,Santa Rosa,Puno,46.0,43.0,143.0
+021207,Pueblo Libre,Ancash,46.0,38.0,794.0
+030712,Vilcabamba,Apurimac,46.0,43.0,607.0
+040810,Tomepampa,Arequipa,46.0,45.0,588.0
+050302,Carapo,Ayacucho,46.0,51.0,67.0
+060103,Chetilla,Cajamarca,46.0,32.0,1811.0
+060309,Sorochuco,Cajamarca,46.0,38.0,1053.0
+060610,San Luis de Lucma,Cajamarca,46.0,39.0,322.0
+060614,Socota,Cajamarca,46.0,38.0,330.0
 090410,San Juan,Huancavelica,46.0,44.0,248.0
-110110,San Juan Bautista,Ica,45.0,40.0,239.0
-211001,Putina,Puno,45.0,43.0,298.0
-130401,Chepen,La Libertad,45.0,54.0,70.0
-081009,Yaurisque,Cusco,45.0,34.0,144.0
+090503,Chinchihuasi,Huancavelica,46.0,38.0,261.0
+110205,El Carmen,Ica,46.0,48.0,258.0
+120608,Rio Tambo,Junin,46.0,37.0,419.0
+130112,,,46.0,48.0,92.0
+130306,Ucuncha,La Libertad,46.0,28.0,142.0
+210211,San Anton,Puno,46.0,39.0,363.0
+210504,Santa Rosa,Puno,46.0,43.0,143.0
+230103,Calana,Tacna,46.0,41.0,926.0
 020507,Colquioc,Ancash,45.0,39.0,554.0
-090606,Ocoyo,Huancavelica,45.0,34.0,1393.0
-200303,El Carmen de la Frontera,Piura,45.0,43.0,17.0
-050612,Ocaña,Ayacucho,45.0,38.0,552.0
+030303,Huaquirca,Apurimac,45.0,35.0,2009.0
 030503,Coyllurqui,Apurimac,45.0,28.0,10110.0
 040307,Chala,Arequipa,45.0,37.0,1180.0
 040501,Chivay,Arequipa,45.0,43.0,331.0
 050115,Jesus Nazareno,Ayacucho,45.0,44.0,71.0
-030303,Huaquirca,Apurimac,45.0,35.0,2009.0
-120703,Huaricolca,Junin,44.0,36.0,149.0
-151007,Carania,Lima,44.0,38.0,558.0
-120602,Coviriali,Junin,44.0,38.0,444.0
-200706,Mancora,Piura,44.0,58.0,11.0
-130303,Condormarca,La Libertad,44.0,39.0,162.0
-040806,Puyca,Arequipa,44.0,42.0,827.0
-040403,Ayo,Arequipa,44.0,37.0,488.0
-061113,Union Agua Blanca,Cajamarca,44.0,41.0,914.0
-050403,Huamanguilla,Ayacucho,44.0,45.0,68.0
+050612,Ocaña,Ayacucho,45.0,38.0,552.0
+081009,Yaurisque,Cusco,45.0,34.0,144.0
+090606,Ocoyo,Huancavelica,45.0,34.0,1393.0
+110110,San Juan Bautista,Ica,45.0,40.0,239.0
+130401,Chepen,La Libertad,45.0,54.0,70.0
+200303,El Carmen de la Frontera,Piura,45.0,43.0,17.0
+211001,Putina,Puno,45.0,43.0,298.0
 040116,Sabandia,Arequipa,44.0,49.0,537.0
+040403,Ayo,Arequipa,44.0,37.0,488.0
+040806,Puyca,Arequipa,44.0,42.0,827.0
+050403,Huamanguilla,Ayacucho,44.0,45.0,68.0
+061113,Union Agua Blanca,Cajamarca,44.0,41.0,914.0
+120602,Coviriali,Junin,44.0,38.0,444.0
+120703,Huaricolca,Junin,44.0,36.0,149.0
 130203,Chocope,La Libertad,44.0,61.0,59.0
+130303,Condormarca,La Libertad,44.0,39.0,162.0
+151007,Carania,Lima,44.0,38.0,558.0
+200706,Mancora,Piura,44.0,58.0,11.0
+020509,Huasta,Ancash,43.0,41.0,558.0
 030405,Colcabamba,Apurimac,43.0,48.0,275.0
+040701,Mollendo,Arequipa,43.0,42.0,321.0
+040704,Islay,Arequipa,43.0,38.0,741.0
+050707,San Francisco de Ravacayco,Ayacucho,43.0,47.0,140.0
+060107,Llacanora,Cajamarca,43.0,44.0,440.0
+081305,Maras,Cusco,43.0,45.0,287.0
+120129,San Agustin,Junin,43.0,44.0,121.0
+120134,Sicaya,Junin,43.0,56.0,183.0
 120202,Aco,Junin,43.0,49.0,123.0
 120208,Manzanares,Junin,43.0,38.0,69.0
-180303,Pacocha,Moquegua,43.0,41.0,276.0
-040701,Mollendo,Arequipa,43.0,42.0,321.0
-020509,Huasta,Ancash,43.0,41.0,558.0
-150704,Carampoma,Lima,43.0,36.0,209.0
-040704,Islay,Arequipa,43.0,38.0,741.0
-081305,Maras,Cusco,43.0,45.0,287.0
-060107,Llacanora,Cajamarca,43.0,44.0,440.0
-120134,Sicaya,Junin,43.0,56.0,183.0
-200704,Lobitos,Piura,43.0,39.0,14.0
-050707,San Francisco de Ravacayco,Ayacucho,43.0,47.0,140.0
 120606,Pangoa,Junin,43.0,47.0,449.0
-210405,Pisacoma,Puno,43.0,47.0,200.0
-120129,San Agustin,Junin,43.0,44.0,121.0
 150508,Lunahuana,Lima,43.0,47.0,100.0
-090308,Huayllay Grande,Huancavelica,42.0,47.0,102.0
-211206,Quiaca,Puno,42.0,37.0,1404.0
-021101,Huarmey,Ancash,42.0,46.0,731.0
-060310,Sucre,Cajamarca,42.0,38.0,1309.0
-120305,San Ramon,Junin,42.0,44.0,165.0
-090616,Tambo,Huancavelica,42.0,46.0,271.0
-210806,Nuñoa,Puno,42.0,45.0,511.0
+150704,Carampoma,Lima,43.0,36.0,209.0
+180303,Pacocha,Moquegua,43.0,41.0,276.0
+200704,Lobitos,Piura,43.0,39.0,14.0
+210405,Pisacoma,Puno,43.0,47.0,200.0
 020204,La Merced,Ancash,42.0,28.0,1092.0
-120101,Huancayo,Junin,42.0,45.0,66.0
-200110,La Union,Piura,42.0,63.0,24.0
-110204,Chincha Baja,Ica,42.0,46.0,258.0
+021101,Huarmey,Ancash,42.0,46.0,731.0
 021511,Tauca,Ancash,42.0,51.0,291.0
 050905,Huacaña,Ayacucho,42.0,47.0,81.0
-151014,Huancaya,Lima,42.0,47.0,587.0
+060310,Sucre,Cajamarca,42.0,38.0,1309.0
+090308,Huayllay Grande,Huancavelica,42.0,47.0,102.0
+090616,Tambo,Huancavelica,42.0,46.0,271.0
+110204,Chincha Baja,Ica,42.0,46.0,258.0
+120101,Huancayo,Junin,42.0,45.0,66.0
+120305,San Ramon,Junin,42.0,44.0,165.0
 150810,Santa Maria,Lima,42.0,49.0,89.0
-210704,Nicasio,Puno,41.0,45.0,174.0
-130811,Santiago de Challas,La Libertad,41.0,35.0,903.0
-200504,Colan,Piura,41.0,51.0,20.0
-120125,Pilcomayo,Junin,41.0,51.0,119.0
-050404,Iguain,Ayacucho,41.0,44.0,94.0
-050104,Carmen Alto,Ayacucho,41.0,58.0,87.0
-120604,Mazamari,Junin,41.0,47.0,407.0
-150204,Supe,Lima,41.0,46.0,144.0
-150721,San Lorenzo de Quinti,Lima,41.0,44.0,348.0
-130104,Huanchaco,La Libertad,41.0,53.0,77.0
-021502,Bolognesi,Ancash,41.0,47.0,380.0
-080303,Cachimayo,Cusco,41.0,50.0,113.0
-150601,Huaral,Lima,41.0,46.0,156.0
+151014,Huancaya,Lima,42.0,47.0,587.0
+200110,La Union,Piura,42.0,63.0,24.0
+210806,Nuñoa,Puno,42.0,45.0,511.0
+211206,Quiaca,Puno,42.0,37.0,1404.0
 021204,Huaylas,Ancash,41.0,40.0,377.0
+021502,Bolognesi,Ancash,41.0,47.0,380.0
+050104,Carmen Alto,Ayacucho,41.0,58.0,87.0
+050404,Iguain,Ayacucho,41.0,44.0,94.0
+080303,Cachimayo,Cusco,41.0,50.0,113.0
+120125,Pilcomayo,Junin,41.0,51.0,119.0
+120604,Mazamari,Junin,41.0,47.0,407.0
+130104,Huanchaco,La Libertad,41.0,53.0,77.0
+130811,Santiago de Challas,La Libertad,41.0,35.0,903.0
+150204,Supe,Lima,41.0,46.0,144.0
+150601,Huaral,Lima,41.0,46.0,156.0
+150721,San Lorenzo de Quinti,Lima,41.0,44.0,348.0
+200504,Colan,Piura,41.0,51.0,20.0
+210704,Nicasio,Puno,41.0,45.0,174.0
 020109,Pampas Grande,Ancash,40.0,38.0,575.0
 021409,San Pedro,Ancash,40.0,40.0,1504.0
-040811,Toro,Arequipa,40.0,36.0,663.0
+021509,Pampas,Ancash,40.0,45.0,374.0
+022001,Yungay,Ancash,40.0,43.0,415.0
 040503,Cabanaconde,Arequipa,40.0,36.0,764.0
+040811,Toro,Arequipa,40.0,36.0,663.0
+080905,Ocobamba,Cusco,40.0,47.0,183.0
+090602,Ayavi,Huancavelica,40.0,37.0,480.0
+120609,Vizcatan del Ene,Junin,40.0,40.0,689.0
+120801,La Oroya,Junin,40.0,42.0,2499.0
+150203,Pativilca,Lima,40.0,63.0,114.0
 150809,Santa Leonor,Lima,40.0,41.0,154.0
 190111,Tinyahuarco,Pasco,40.0,45.0,1141.0
-120609,Vizcatan del Ene,Junin,40.0,40.0,689.0
-022001,Yungay,Ancash,40.0,43.0,415.0
-090602,Ayavi,Huancavelica,40.0,37.0,480.0
-080905,Ocobamba,Cusco,40.0,47.0,183.0
-120801,La Oroya,Junin,40.0,42.0,2499.0
-200304,Huarmaca,Piura,40.0,50.0,16.0
 200114,Tambo Grande,Piura,40.0,65.0,18.0
-150203,Pativilca,Lima,40.0,63.0,114.0
+200304,Huarmaca,Piura,40.0,50.0,16.0
 210208,Muñani,Puno,40.0,41.0,452.0
-021509,Pampas,Ancash,40.0,45.0,374.0
+020608,San Miguel de Aco,Ancash,39.0,43.0,488.0
+021208,Santa Cruz,Ancash,39.0,46.0,627.0
+021505,Huandoval,Ancash,39.0,48.0,540.0
+030109,Tamburco,Apurimac,39.0,48.0,848.0
+050105,Chiara,Ayacucho,39.0,52.0,156.0
+051005,Canaria,Ayacucho,39.0,44.0,650.0
+051107,Saurama,Ayacucho,39.0,46.0,77.0
+060302,Chumuch,Cajamarca,39.0,47.0,756.0
+060303,Cortegana,Cajamarca,39.0,39.0,1076.0
 090408,Huamatambo,Huancavelica,39.0,42.0,205.0
 130208,Casa Grande,La Libertad,39.0,63.0,57.0
 130613,Sinsicap,La Libertad,39.0,45.0,217.0
-230206,Quilahuani,Tacna,39.0,43.0,1829.0
-051005,Canaria,Ayacucho,39.0,44.0,650.0
-051107,Saurama,Ayacucho,39.0,46.0,77.0
-020608,San Miguel de Aco,Ancash,39.0,43.0,488.0
 130806,Huayo,La Libertad,39.0,38.0,1136.0
-021505,Huandoval,Ancash,39.0,48.0,540.0
-021208,Santa Cruz,Ancash,39.0,46.0,627.0
-060303,Cortegana,Cajamarca,39.0,39.0,1076.0
-150904,Cochamarca,Lima,39.0,41.0,896.0
-060302,Chumuch,Cajamarca,39.0,47.0,756.0
-050105,Chiara,Ayacucho,39.0,52.0,156.0
-030109,Tamburco,Apurimac,39.0,48.0,848.0
 150702,Antioquia,Lima,39.0,38.0,256.0
 150807,Leoncio Prado,Lima,39.0,48.0,149.0
-040519,Yanque,Arequipa,38.0,40.0,903.0
-090719,Quichuas,Huancavelica,38.0,48.0,100.0
-080302,Ancahuasi,Cusco,38.0,48.0,227.0
-150516,Zuñiga,Lima,38.0,42.0,179.0
-050101,Ayacucho,Ayacucho,38.0,55.0,68.0
-151009,Chocos,Lima,38.0,44.0,632.0
-120416,Masma,Junin,38.0,48.0,145.0
+150904,Cochamarca,Lima,39.0,41.0,896.0
+230206,Quilahuani,Tacna,39.0,43.0,1829.0
 040309,Huanuhuanu,Arequipa,38.0,39.0,2048.0
-120106,Chicche,Junin,38.0,55.0,78.0
+040519,Yanque,Arequipa,38.0,40.0,903.0
+050101,Ayacucho,Ayacucho,38.0,55.0,68.0
+080302,Ancahuasi,Cusco,38.0,48.0,227.0
 090116,Vilca,Huancavelica,38.0,40.0,94.0
-090110,Manta,Huancavelica,37.0,47.0,117.0
-060904,La Coipa,Cajamarca,37.0,48.0,253.0
-150512,Quilmana,Lima,37.0,55.0,121.0
-210310,Usicayos,Puno,37.0,45.0,764.0
-210608,Vilque Chico,Puno,37.0,48.0,158.0
-130502,Calamarca,La Libertad,37.0,49.0,121.0
-090108,Izcuchaca,Huancavelica,37.0,45.0,135.0
-211208,Yanahuaya,Puno,37.0,41.0,243.0
-210708,Pucara,Puno,37.0,45.0,195.0
-150903,Caujul,Lima,37.0,42.0,515.0
-120603,Llaylla,Junin,37.0,44.0,543.0
-131002,Angasmarca,La Libertad,37.0,39.0,234.0
-040107,Jacobo Hunter,Arequipa,37.0,52.0,427.0
-060404,Chiguirip,Cajamarca,37.0,56.0,254.0
-060308,Oxamarca,Cajamarca,37.0,46.0,856.0
-021806,Nepeña,Ancash,37.0,46.0,424.0
+090719,Quichuas,Huancavelica,38.0,48.0,100.0
+120106,Chicche,Junin,38.0,55.0,78.0
+120416,Masma,Junin,38.0,48.0,145.0
+150516,Zuñiga,Lima,38.0,42.0,179.0
+151009,Chocos,Lima,38.0,44.0,632.0
+020112,Tarica,Ancash,37.0,48.0,710.0
 021802,Caceres del Peru,Ancash,37.0,47.0,606.0
+021806,Nepeña,Ancash,37.0,46.0,424.0
 021906,Huayllabamba,Ancash,37.0,38.0,312.0
+040107,Jacobo Hunter,Arequipa,37.0,52.0,427.0
 050706,Puyusca,Ayacucho,37.0,55.0,146.0
 051001,Huancapi,Ayacucho,37.0,46.0,262.0
+060308,Oxamarca,Cajamarca,37.0,46.0,856.0
+060404,Chiguirip,Cajamarca,37.0,56.0,254.0
+060904,La Coipa,Cajamarca,37.0,48.0,253.0
+090108,Izcuchaca,Huancavelica,37.0,45.0,135.0
+090110,Manta,Huancavelica,37.0,47.0,117.0
+120603,Llaylla,Junin,37.0,44.0,543.0
 120804,Marcapomacocha,Junin,37.0,34.0,5271.0
-020112,Tarica,Ancash,37.0,48.0,710.0
+130502,Calamarca,La Libertad,37.0,49.0,121.0
+131002,Angasmarca,La Libertad,37.0,39.0,234.0
+150512,Quilmana,Lima,37.0,55.0,121.0
+150903,Caujul,Lima,37.0,42.0,515.0
+210310,Usicayos,Puno,37.0,45.0,764.0
+210608,Vilque Chico,Puno,37.0,48.0,158.0
+210708,Pucara,Puno,37.0,45.0,195.0
 211103,Cabanillas,Puno,37.0,42.0,103.0
+211208,Yanahuaya,Puno,37.0,41.0,243.0
 020108,Olleros,Ancash,36.0,46.0,656.0
-211205,Phara,Puno,36.0,42.0,543.0
-131001,Santiago de Chuco,La Libertad,36.0,40.0,169.0
-130808,Parcoy,La Libertad,36.0,44.0,1945.0
-150731,Santo Domingo de los Olleros,Lima,36.0,53.0,361.0
-060502,Chilete,Cajamarca,36.0,39.0,136.0
-130809,Pataz,La Libertad,36.0,42.0,2652.0
-060508,Yonan,Cajamarca,36.0,59.0,180.0
-130901,Huamachuco,La Libertad,36.0,47.0,422.0
-200115,Veintiseis de Octubre,Piura,36.0,74.0,13.0
-190112,Vicco,Pasco,36.0,42.0,869.0
-151018,Laraos,Lima,36.0,40.0,417.0
-210109,Mañazo,Puno,36.0,48.0,127.0
-021910,Sicsibamba,Ancash,36.0,49.0,419.0
-110107,Pueblo Nuevo,Ica,36.0,50.0,300.0
-110105,Pachacutec,Ica,36.0,49.0,262.0
-090705,Colcabamba,Huancavelica,36.0,47.0,92.0
 020611,Yungar,Ancash,36.0,51.0,393.0
-090411,Santa Ana,Huancavelica,36.0,40.0,297.0
+021910,Sicsibamba,Ancash,36.0,49.0,419.0
+060502,Chilete,Cajamarca,36.0,39.0,136.0
+060508,Yonan,Cajamarca,36.0,59.0,180.0
 080803,Coporaque,Cusco,36.0,49.0,806.0
+090411,Santa Ana,Huancavelica,36.0,40.0,297.0
+090705,Colcabamba,Huancavelica,36.0,47.0,92.0
+110105,Pachacutec,Ica,36.0,49.0,262.0
+110107,Pueblo Nuevo,Ica,36.0,50.0,300.0
+130808,Parcoy,La Libertad,36.0,44.0,1945.0
+130809,Pataz,La Libertad,36.0,42.0,2652.0
+130901,Huamachuco,La Libertad,36.0,47.0,422.0
+131001,Santiago de Chuco,La Libertad,36.0,40.0,169.0
+150731,Santo Domingo de los Olleros,Lima,36.0,53.0,361.0
+151018,Laraos,Lima,36.0,40.0,417.0
+190112,Vicco,Pasco,36.0,42.0,869.0
 190204,Paucar,Pasco,36.0,35.0,433.0
-060603,Choros,Cajamarca,35.0,50.0,366.0
-150201,Barranca,Lima,35.0,62.0,77.0
-210807,Orurillo,Puno,35.0,49.0,334.0
-131203,Guadalupito,La Libertad,35.0,48.0,92.0
-130906,Sanagoran,La Libertad,35.0,48.0,462.0
-020802,Buena Vista Alta,Ancash,35.0,45.0,896.0
-060301,Celendin,Cajamarca,35.0,45.0,529.0
-040126,Yanahuara,Arequipa,35.0,62.0,73.0
-061110,San Gregorio,Cajamarca,35.0,42.0,981.0
-030301,Antabamba,Apurimac,35.0,44.0,1417.0
+200115,Veintiseis de Octubre,Piura,36.0,74.0,13.0
+210109,Mañazo,Puno,36.0,48.0,127.0
+211205,Phara,Puno,36.0,42.0,543.0
 020201,Aija,Ancash,35.0,39.0,1273.0
-150605,Chancay,Lima,35.0,51.0,132.0
-060615,Toribio Casanova,Cajamarca,35.0,57.0,240.0
-040602,Andaray,Arequipa,35.0,39.0,1400.0
+020802,Buena Vista Alta,Ancash,35.0,45.0,896.0
 021709,Tapacocha,Ancash,35.0,30.0,760.0
-211202,Cuyocuyo,Puno,34.0,45.0,493.0
-040406,Choco,Arequipa,34.0,43.0,1225.0
-060506,Santa Cruz de Toled,Cajamarca,34.0,39.0,292.0
-150602,Atavillos Alto,Lima,34.0,40.0,256.0
-210607,Taraco,Puno,34.0,49.0,77.0
+030301,Antabamba,Apurimac,35.0,44.0,1417.0
+040126,Yanahuara,Arequipa,35.0,62.0,73.0
+040602,Andaray,Arequipa,35.0,39.0,1400.0
+060301,Celendin,Cajamarca,35.0,45.0,529.0
+060603,Choros,Cajamarca,35.0,50.0,366.0
+060615,Toribio Casanova,Cajamarca,35.0,57.0,240.0
+061110,San Gregorio,Cajamarca,35.0,42.0,981.0
+130906,Sanagoran,La Libertad,35.0,48.0,462.0
+131203,Guadalupito,La Libertad,35.0,48.0,92.0
+150201,Barranca,Lima,35.0,62.0,77.0
+150605,Chancay,Lima,35.0,51.0,132.0
+210807,Orurillo,Puno,35.0,49.0,334.0
 020605,Ataquero,Ancash,34.0,51.0,344.0
+040406,Choco,Arequipa,34.0,43.0,1225.0
+050708,Upahuacho,Ayacucho,34.0,50.0,115.0
+060402,Anguia,Cajamarca,34.0,50.0,309.0
+060506,Santa Cruz de Toled,Cajamarca,34.0,39.0,292.0
 080309,Zurite,Cusco,34.0,57.0,174.0
 150501,San Vicente de Cañete,Lima,34.0,53.0,156.0
-060402,Anguia,Cajamarca,34.0,50.0,309.0
-050708,Upahuacho,Ayacucho,34.0,50.0,115.0
-130705,San Jose,La Libertad,33.0,54.0,80.0
+150602,Atavillos Alto,Lima,34.0,40.0,256.0
+210607,Taraco,Puno,34.0,49.0,77.0
+211202,Cuyocuyo,Puno,34.0,45.0,493.0
+021006,Huacchis,Ancash,33.0,41.0,3645.0
+021909,San Juan,Ancash,33.0,46.0,645.0
+030706,Micaela Bastidas,Apurimac,33.0,39.0,2333.0
 040805,Pampamarca,Arequipa,33.0,55.0,555.0
+050908,San Pedro de Larcay,Ayacucho,33.0,52.0,133.0
 060605,La Ramada,Cajamarca,33.0,55.0,348.0
+061111,San Silvestre de Cochan,Cajamarca,33.0,39.0,1846.0
+090725,Cochabamba,Huancavelica,33.0,48.0,118.0
+120130,San Jeronimo de Tunan,Junin,33.0,57.0,89.0
+130705,San Jose,La Libertad,33.0,54.0,80.0
 130801,Tayabamba,La Libertad,33.0,43.0,1117.0
+150724,San Pedro de Casta,Lima,33.0,49.0,328.0
+150905,Navan,Lima,33.0,48.0,521.0
 190104,Huayllay,Pasco,33.0,42.0,910.0
+200501,Paita,Piura,33.0,60.0,14.0
 210103,Amantani,Puno,33.0,53.0,88.0
 210406,Pomata,Puno,33.0,54.0,135.0
-090725,Cochabamba,Huancavelica,33.0,48.0,118.0
-021909,San Juan,Ancash,33.0,46.0,645.0
 230407,Tarucachi,Tacna,33.0,46.0,2361.0
-150724,San Pedro de Casta,Lima,33.0,49.0,328.0
-200501,Paita,Piura,33.0,60.0,14.0
-050908,San Pedro de Larcay,Ayacucho,33.0,52.0,133.0
-021006,Huacchis,Ancash,33.0,41.0,3645.0
-061111,San Silvestre de Cochan,Cajamarca,33.0,39.0,1846.0
-150905,Navan,Lima,33.0,48.0,521.0
-120130,San Jeronimo de Tunan,Junin,33.0,57.0,89.0
-030706,Micaela Bastidas,Apurimac,33.0,39.0,2333.0
-200104,Castilla,Piura,32.0,79.0,11.0
 020506,Canis,Ancash,32.0,49.0,437.0
-211304,Cuturapi,Puno,32.0,63.0,86.0
-210703,Calapuja,Puno,32.0,51.0,364.0
-060507,Tantarica,Cajamarca,32.0,56.0,338.0
+021506,Lacabamba,Ancash,32.0,39.0,335.0
 050601,Puquio,Ayacucho,32.0,50.0,212.0
-120906,San Juan de Iscos,Junin,32.0,51.0,158.0
-120213,Orcotuna,Junin,32.0,57.0,115.0
-210903,Huayrapata,Puno,32.0,57.0,108.0
+060507,Tantarica,Cajamarca,32.0,56.0,338.0
+081001,Paruro,Cusco,32.0,59.0,141.0
 090509,San Pedro de Coris,Huancavelica,32.0,40.0,1179.0
 090703,Acraquia,Huancavelica,32.0,48.0,41.0
-081001,Paruro,Cusco,32.0,59.0,141.0
-021506,Lacabamba,Ancash,32.0,39.0,335.0
-120419,Monobamba,Junin,31.0,46.0,371.0
-050202,Chuschi,Ayacucho,31.0,54.0,123.0
-210113,San Antonio,Puno,31.0,49.0,334.0
-120908,Tres de Diciembre,Junin,31.0,57.0,258.0
-090104,Conayca,Huancavelica,31.0,56.0,91.0
-210701,Lampa,Puno,31.0,54.0,287.0
-080603,Combapata,Cusco,31.0,60.0,150.0
+120213,Orcotuna,Junin,32.0,57.0,115.0
+120906,San Juan de Iscos,Junin,32.0,51.0,158.0
+200104,Castilla,Piura,32.0,79.0,11.0
+210703,Calapuja,Puno,32.0,51.0,364.0
+210903,Huayrapata,Puno,32.0,57.0,108.0
+211304,Cuturapi,Puno,32.0,63.0,86.0
 021902,Acobamba,Ancash,31.0,62.0,402.0
 030211,Pomacocha,Apurimac,31.0,46.0,1043.0
-180210,Ubinas,Moquegua,31.0,48.0,739.0
 030414,Tapairihua,Apurimac,31.0,46.0,1187.0
-210101,Puno,Puno,31.0,56.0,63.0
-120425,Parco,Junin,31.0,50.0,178.0
-150901,Oyon,Lima,31.0,49.0,711.0
+050202,Chuschi,Ayacucho,31.0,54.0,123.0
 050409,Canayre,Ayacucho,31.0,53.0,340.0
 050503,Ayna,Ayacucho,31.0,59.0,181.0
-210407,Zepita,Puno,30.0,54.0,206.0
-210207,Jose Domingo Choquehuanca,Puno,30.0,57.0,225.0
+080603,Combapata,Cusco,31.0,60.0,150.0
+090104,Conayca,Huancavelica,31.0,56.0,91.0
+120419,Monobamba,Junin,31.0,46.0,371.0
+120425,Parco,Junin,31.0,50.0,178.0
+120908,Tres de Diciembre,Junin,31.0,57.0,258.0
+150901,Oyon,Lima,31.0,49.0,711.0
+180210,Ubinas,Moquegua,31.0,48.0,739.0
+210101,Puno,Puno,31.0,56.0,63.0
+210113,San Antonio,Puno,31.0,49.0,334.0
+210701,Lampa,Puno,31.0,54.0,287.0
+020601,Carhuaz,Ancash,30.0,48.0,647.0
+020906,Yanac,Ancash,30.0,53.0,577.0
 021707,Pampas Chico,Ancash,30.0,39.0,450.0
-150507,Imperial,Lima,30.0,57.0,115.0
+021808,Santa,Ancash,30.0,57.0,444.0
+030502,Cotabambas,Apurimac,30.0,44.0,6542.0
+040106,Chiguata,Arequipa,30.0,46.0,1273.0
+040508,Huanca,Arequipa,30.0,57.0,1264.0
+040510,Lari,Arequipa,30.0,54.0,457.0
+050610,Llauta,Ayacucho,30.0,51.0,339.0
+080105,San Sebastian,Cusco,30.0,64.0,91.0
+080408,Yanatile,Cusco,30.0,55.0,214.0
 150202,Paramonga,Lima,30.0,61.0,55.0
+150507,Imperial,Lima,30.0,57.0,115.0
 150717,San Bartolome,Lima,30.0,59.0,258.0
 150801,Huacho,Lima,30.0,67.0,68.0
-050610,Llauta,Ayacucho,30.0,51.0,339.0
-020906,Yanac,Ancash,30.0,53.0,577.0
-040106,Chiguata,Arequipa,30.0,46.0,1273.0
-030502,Cotabambas,Apurimac,30.0,44.0,6542.0
-080105,San Sebastian,Cusco,30.0,64.0,91.0
 210206,Chupa,Puno,30.0,56.0,155.0
-080408,Yanatile,Cusco,30.0,55.0,214.0
-021808,Santa,Ancash,30.0,57.0,444.0
-211305,Ollaraya,Puno,30.0,51.0,121.0
-040508,Huanca,Arequipa,30.0,57.0,1264.0
-020601,Carhuaz,Ancash,30.0,48.0,647.0
+210207,Jose Domingo Choquehuanca,Puno,30.0,57.0,225.0
+210407,Zepita,Puno,30.0,54.0,206.0
 211210,San Pedro de Putina Punco,Puno,30.0,57.0,314.0
-040510,Lari,Arequipa,30.0,54.0,457.0
-120807,Santa Barbara de Carhuacayan,Junin,29.0,40.0,5250.0
-050807,Pararca,Ayacucho,29.0,45.0,2040.0
-110405,Tibillo,Ica,29.0,64.0,477.0
-080601,Sicuani,Cusco,29.0,66.0,119.0
-210106,Chucuito,Puno,29.0,56.0,116.0
-040414,Viraco,Arequipa,29.0,42.0,346.0
-050906,Morcolla,Ayacucho,29.0,61.0,114.0
+211305,Ollaraya,Puno,30.0,51.0,121.0
 030212,San Antonio de Cachi,Apurimac,29.0,43.0,1378.0
+040414,Viraco,Arequipa,29.0,42.0,346.0
+050807,Pararca,Ayacucho,29.0,45.0,2040.0
+050906,Morcolla,Ayacucho,29.0,61.0,114.0
 080405,Pisac,Cusco,29.0,58.0,216.0
+080601,Sicuani,Cusco,29.0,66.0,119.0
+110405,Tibillo,Ica,29.0,64.0,477.0
+120807,Santa Barbara de Carhuacayan,Junin,29.0,40.0,5250.0
+210106,Chucuito,Puno,29.0,56.0,116.0
 210706,Palca,Puno,29.0,41.0,978.0
-120408,Huamali,Junin,28.0,66.0,132.0
-021903,Alfonso Ugarte,Ancash,28.0,39.0,435.0
-021301,Piscobamba,Ancash,28.0,47.0,765.0
-090507,Paucarbamba,Huancavelica,28.0,51.0,292.0
-210401,Juli,Puno,28.0,56.0,104.0
-210605,Pusi,Puno,28.0,56.0,80.0
-030220,Jose Maria Arguedas,Apurimac,28.0,49.0,1116.0
-030217,Tumay Huaraca,Apurimac,28.0,45.0,1913.0
 020105,Independencia,Ancash,28.0,52.0,398.0
-060808,Pucara,Cajamarca,28.0,49.0,273.0
-050703,Coronel Castañeda,Ayacucho,28.0,48.0,314.0
-050615,San Cristobal,Ayacucho,28.0,53.0,312.0
-190302,Chontabamba,Pasco,28.0,64.0,237.0
-150808,Paccho,Lima,28.0,56.0,141.0
+021301,Piscobamba,Ancash,28.0,47.0,765.0
+021903,Alfonso Ugarte,Ancash,28.0,39.0,435.0
+030217,Tumay Huaraca,Apurimac,28.0,45.0,1913.0
+030220,Jose Maria Arguedas,Apurimac,28.0,49.0,1116.0
+030601,Chincheros,Apurimac,28.0,48.0,832.0
 030705,Mamara,Apurimac,28.0,45.0,1705.0
 040202,Jose Maria Quimper,Arequipa,28.0,67.0,590.0
-030601,Chincheros,Apurimac,28.0,48.0,832.0
+050615,San Cristobal,Ayacucho,28.0,53.0,312.0
+050703,Coronel Castañeda,Ayacucho,28.0,48.0,314.0
 050901,Querobamba,Ayacucho,28.0,53.0,81.0
+060808,Pucara,Cajamarca,28.0,49.0,273.0
+090507,Paucarbamba,Huancavelica,28.0,51.0,292.0
+120408,Huamali,Junin,28.0,66.0,132.0
+150808,Paccho,Lima,28.0,56.0,141.0
+190302,Chontabamba,Pasco,28.0,64.0,237.0
+210401,Juli,Puno,28.0,56.0,104.0
+210605,Pusi,Puno,28.0,56.0,80.0
 211306,Tinicachi,Puno,28.0,57.0,89.0
-200206,Pacaipampa,Piura,27.0,53.0,23.0
-190307,Villa Rica,Pasco,27.0,56.0,294.0
-080507,Quehue,Cusco,27.0,56.0,260.0
-061308,Saucepampa,Cajamarca,27.0,59.0,200.0
-120114,El Tambo,Junin,27.0,66.0,63.0
-081306,Ollantaytambo,Cusco,27.0,57.0,270.0
-090614,Santiago de Quirahuara,Huancavelica,27.0,50.0,188.0
-210403,Huacullani,Puno,27.0,65.0,123.0
-081301,Urubamba,Cusco,27.0,58.0,143.0
-090106,Huachocolpa,Huancavelica,27.0,44.0,1083.0
+020512,Mangas,Ancash,27.0,38.0,1522.0
+020702,San Nicolas,Ancash,27.0,51.0,631.0
 021014,San Marcos,Ancash,27.0,44.0,15573.0
 021016,Uco,Ancash,27.0,44.0,4764.0
+040101,Arequipa,Arequipa,27.0,53.0,108.0
+060412,Miracosta,Cajamarca,27.0,48.0,331.0
+061308,Saucepampa,Cajamarca,27.0,59.0,200.0
+080507,Quehue,Cusco,27.0,56.0,260.0
 081208,Lucre,Cusco,27.0,59.0,239.0
-210604,Inchupalla,Puno,27.0,60.0,102.0
+081301,Urubamba,Cusco,27.0,58.0,143.0
+081306,Ollantaytambo,Cusco,27.0,57.0,270.0
+090106,Huachocolpa,Huancavelica,27.0,44.0,1083.0
+090614,Santiago de Quirahuara,Huancavelica,27.0,50.0,188.0
+120114,El Tambo,Junin,27.0,66.0,63.0
+130103,Florencia de Mora,La Libertad,27.0,55.0,106.0
+130501,Julcan,La Libertad,27.0,53.0,128.0
 150510,Nuevo Imperial,Lima,27.0,48.0,193.0
 150511,Pacaran,Lima,27.0,51.0,165.0
-060412,Miracosta,Cajamarca,27.0,48.0,331.0
 150709,Huarochiri,Lima,27.0,73.0,274.0
-130103,Florencia de Mora,La Libertad,27.0,55.0,106.0
-040101,Arequipa,Arequipa,27.0,53.0,108.0
-230107,Palca,Tacna,27.0,42.0,5414.0
-130501,Julcan,La Libertad,27.0,53.0,128.0
-020512,Mangas,Ancash,27.0,38.0,1522.0
-211302,Anapia,Puno,27.0,74.0,130.0
-020702,San Nicolas,Ancash,27.0,51.0,631.0
+190307,Villa Rica,Pasco,27.0,56.0,294.0
+200206,Pacaipampa,Piura,27.0,53.0,23.0
+210403,Huacullani,Puno,27.0,65.0,123.0
+210604,Inchupalla,Puno,27.0,60.0,102.0
 211004,Quilcapuncu,Puno,27.0,51.0,305.0
-210707,Paratia,Puno,26.0,55.0,306.0
-211204,Patambuco,Puno,26.0,55.0,486.0
-040808,Sayla,Arequipa,26.0,58.0,633.0
-210705,Ocuviri,Puno,26.0,51.0,607.0
-050702,Chumpi,Ayacucho,26.0,55.0,103.0
-131006,Quiruvilca,La Libertad,26.0,49.0,408.0
+211302,Anapia,Puno,27.0,74.0,130.0
+230107,Palca,Tacna,27.0,42.0,5414.0
 020306,San Juan de Rontoy,Ancash,26.0,55.0,348.0
+021603,Parobamba,Ancash,26.0,53.0,871.0
+040111,Mollebaya,Arequipa,26.0,50.0,1459.0
+040518,Tuti,Arequipa,26.0,54.0,727.0
+040808,Sayla,Arequipa,26.0,58.0,633.0
+050702,Chumpi,Ayacucho,26.0,55.0,103.0
+060703,Hualgayoc,Cajamarca,26.0,54.0,2276.0
+060803,Chontali,Cajamarca,26.0,53.0,392.0
+060804,Colasay,Cajamarca,26.0,56.0,274.0
+080504,Langui,Cusco,26.0,57.0,198.0
+080902,Echarate,Cusco,26.0,65.0,183.0
+110101,Ica,Ica,26.0,57.0,200.0
+110503,Humay,Ica,26.0,50.0,256.0
 130101,Trujillo,La Libertad,26.0,56.0,32.0
 130804,Huancaspata,La Libertad,26.0,53.0,991.0
-150802,Ambar,Lima,26.0,52.0,220.0
-080504,Langui,Cusco,26.0,57.0,198.0
-040111,Mollebaya,Arequipa,26.0,50.0,1459.0
-021603,Parobamba,Ancash,26.0,53.0,871.0
-210209,Potoni,Puno,26.0,48.0,2324.0
-060804,Colasay,Cajamarca,26.0,56.0,274.0
-060703,Hualgayoc,Cajamarca,26.0,54.0,2276.0
+131006,Quiruvilca,La Libertad,26.0,49.0,408.0
 150726,Sangallaya,Lima,26.0,56.0,414.0
-060803,Chontali,Cajamarca,26.0,53.0,392.0
-040518,Tuti,Arequipa,26.0,54.0,727.0
 150729,Santiago de Anchucaya,Lima,26.0,64.0,283.0
+150802,Ambar,Lima,26.0,52.0,220.0
 150906,Pachangara,Lima,26.0,52.0,618.0
-110503,Humay,Ica,26.0,50.0,256.0
-210304,Coasa,Puno,26.0,63.0,448.0
-110101,Ica,Ica,26.0,57.0,200.0
-080902,Echarate,Cusco,26.0,65.0,183.0
 210203,Arapa,Puno,26.0,59.0,221.0
-040103,Cayma,Arequipa,25.0,62.0,402.0
-040120,Santa Isabel de Siguas,Arequipa,25.0,61.0,1377.0
-200201,Ayabaca,Piura,25.0,54.0,13.0
-120111,Chupuro,Junin,25.0,59.0,154.0
-180105,San Cristobal,Moquegua,25.0,48.0,3359.0
+210209,Potoni,Puno,26.0,48.0,2324.0
+210304,Coasa,Puno,26.0,63.0,448.0
+210705,Ocuviri,Puno,26.0,51.0,607.0
+210707,Paratia,Puno,26.0,55.0,306.0
+211204,Patambuco,Puno,26.0,55.0,486.0
+020513,Pacllon,Ancash,25.0,50.0,815.0
 021404,Carhuapampa,Ancash,25.0,52.0,415.0
 021801,Chimbote,Ancash,25.0,58.0,364.0
-080904,Maranura,Cusco,25.0,65.0,112.0
-200401,Chulucanas,Piura,25.0,61.0,13.0
-080306,Limatambo,Cusco,25.0,63.0,178.0
-130905,Marcabal,La Libertad,25.0,59.0,311.0
-120802,Chacapalpa,Junin,25.0,40.0,7893.0
-050617,San Pedro,Ayacucho,25.0,58.0,400.0
-060110,Matara,Cajamarca,25.0,51.0,393.0
-150803,Caleta de Carquin,Lima,25.0,62.0,76.0
-210804,Llalli,Puno,25.0,54.0,249.0
-130903,Cochorco,La Libertad,25.0,58.0,296.0
-020513,Pacllon,Ancash,25.0,50.0,815.0
+030304,Juan Espinoza Medrano,Apurimac,25.0,47.0,1571.0
+040103,Cayma,Arequipa,25.0,62.0,402.0
+040120,Santa Isabel de Siguas,Arequipa,25.0,61.0,1377.0
 040313,Yauca,Arequipa,25.0,57.0,1044.0
 050103,Acos Vinchos,Ayacucho,25.0,61.0,149.0
-120128,Quilcas,Junin,25.0,55.0,238.0
-030304,Juan Espinoza Medrano,Apurimac,25.0,47.0,1571.0
-200109,La Arena,Piura,25.0,66.0,26.0
-110112,Subtanjalla,Ica,25.0,61.0,280.0
 050116,Andres Avelino Caceres Dorregaray,Ayacucho,25.0,55.0,77.0
-060407,Cochabamba,Cajamarca,24.0,62.0,257.0
+050617,San Pedro,Ayacucho,25.0,58.0,400.0
+060110,Matara,Cajamarca,25.0,51.0,393.0
+080306,Limatambo,Cusco,25.0,63.0,178.0
+080904,Maranura,Cusco,25.0,65.0,112.0
+110112,Subtanjalla,Ica,25.0,61.0,280.0
+120111,Chupuro,Junin,25.0,59.0,154.0
+120128,Quilcas,Junin,25.0,55.0,238.0
+120802,Chacapalpa,Junin,25.0,40.0,7893.0
+130903,Cochorco,La Libertad,25.0,58.0,296.0
+130905,Marcabal,La Libertad,25.0,59.0,311.0
+150803,Caleta de Carquin,Lima,25.0,62.0,76.0
+180105,San Cristobal,Moquegua,25.0,48.0,3359.0
+200109,La Arena,Piura,25.0,66.0,26.0
+200201,Ayabaca,Piura,25.0,54.0,13.0
+200401,Chulucanas,Piura,25.0,61.0,13.0
+210804,Llalli,Puno,25.0,54.0,249.0
+020101,Huaraz,Ancash,24.0,62.0,372.0
+020703,Yauya,Ancash,24.0,53.0,958.0
+030209,Pacucha,Apurimac,24.0,53.0,720.0
+040205,Nicolas de Pierola,Arequipa,24.0,58.0,532.0
 040411,Tipan,Arequipa,24.0,60.0,488.0
 040502,Achoma,Arequipa,24.0,60.0,678.0
 040604,Chichas,Arequipa,24.0,50.0,1434.0
-061101,San Miguel,Cajamarca,24.0,54.0,530.0
-150303,Gorgor,Lima,24.0,57.0,167.0
 050111,Santiago de Pischa,Ayacucho,24.0,53.0,130.0
-120503,Ondores,Junin,24.0,58.0,178.0
-131201,Viru,La Libertad,24.0,54.0,88.0
 050401,Huanta,Ayacucho,24.0,79.0,94.0
 050602,Aucara,Ayacucho,24.0,76.0,342.0
 050619,Sancos,Ayacucho,24.0,53.0,1617.0
-081303,Huayllabamba,Cusco,24.0,70.0,128.0
-211209,Alto Inambari,Puno,24.0,56.0,395.0
-020703,Yauya,Ancash,24.0,53.0,958.0
-200205,Montero,Piura,24.0,59.0,13.0
-200204,Lagunas,Piura,24.0,60.0,26.0
-030209,Pacucha,Apurimac,24.0,53.0,720.0
-110201,Chincha Alta,Ica,24.0,60.0,292.0
-110501,Pisco,Ica,24.0,56.0,306.0
-150730,Santiago de Tuna,Lima,24.0,60.0,359.0
-040205,Nicolas de Pierola,Arequipa,24.0,58.0,532.0
-120116,Huacrapuquio,Junin,24.0,52.0,125.0
+060407,Cochabamba,Cajamarca,24.0,62.0,257.0
+061101,San Miguel,Cajamarca,24.0,54.0,530.0
 080604,Marangani,Cusco,24.0,63.0,122.0
-210202,Achaya,Puno,24.0,58.0,506.0
-210302,Ajoyani,Puno,24.0,46.0,3992.0
 080605,Pitumarca,Cusco,24.0,64.0,268.0
-210212,San Jose,Puno,24.0,64.0,272.0
-210309,San Gaban,Puno,24.0,52.0,1573.0
+081303,Huayllabamba,Cusco,24.0,70.0,128.0
 090302,Anchonga,Huancavelica,24.0,50.0,115.0
 090412,Tantara,Huancavelica,24.0,65.0,192.0
+110201,Chincha Alta,Ica,24.0,60.0,292.0
+110501,Pisco,Ica,24.0,56.0,306.0
+120116,Huacrapuquio,Junin,24.0,52.0,125.0
+120503,Ondores,Junin,24.0,58.0,178.0
+131201,Viru,La Libertad,24.0,54.0,88.0
+150303,Gorgor,Lima,24.0,57.0,167.0
+150730,Santiago de Tuna,Lima,24.0,60.0,359.0
+200204,Lagunas,Piura,24.0,60.0,26.0
+200205,Montero,Piura,24.0,59.0,13.0
+210202,Achaya,Puno,24.0,58.0,506.0
+210212,San Jose,Puno,24.0,64.0,272.0
+210302,Ajoyani,Puno,24.0,46.0,3992.0
+210309,San Gaban,Puno,24.0,52.0,1573.0
 210505,Conduriri,Puno,24.0,57.0,170.0
-020101,Huaraz,Ancash,24.0,62.0,372.0
-021206,Pamparomas,Ancash,23.0,61.0,554.0
-021706,Marca,Ancash,23.0,47.0,1480.0
-130205,Paijan,La Libertad,23.0,69.0,84.0
-050510,Anchihuay,Ayacucho,23.0,71.0,242.0
-130108,Poroto,La Libertad,23.0,62.0,109.0
-081307,Yucay,Cusco,23.0,76.0,106.0
-021307,Lucma,Ancash,23.0,57.0,624.0
-030208,Pacobamba,Apurimac,23.0,58.0,491.0
-090306,Congalla,Huancavelica,23.0,50.0,147.0
-210105,Capachica,Puno,23.0,57.0,99.0
-200503,Arenal,Piura,23.0,54.0,17.0
-040121,Santa Rita de Siguas,Arequipa,23.0,59.0,916.0
-040303,Atico,Arequipa,23.0,53.0,1291.0
-061304,Chancaybaños,Cajamarca,23.0,53.0,293.0
-040128,Yura,Arequipa,23.0,62.0,806.0
-090102,Acobambilla,Huancavelica,23.0,62.0,102.0
-130608,Mache,La Libertad,23.0,55.0,56.0
-090107,Huayllahuara,Huancavelica,23.0,62.0,74.0
+211209,Alto Inambari,Puno,24.0,56.0,395.0
 021103,Culebras,Ancash,23.0,59.0,668.0
-081101,Paucartambo,Cusco,23.0,60.0,318.0
-210602,Cojata,Puno,23.0,56.0,163.0
-230202,Cairani,Tacna,23.0,51.0,766.0
-151022,Omas,Lima,23.0,68.0,392.0
-061102,Bolivar,Cajamarca,23.0,48.0,540.0
+021206,Pamparomas,Ancash,23.0,61.0,554.0
+021307,Lucma,Ancash,23.0,57.0,624.0
+021706,Marca,Ancash,23.0,47.0,1480.0
+030208,Pacobamba,Apurimac,23.0,58.0,491.0
+040121,Santa Rita de Siguas,Arequipa,23.0,59.0,916.0
+040128,Yura,Arequipa,23.0,62.0,806.0
+040303,Atico,Arequipa,23.0,53.0,1291.0
 040515,Sibayo,Arequipa,23.0,61.0,954.0
-061006,Jose Manuel Quiroz,Cajamarca,23.0,53.0,245.0
-110507,San Clemente,Ica,23.0,60.0,304.0
-190103,Huariaca,Pasco,23.0,49.0,757.0
-120433,Yauli,Junin,23.0,69.0,84.0
+050510,Anchihuay,Ayacucho,23.0,71.0,242.0
 060608,San Andres de Cutervo,Cajamarca,23.0,55.0,331.0
 060613,Santo Tomas,Cajamarca,23.0,55.0,379.0
+061006,Jose Manuel Quiroz,Cajamarca,23.0,53.0,245.0
+061102,Bolivar,Cajamarca,23.0,48.0,540.0
+061304,Chancaybaños,Cajamarca,23.0,53.0,293.0
 080401,Calca,Cusco,23.0,59.0,177.0
 080508,Tupac Amaru,Cusco,23.0,63.0,130.0
+081101,Paucartambo,Cusco,23.0,60.0,318.0
+081307,Yucay,Cusco,23.0,76.0,106.0
+090102,Acobambilla,Huancavelica,23.0,62.0,102.0
+090107,Huayllahuara,Huancavelica,23.0,62.0,74.0
+090306,Congalla,Huancavelica,23.0,50.0,147.0
+110507,San Clemente,Ica,23.0,60.0,304.0
 120214,San Jose de Quero,Junin,23.0,58.0,56.0
+120433,Yauli,Junin,23.0,69.0,84.0
+130108,Poroto,La Libertad,23.0,62.0,109.0
+130205,Paijan,La Libertad,23.0,69.0,84.0
+130608,Mache,La Libertad,23.0,55.0,56.0
+151022,Omas,Lima,23.0,68.0,392.0
+190103,Huariaca,Pasco,23.0,49.0,757.0
 190108,San Francisco de Asis de Yarusyacan,Pasco,23.0,56.0,1936.0
+200503,Arenal,Piura,23.0,54.0,17.0
+210105,Capachica,Puno,23.0,57.0,99.0
+210602,Cojata,Puno,23.0,56.0,163.0
+230202,Cairani,Tacna,23.0,51.0,766.0
+020801,Casma,Ancash,22.0,56.0,699.0
 021205,Mato,Ancash,22.0,63.0,364.0
-230108,Pocollay,Tacna,22.0,59.0,862.0
-190305,Pozuzo,Pasco,22.0,50.0,331.0
-190301,Oxapampa,Pasco,22.0,52.0,210.0
-060501,Contumaza,Cajamarca,22.0,62.0,315.0
-120413,Leonor Ordoñez,Junin,22.0,60.0,106.0
-120432,Tunan Marca,Junin,22.0,56.0,192.0
+021405,Cochas,Ancash,22.0,54.0,1177.0
+021503,Conchucos,Ancash,22.0,58.0,617.0
+030408,Justo Apu Sahuaraura,Apurimac,22.0,48.0,1588.0
 030415,Tintay,Apurimac,22.0,51.0,830.0
-180301,Ilo,Moquegua,22.0,55.0,1145.0
+040409,Orcopampa,Arequipa,22.0,58.0,378.0
+040601,Chuquibamba,Arequipa,22.0,48.0,726.0
+050102,Acocro,Ayacucho,22.0,63.0,145.0
+050206,Totos,Ayacucho,22.0,54.0,55.0
+050507,Santa Rosa,Ayacucho,22.0,65.0,193.0
+050511,Oronccoy,Ayacucho,22.0,53.0,123.0
+050911,Soras,Ayacucho,22.0,66.0,105.0
 051006,Cayara,Ayacucho,22.0,73.0,171.0
 060111,Namora,Cajamarca,22.0,59.0,590.0
-050102,Acocro,Ayacucho,22.0,63.0,145.0
-081202,Andahuaylillas,Cusco,22.0,69.0,242.0
-050206,Totos,Ayacucho,22.0,54.0,55.0
-210111,Pichacani,Puno,22.0,64.0,223.0
-130304,Longotea,La Libertad,22.0,53.0,89.0
-050507,Santa Rosa,Ayacucho,22.0,65.0,193.0
-130206,Razuri,La Libertad,22.0,75.0,79.0
-021503,Conchucos,Ancash,22.0,58.0,617.0
-200210,Suyo,Piura,22.0,69.0,16.0
-081204,Ccarhuayo,Cusco,22.0,54.0,336.0
-050911,Soras,Ayacucho,22.0,66.0,105.0
-040601,Chuquibamba,Arequipa,22.0,48.0,726.0
 060401,Chota,Cajamarca,22.0,60.0,276.0
-021405,Cochas,Ancash,22.0,54.0,1177.0
-151012,Hongos,Lima,22.0,72.0,437.0
-090312,Secclla,Huancavelica,22.0,59.0,88.0
-050511,Oronccoy,Ayacucho,22.0,53.0,123.0
+060501,Contumaza,Cajamarca,22.0,62.0,315.0
 060907,Tabaconas,Cajamarca,22.0,54.0,319.0
 061001,Pedro Galvez,Cajamarca,22.0,54.0,183.0
-151017,Huañec,Lima,22.0,64.0,342.0
-120304,San Luis de Shuaro,Junin,22.0,74.0,201.0
-040409,Orcopampa,Arequipa,22.0,58.0,378.0
-120201,Concepcion,Junin,22.0,60.0,99.0
-180101,Moquegua,Moquegua,22.0,58.0,1835.0
-030408,Justo Apu Sahuaraura,Apurimac,22.0,48.0,1588.0
-020801,Casma,Ancash,22.0,56.0,699.0
-210606,Rosaspata,Puno,22.0,68.0,104.0
-151010,Cochas,Lima,22.0,59.0,494.0
+081202,Andahuaylillas,Cusco,22.0,69.0,242.0
+081204,Ccarhuayo,Cusco,22.0,54.0,336.0
+090312,Secclla,Huancavelica,22.0,59.0,88.0
 120133,Sapallanga,Junin,22.0,58.0,135.0
+120201,Concepcion,Junin,22.0,60.0,99.0
+120304,San Luis de Shuaro,Junin,22.0,74.0,201.0
+120413,Leonor Ordoñez,Junin,22.0,60.0,106.0
+120432,Tunan Marca,Junin,22.0,56.0,192.0
+130206,Razuri,La Libertad,22.0,75.0,79.0
+130304,Longotea,La Libertad,22.0,53.0,89.0
+151010,Cochas,Lima,22.0,59.0,494.0
+151012,Hongos,Lima,22.0,72.0,437.0
+151017,Huañec,Lima,22.0,64.0,342.0
+180101,Moquegua,Moquegua,22.0,58.0,1835.0
+180301,Ilo,Moquegua,22.0,55.0,1145.0
+190301,Oxapampa,Pasco,22.0,52.0,210.0
+190305,Pozuzo,Pasco,22.0,50.0,331.0
+200210,Suyo,Piura,22.0,69.0,16.0
+210111,Pichacani,Puno,22.0,64.0,223.0
+210606,Rosaspata,Puno,22.0,68.0,104.0
+230108,Pocollay,Tacna,22.0,59.0,862.0
 021015,San Pedro de Chana,Ancash,21.0,48.0,5298.0
-130606,La Cuesta,La Libertad,21.0,61.0,132.0
-050902,Belen,Ayacucho,21.0,67.0,79.0
-081302,Chinchero,Cusco,21.0,66.0,119.0
-040125,Vitor,Arequipa,21.0,51.0,2087.0
-060702,Chugur,Cajamarca,21.0,46.0,3417.0
-040117,Sachaca,Arequipa,21.0,59.0,527.0
-211002,Ananea,Puno,21.0,63.0,640.0
-150804,Checras,Lima,21.0,63.0,183.0
-061004,Gregorio Pita,Cajamarca,21.0,69.0,182.0
-210904,Tilali,Puno,21.0,62.0,122.0
-040119,San Juan de Tarucani,Arequipa,21.0,46.0,1535.0
-080201,Acomayo,Cusco,21.0,71.0,179.0
-030603,Cocharcas,Apurimac,21.0,63.0,618.0
-090715,Salcahuasi,Huancavelica,21.0,52.0,58.0
-150710,Lahuaytambo,Lima,21.0,74.0,438.0
-120206,Comas,Junin,21.0,64.0,156.0
-040312,Quicacha,Arequipa,21.0,49.0,1762.0
-180107,San Antonio,Moquegua,21.0,57.0,4837.0
-170101,Tambopata,Madre de Dios,21.0,63.0,31.0
-170104,Laberinto,Madre de Dios,21.0,56.0,56.0
+021406,Congas,Ancash,21.0,52.0,1242.0
+022005,Quillo,Ancash,21.0,53.0,776.0
+030404,Chapimarca,Apurimac,21.0,49.0,1874.0
 030411,San Juan de Chacña,Apurimac,21.0,55.0,561.0
-150714,Ricardo Palma,Lima,21.0,69.0,234.0
-080608,Tinta,Cusco,21.0,73.0,157.0
-150606,Ihuari,Lima,21.0,57.0,371.0
-090207,Pomacocha,Huancavelica,21.0,75.0,36.0
+030603,Cocharcas,Apurimac,21.0,63.0,618.0
+040117,Sachaca,Arequipa,21.0,59.0,527.0
+040119,San Juan de Tarucani,Arequipa,21.0,46.0,1535.0
+040125,Vitor,Arequipa,21.0,51.0,2087.0
+040312,Quicacha,Arequipa,21.0,49.0,1762.0
+040413,Uraca,Arequipa,21.0,55.0,609.0
+040703,Dean Valdivia,Arequipa,21.0,54.0,627.0
 050114,Vinchos,Ayacucho,21.0,65.0,221.0
 050301,Sancos,Ayacucho,21.0,54.0,87.0
-130111,Victor Larco Herrera,La Libertad,21.0,61.0,40.0
 050508,Tambo,Ayacucho,21.0,69.0,79.0
-021406,Congas,Ancash,21.0,52.0,1242.0
-131103,Marmot,La Libertad,21.0,51.0,140.0
 050613,Otoca,Ayacucho,21.0,68.0,634.0
-022005,Quillo,Ancash,21.0,53.0,776.0
-131007,Santa Cruz de Chuca,La Libertad,21.0,49.0,152.0
+050902,Belen,Ayacucho,21.0,67.0,79.0
 060411,Llama,Cajamarca,21.0,57.0,219.0
-211207,San Juan del Oro,Puno,21.0,64.0,115.0
-130301,Bolivar,La Libertad,21.0,48.0,151.0
-040703,Dean Valdivia,Arequipa,21.0,54.0,627.0
-040413,Uraca,Arequipa,21.0,55.0,609.0
-060612,Santo Domingo de la Capilla,Cajamarca,21.0,57.0,371.0
 060607,Querocotillo,Cajamarca,21.0,60.0,378.0
-030404,Chapimarca,Apurimac,21.0,49.0,1874.0
-120420,Muqui,Junin,21.0,50.0,123.0
+060612,Santo Domingo de la Capilla,Cajamarca,21.0,57.0,371.0
+060702,Chugur,Cajamarca,21.0,46.0,3417.0
+061004,Gregorio Pita,Cajamarca,21.0,69.0,182.0
+080201,Acomayo,Cusco,21.0,71.0,179.0
 080506,Pampamarca,Cusco,21.0,75.0,149.0
-081008,Pillpinto,Cusco,20.0,56.0,104.0
-080501,Yanaoca,Cusco,20.0,69.0,198.0
-080912,Villa Virgen,Cusco,20.0,55.0,393.0
-030201,Andahuaylas,Apurimac,20.0,59.0,918.0
-030216,Talavera,Apurimac,20.0,53.0,924.0
-150301,Cajatambo,Lima,20.0,66.0,96.0
-080704,Colquemarca,Cusco,20.0,68.0,1271.0
-060105,Encañada,Cajamarca,20.0,63.0,603.0
-230104,Ciudad Nueva,Tacna,20.0,69.0,663.0
+080608,Tinta,Cusco,21.0,73.0,157.0
+081302,Chinchero,Cusco,21.0,66.0,119.0
+090207,Pomacocha,Huancavelica,21.0,75.0,36.0
+090715,Salcahuasi,Huancavelica,21.0,52.0,58.0
+120206,Comas,Junin,21.0,64.0,156.0
+120420,Muqui,Junin,21.0,50.0,123.0
+130111,Victor Larco Herrera,La Libertad,21.0,61.0,40.0
+130301,Bolivar,La Libertad,21.0,48.0,151.0
+130606,La Cuesta,La Libertad,21.0,61.0,132.0
+131007,Santa Cruz de Chuca,La Libertad,21.0,49.0,152.0
+131103,Marmot,La Libertad,21.0,51.0,140.0
+150606,Ihuari,Lima,21.0,57.0,371.0
+150710,Lahuaytambo,Lima,21.0,74.0,438.0
+150714,Ricardo Palma,Lima,21.0,69.0,234.0
+150804,Checras,Lima,21.0,63.0,183.0
+170101,Tambopata,Madre de Dios,21.0,63.0,31.0
+170104,Laberinto,Madre de Dios,21.0,56.0,56.0
+180107,San Antonio,Moquegua,21.0,57.0,4837.0
+210904,Tilali,Puno,21.0,62.0,122.0
+211002,Ananea,Puno,21.0,63.0,640.0
+211207,San Juan del Oro,Puno,21.0,64.0,115.0
 020604,Anta,Ancash,20.0,58.0,626.0
-200602,Bellavista,Piura,20.0,69.0,11.0
 020907,Yupan,Ancash,20.0,60.0,403.0
 021201,Caraz,Ancash,20.0,65.0,439.0
-060810,San Felipe,Cajamarca,20.0,71.0,224.0
-060807,Pomahuaca,Cajamarca,20.0,66.0,352.0
-090501,Churcampa,Huancavelica,20.0,64.0,286.0
-081209,Marcapata,Cusco,20.0,67.0,526.0
-110103,Los Aquijes,Ica,20.0,62.0,279.0
-090709,Huaribamba,Huancavelica,20.0,57.0,45.0
-060312,La Libertad de Pallan,Cajamarca,20.0,49.0,738.0
-150701,Matucana,Lima,20.0,69.0,276.0
-060202,Cachachi,Cajamarca,20.0,54.0,1299.0
-150716,San Antonio,Lima,20.0,68.0,920.0
-080301,Anta,Cusco,20.0,73.0,179.0
+030201,Andahuaylas,Apurimac,20.0,59.0,918.0
+030216,Talavera,Apurimac,20.0,53.0,924.0
 030704,Huayllati,Apurimac,20.0,51.0,1259.0
-061007,Jose Sabogal,Cajamarca,20.0,52.0,248.0
-180103,Cuchumbaya,Moquegua,20.0,52.0,3816.0
-110302,Changuillo,Ica,20.0,49.0,3023.0
-150728,Santa Eulalia,Lima,20.0,62.0,244.0
 040512,Maca,Arequipa,20.0,65.0,698.0
-150607,Lampian,Lima,19.0,53.0,84.0
+060105,Encañada,Cajamarca,20.0,63.0,603.0
+060202,Cachachi,Cajamarca,20.0,54.0,1299.0
+060312,La Libertad de Pallan,Cajamarca,20.0,49.0,738.0
+060807,Pomahuaca,Cajamarca,20.0,66.0,352.0
+060810,San Felipe,Cajamarca,20.0,71.0,224.0
+061007,Jose Sabogal,Cajamarca,20.0,52.0,248.0
+080301,Anta,Cusco,20.0,73.0,179.0
+080501,Yanaoca,Cusco,20.0,69.0,198.0
+080704,Colquemarca,Cusco,20.0,68.0,1271.0
+080912,Villa Virgen,Cusco,20.0,55.0,393.0
+081008,Pillpinto,Cusco,20.0,56.0,104.0
+081209,Marcapata,Cusco,20.0,67.0,526.0
+090501,Churcampa,Huancavelica,20.0,64.0,286.0
+090709,Huaribamba,Huancavelica,20.0,57.0,45.0
+110103,Los Aquijes,Ica,20.0,62.0,279.0
+110302,Changuillo,Ica,20.0,49.0,3023.0
+150301,Cajatambo,Lima,20.0,66.0,96.0
+150701,Matucana,Lima,20.0,69.0,276.0
+150716,San Antonio,Lima,20.0,68.0,920.0
+150728,Santa Eulalia,Lima,20.0,62.0,244.0
+180103,Cuchumbaya,Moquegua,20.0,52.0,3816.0
+200602,Bellavista,Piura,20.0,69.0,11.0
+230104,Ciudad Nueva,Tacna,20.0,69.0,663.0
+021104,Huayan,Ancash,19.0,63.0,477.0
 021303,Eleazar Guzman Barron,Ancash,19.0,42.0,843.0
-211301,Yunguyo,Puno,19.0,62.0,102.0
-230408,Ticaco,Tacna,19.0,63.0,2159.0
+030108,San Pedro de Cachora,Apurimac,19.0,53.0,834.0
+030604,Huaccana,Apurimac,19.0,67.0,465.0
+030612,Ahuayro,Apurimac,19.0,49.0,822.0
+040102,Alto Selva Alegre,Arequipa,19.0,62.0,390.0
+040112,Paucarpata,Arequipa,19.0,69.0,354.0
+040302,Acari,Arequipa,19.0,61.0,587.0
+040509,Ichupampa,Arequipa,19.0,69.0,889.0
 040605,Iray,Arequipa,19.0,61.0,818.0
-080901,Santa Ana,Cusco,19.0,74.0,91.0
-080804,Ocoruro,Cusco,19.0,54.0,2080.0
+040801,Cotahuasi,Arequipa,19.0,66.0,436.0
+051009,Huancaraylla,Ayacucho,19.0,60.0,185.0
+051108,Vischongo,Ayacucho,19.0,62.0,100.0
+060409,Huambos,Cajamarca,19.0,63.0,284.0
+060417,Tacabamba,Cajamarca,19.0,59.0,283.0
+080103,Poroy,Cusco,19.0,73.0,208.0
+080104,San Jeronimo,Cusco,19.0,78.0,107.0
+080403,Lamay,Cusco,19.0,60.0,195.0
+080407,Taray,Cusco,19.0,63.0,194.0
+080505,Layo,Cusco,19.0,57.0,243.0
 080701,Santo Tomas,Cusco,19.0,64.0,1310.0
 080703,Chamaca,Cusco,19.0,55.0,2430.0
 080705,Livitaca,Cusco,19.0,62.0,3570.0
-030108,San Pedro de Cachora,Apurimac,19.0,53.0,834.0
+080804,Ocoruro,Cusco,19.0,54.0,2080.0
+080901,Santa Ana,Cusco,19.0,74.0,91.0
+081304,Machupicchu,Cusco,19.0,62.0,171.0
 090307,Huanca-Huanca,Huancavelica,19.0,62.0,104.0
-051108,Vischongo,Ayacucho,19.0,62.0,100.0
-130204,Magdalena de Cao,La Libertad,19.0,78.0,41.0
-130106,Laredo,La Libertad,19.0,70.0,87.0
-130207,Santiago de Cao,La Libertad,19.0,76.0,48.0
-131008,Sitabamba,La Libertad,19.0,52.0,179.0
-060409,Huambos,Cajamarca,19.0,63.0,284.0
-040801,Cotahuasi,Arequipa,19.0,66.0,436.0
-120209,Mariscal Castilla,Junin,19.0,65.0,169.0
-040509,Ichupampa,Arequipa,19.0,69.0,889.0
-080505,Layo,Cusco,19.0,57.0,243.0
-040102,Alto Selva Alegre,Arequipa,19.0,62.0,390.0
-110111,Santiago,Ica,19.0,64.0,247.0
-080407,Taray,Cusco,19.0,63.0,194.0
-030604,Huaccana,Apurimac,19.0,67.0,465.0
-030612,Ahuayro,Apurimac,19.0,49.0,822.0
-080403,Lamay,Cusco,19.0,60.0,195.0
 090723,Santiago de Tucuma,Huancavelica,19.0,52.0,41.0
+110111,Santiago,Ica,19.0,64.0,247.0
+110508,Tupac Amaru Inca,Ica,19.0,62.0,324.0
+120119,Huancan,Junin,19.0,63.0,153.0
+120209,Mariscal Castilla,Junin,19.0,65.0,169.0
+120405,Canchayllo,Junin,19.0,50.0,269.0
+120415,Marco,Junin,19.0,49.0,313.0
 120601,Satipo,Junin,19.0,66.0,269.0
-060417,Tacabamba,Cajamarca,19.0,59.0,283.0
+130106,Laredo,La Libertad,19.0,70.0,87.0
+130204,Magdalena de Cao,La Libertad,19.0,78.0,41.0
+130207,Santiago de Cao,La Libertad,19.0,76.0,48.0
+130601,Otuzco,La Libertad,19.0,62.0,142.0
+131008,Sitabamba,La Libertad,19.0,52.0,179.0
+150607,Lampian,Lima,19.0,53.0,84.0
+180106,Torata,Moquegua,19.0,53.0,13173.0
 180209,Quinistaquillas,Moquegua,19.0,54.0,860.0
 190102,Huachon,Pasco,19.0,50.0,874.0
-051009,Huancaraylla,Ayacucho,19.0,60.0,185.0
-120415,Marco,Junin,19.0,49.0,313.0
-040112,Paucarpata,Arequipa,19.0,69.0,354.0
-180106,Torata,Moquegua,19.0,53.0,13173.0
-040302,Acari,Arequipa,19.0,61.0,587.0
-120405,Canchayllo,Junin,19.0,50.0,269.0
-120119,Huancan,Junin,19.0,63.0,153.0
-110508,Tupac Amaru Inca,Ica,19.0,62.0,324.0
-080104,San Jeronimo,Cusco,19.0,78.0,107.0
-080103,Poroy,Cusco,19.0,73.0,208.0
-081304,Machupicchu,Cusco,19.0,62.0,171.0
-210809,Umachiri,Puno,19.0,68.0,345.0
-130601,Otuzco,La Libertad,19.0,62.0,142.0
-211105,San Miguel,Puno,19.0,68.0,97.0
 210404,Kelluyo,Puno,19.0,73.0,94.0
-021104,Huayan,Ancash,19.0,63.0,477.0
-021202,Huallanca,Ancash,18.0,67.0,363.0
-210503,Pilcuyo,Puno,18.0,69.0,72.0
-210308,Ollachea,Puno,18.0,65.0,1098.0
-081105,Huancarani,Cusco,18.0,70.0,272.0
-081102,Caicay,Cusco,18.0,73.0,330.0
-080106,Santiago,Cusco,18.0,80.0,91.0
-040308,Chaparra,Arequipa,18.0,57.0,1534.0
-050411,Pucacolpa,Ayacucho,18.0,69.0,135.0
-130702,Guadalupe,La Libertad,18.0,91.0,63.0
-080910,Pichari,Cusco,18.0,69.0,340.0
-090117,Yauli,Huancavelica,18.0,66.0,202.0
-061301,Santa Cruz,Cajamarca,18.0,67.0,211.0
-020607,Pariahuanca,Ancash,18.0,62.0,611.0
-030608,Ranracancha,Apurimac,18.0,54.0,807.0
-200605,Marcavelica,Piura,18.0,82.0,16.0
-060101,Cajamarca,Cajamarca,18.0,56.0,262.0
+210809,Umachiri,Puno,19.0,68.0,345.0
+211105,San Miguel,Puno,19.0,68.0,97.0
+211301,Yunguyo,Puno,19.0,62.0,102.0
+230408,Ticaco,Tacna,19.0,63.0,2159.0
 020401,Chacas,Ancash,18.0,64.0,473.0
-230404,Estique-Pampa,Tacna,18.0,68.0,885.0
-130305,Uchumarca,La Libertad,18.0,64.0,67.0
+020607,Pariahuanca,Ancash,18.0,62.0,611.0
+021202,Huallanca,Ancash,18.0,67.0,363.0
+021803,Coishco,Ancash,18.0,65.0,449.0
+030215,Santa Maria de Chicmo,Apurimac,18.0,53.0,639.0
+030608,Ranracancha,Apurimac,18.0,54.0,807.0
+040129,Jose Luis Bustamante y Rivero,Arequipa,18.0,68.0,185.0
+040308,Chaparra,Arequipa,18.0,57.0,1534.0
+040401,Aplao,Arequipa,18.0,71.0,489.0
+040404,Chachas,Arequipa,18.0,56.0,833.0
+040516,Tapay,Arequipa,18.0,54.0,2667.0
+040702,Cocachacra,Arequipa,18.0,64.0,432.0
+040706,Punta de Bombon,Arequipa,18.0,67.0,650.0
+050411,Pucacolpa,Ayacucho,18.0,69.0,135.0
 050618,San Pedro de Palco,Ayacucho,18.0,58.0,455.0
 050701,Coracora,Ayacucho,18.0,58.0,108.0
-051104,Concepcion,Ayacucho,18.0,54.0,94.0
-210213,San Juan de Salinas,Puno,18.0,73.0,227.0
-021803,Coishco,Ancash,18.0,65.0,449.0
-200804,Cristo Nos Valga,Piura,18.0,62.0,318.0
-210214,Santiago de Pupuja,Puno,18.0,70.0,219.0
-120806,Paccha,Junin,18.0,49.0,5941.0
-101006,San Francisco de Asis,Huanuco,18.0,56.0,40.0
-101002,Baños,Huanuco,18.0,80.0,41.0
-090706,Daniel Hernandez,Huancavelica,18.0,74.0,69.0
-040702,Cocachacra,Arequipa,18.0,64.0,432.0
 051103,Carhuanca,Ayacucho,18.0,94.0,93.0
-120709,Tapo,Junin,18.0,53.0,265.0
+051104,Concepcion,Ayacucho,18.0,54.0,94.0
+060101,Cajamarca,Cajamarca,18.0,56.0,262.0
 060602,Callayuc,Cajamarca,18.0,53.0,406.0
-120423,Paccha,Junin,18.0,70.0,110.0
-040706,Punta de Bombon,Arequipa,18.0,67.0,650.0
-170301,Iñapari,Madre de Dios,18.0,62.0,35.0
-040401,Aplao,Arequipa,18.0,71.0,489.0
-180104,Samegua,Moquegua,18.0,67.0,2774.0
-040404,Chachas,Arequipa,18.0,56.0,833.0
 060905,Namballe,Cajamarca,18.0,72.0,275.0
-040516,Tapay,Arequipa,18.0,54.0,2667.0
-040129,Jose Luis Bustamante y Rivero,Arequipa,18.0,68.0,185.0
-030215,Santa Maria de Chicmo,Apurimac,18.0,53.0,639.0
+061301,Santa Cruz,Cajamarca,18.0,67.0,211.0
+080106,Santiago,Cusco,18.0,80.0,91.0
+080910,Pichari,Cusco,18.0,69.0,340.0
+081102,Caicay,Cusco,18.0,73.0,330.0
+081105,Huancarani,Cusco,18.0,70.0,272.0
+090117,Yauli,Huancavelica,18.0,66.0,202.0
+090706,Daniel Hernandez,Huancavelica,18.0,74.0,69.0
+101002,Baños,Huanuco,18.0,80.0,41.0
+101006,San Francisco de Asis,Huanuco,18.0,56.0,40.0
+120423,Paccha,Junin,18.0,70.0,110.0
+120709,Tapo,Junin,18.0,53.0,265.0
+120806,Paccha,Junin,18.0,49.0,5941.0
+130305,Uchumarca,La Libertad,18.0,64.0,67.0
+130702,Guadalupe,La Libertad,18.0,91.0,63.0
 150403,Huamantanga,Lima,18.0,71.0,96.0
-050204,Maria Parado de Bellido,Ayacucho,17.0,82.0,69.0
-230102,Alto de la Alianza,Tacna,17.0,67.0,737.0
-040520,Majes,Arequipa,17.0,68.0,880.0
-150713,Mariatana,Lima,17.0,80.0,520.0
-050620,Santa Ana de Huaycahuacho,Ayacucho,17.0,61.0,338.0
-190110,Ticlacayan,Pasco,17.0,60.0,570.0
-050108,Quinua,Ayacucho,17.0,55.0,91.0
-200105,Catacaos,Piura,17.0,87.0,20.0
-030205,Huancaray,Apurimac,17.0,53.0,938.0
-090702,Acostambo,Huancavelica,17.0,59.0,66.0
-130908,Sartimbamba,La Libertad,17.0,72.0,445.0
-210215,Tirapata,Puno,17.0,73.0,319.0
-210205,Caminaca,Puno,17.0,73.0,245.0
-030501,Tambobamba,Apurimac,17.0,57.0,7299.0
-080908,Santa Teresa,Cusco,17.0,74.0,191.0
-080205,Pomacanchi,Cusco,17.0,74.0,182.0
-030410,Pocohuanca,Apurimac,17.0,60.0,783.0
-080502,Checca,Cusco,17.0,65.0,285.0
-080308,Pucyura,Cusco,17.0,74.0,215.0
-030607,Uranmarca,Apurimac,17.0,54.0,1006.0
-130605,Huaranchal,La Libertad,17.0,70.0,179.0
-080917,Manitea,Cusco,17.0,70.0,424.0
-151023,Putinza,Lima,17.0,46.0,771.0
-210710,Vilavila,Puno,17.0,66.0,342.0
-210702,Cabanilla,Puno,17.0,63.0,205.0
-080914,Megantoni,Cusco,17.0,74.0,275.0
-110506,San Andres,Ica,17.0,74.0,269.0
-130812,Taurija,La Libertad,17.0,64.0,699.0
+170301,Iñapari,Madre de Dios,18.0,62.0,35.0
+180104,Samegua,Moquegua,18.0,67.0,2774.0
+200605,Marcavelica,Piura,18.0,82.0,16.0
+200804,Cristo Nos Valga,Piura,18.0,62.0,318.0
+210213,San Juan de Salinas,Puno,18.0,73.0,227.0
+210214,Santiago de Pupuja,Puno,18.0,70.0,219.0
+210308,Ollachea,Puno,18.0,65.0,1098.0
+210503,Pilcuyo,Puno,18.0,69.0,72.0
+230404,Estique-Pampa,Tacna,18.0,68.0,885.0
 021809,Nuevo Chimbote,Ancash,17.0,68.0,700.0
-200301,Huancabamba,Piura,17.0,71.0,15.0
-150612,Veintisiete de Noviembre,Lima,17.0,67.0,193.0
+030205,Huancaray,Apurimac,17.0,53.0,938.0
+030410,Pocohuanca,Apurimac,17.0,60.0,783.0
+030501,Tambobamba,Apurimac,17.0,57.0,7299.0
+030607,Uranmarca,Apurimac,17.0,54.0,1006.0
 030701,Chuquibambilla,Apurimac,17.0,60.0,1386.0
+040109,Mariano Melgar,Arequipa,17.0,66.0,467.0
+040122,Socabaya,Arequipa,17.0,82.0,456.0
+040505,Caylloma,Arequipa,17.0,54.0,1338.0
+040520,Majes,Arequipa,17.0,68.0,880.0
+050108,Quinua,Ayacucho,17.0,55.0,91.0
+050204,Maria Parado de Bellido,Ayacucho,17.0,82.0,69.0
+050620,Santa Ana de Huaycahuacho,Ayacucho,17.0,61.0,338.0
 051010,Huaya,Ayacucho,17.0,54.0,210.0
-120306,Vitoc,Junin,17.0,69.0,189.0
+060902,Chirinos,Cajamarca,17.0,77.0,312.0
+061303,Catache,Cajamarca,17.0,68.0,379.0
+080205,Pomacanchi,Cusco,17.0,74.0,182.0
+080308,Pucyura,Cusco,17.0,74.0,215.0
+080502,Checca,Cusco,17.0,65.0,285.0
+080908,Santa Teresa,Cusco,17.0,74.0,191.0
+080914,Megantoni,Cusco,17.0,74.0,275.0
+080917,Manitea,Cusco,17.0,70.0,424.0
+090702,Acostambo,Huancavelica,17.0,59.0,66.0
 110303,El Ingenio,Ica,17.0,61.0,2907.0
 110305,Vista Alegre,Ica,17.0,66.0,2751.0
-170103,Las Piedras,Madre de Dios,17.0,64.0,67.0
+110506,San Andres,Ica,17.0,74.0,269.0
+120306,Vitoc,Junin,17.0,69.0,189.0
+130605,Huaranchal,La Libertad,17.0,70.0,179.0
+130812,Taurija,La Libertad,17.0,64.0,699.0
+130908,Sartimbamba,La Libertad,17.0,72.0,445.0
+150612,Veintisiete de Noviembre,Lima,17.0,67.0,193.0
+150713,Mariatana,Lima,17.0,80.0,520.0
 151002,Alis,Lima,17.0,58.0,2246.0
-040505,Caylloma,Arequipa,17.0,54.0,1338.0
-060902,Chirinos,Cajamarca,17.0,77.0,312.0
-040122,Socabaya,Arequipa,17.0,82.0,456.0
-061303,Catache,Cajamarca,17.0,68.0,379.0
-040109,Mariano Melgar,Arequipa,17.0,66.0,467.0
-200803,Bernal,Piura,16.0,86.0,252.0
-081206,Cusipata,Cusco,16.0,66.0,307.0
-150505,Chilca,Lima,16.0,63.0,171.0
-080911,Inkawasi,Cusco,16.0,72.0,157.0
-050501,San Miguel,Ayacucho,16.0,65.0,90.0
-120135,Santo Domingo de Acobamba,Junin,16.0,71.0,182.0
+151023,Putinza,Lima,17.0,46.0,771.0
+170103,Las Piedras,Madre de Dios,17.0,64.0,67.0
+190110,Ticlacayan,Pasco,17.0,60.0,570.0
+200105,Catacaos,Piura,17.0,87.0,20.0
+200301,Huancabamba,Piura,17.0,71.0,15.0
+210205,Caminaca,Puno,17.0,73.0,245.0
+210215,Tirapata,Puno,17.0,73.0,319.0
+210702,Cabanilla,Puno,17.0,63.0,205.0
+210710,Vilavila,Puno,17.0,66.0,342.0
+230102,Alto de la Alianza,Tacna,17.0,67.0,737.0
 020903,Bambas,Ancash,16.0,58.0,779.0
-210402,Desaguadero,Puno,16.0,72.0,157.0
-081007,Paccaritambo,Cusco,16.0,78.0,197.0
-131005,Mollepata,La Libertad,16.0,52.0,171.0
-090205,Marcas,Huancavelica,16.0,55.0,42.0
+021904,Cashapampa,Ancash,16.0,60.0,627.0
 030506,Challhuahuacho,Apurimac,16.0,56.0,11947.0
+040113,Pocsi,Arequipa,16.0,64.0,1755.0
+050501,San Miguel,Ayacucho,16.0,65.0,90.0
+050509,Samugari,Ayacucho,16.0,71.0,172.0
+051012,Vilcanchos,Ayacucho,16.0,67.0,434.0
+080101,Cusco,Cusco,16.0,69.0,69.0
 080304,Chinchaypujio,Cusco,16.0,81.0,316.0
 080906,Quellouno,Cusco,16.0,75.0,298.0
-050509,Samugari,Ayacucho,16.0,71.0,172.0
-211102,Cabana,Puno,16.0,70.0,140.0
-080101,Cusco,Cusco,16.0,69.0,69.0
-090506,Locroja,Huancavelica,16.0,63.0,323.0
+080911,Inkawasi,Cusco,16.0,72.0,157.0
+081007,Paccaritambo,Cusco,16.0,78.0,197.0
+081206,Cusipata,Cusco,16.0,66.0,307.0
+090205,Marcas,Huancavelica,16.0,55.0,42.0
 090413,Ticrapo,Huancavelica,16.0,58.0,177.0
-090724,Lambras,Huancavelica,16.0,53.0,106.0
-040113,Pocsi,Arequipa,16.0,64.0,1755.0
-150720,San Juan de Tantaranche,Lima,16.0,64.0,474.0
+090506,Locroja,Huancavelica,16.0,63.0,323.0
+090605,Laramarca,Huancavelica,16.0,76.0,161.0
 090714,Salcabamba,Huancavelica,16.0,56.0,96.0
-150719,San Juan de Iris,Lima,16.0,67.0,536.0
-051012,Vilcanchos,Ayacucho,16.0,67.0,434.0
+090724,Lambras,Huancavelica,16.0,53.0,106.0
+120135,Santo Domingo de Acobamba,Junin,16.0,71.0,182.0
 120902,Ahuac,Junin,16.0,74.0,133.0
+131005,Mollepata,La Libertad,16.0,52.0,171.0
+150505,Chilca,Lima,16.0,63.0,171.0
+150719,San Juan de Iris,Lima,16.0,67.0,536.0
+150720,San Juan de Tantaranche,Lima,16.0,64.0,474.0
 150725,San Pedro de Huancayre,Lima,16.0,70.0,240.0
 170203,Madre de Dios,Madre de Dios,16.0,70.0,225.0
-200410,Yamango,Piura,16.0,89.0,12.0
-090605,Laramarca,Huancavelica,16.0,76.0,161.0
 190208,Vilcabamba,Pasco,16.0,54.0,500.0
-021904,Cashapampa,Ancash,16.0,60.0,627.0
-090504,El Carmen,Huancavelica,15.0,54.0,352.0
-210501,Ilave,Puno,15.0,74.0,118.0
-080915,Kumpirushiato,Cusco,15.0,79.0,402.0
-061109,Niepos,Cajamarca,15.0,54.0,625.0
-210808,Santa Rosa,Puno,15.0,71.0,465.0
-210801,Ayaviri,Puno,15.0,67.0,314.0
+200410,Yamango,Piura,16.0,89.0,12.0
+200803,Bernal,Piura,16.0,86.0,252.0
+210402,Desaguadero,Puno,16.0,72.0,157.0
+211102,Cabana,Puno,16.0,70.0,140.0
+020111,Pira,Ancash,15.0,65.0,685.0
+020602,Acopampa,Ancash,15.0,63.0,502.0
 020701,San Luis,Ancash,15.0,64.0,785.0
-210709,Santa Lucia,Puno,15.0,60.0,250.0
-050512,Union Progreso,Ayacucho,15.0,80.0,152.0
-130902,Chugay,La Libertad,15.0,66.0,302.0
-130610,Paranday,La Libertad,15.0,59.0,70.0
-090311,Santo Tomas de Pata,Huancavelica,15.0,92.0,125.0
-030406,Cotaruse,Apurimac,15.0,58.0,971.0
+021308,Musga,Ancash,15.0,65.0,1114.0
+021705,Llacllin,Ancash,15.0,60.0,662.0
+030307,Sabaino,Apurimac,15.0,57.0,1961.0
 030402,Capaya,Apurimac,15.0,60.0,1067.0
-061103,Calquis,Cajamarca,15.0,63.0,850.0
-120207,Heroinas Toledo,Junin,15.0,69.0,45.0
-110211,Tambo de Mora,Ica,15.0,76.0,352.0
-110401,Palpa,Ica,15.0,68.0,261.0
-151031,Tupe,Lima,15.0,59.0,859.0
-150603,Atavillos Bajo,Lima,15.0,61.0,172.0
+030406,Cotaruse,Apurimac,15.0,58.0,971.0
 040606,Rio Grande,Arequipa,15.0,65.0,1927.0
 040705,Mejia,Arequipa,15.0,66.0,421.0
-050910,Santiago de Paucaray,Ayacucho,15.0,86.0,61.0
-060203,Condebamba,Cajamarca,15.0,59.0,693.0
-180208,Puquina,Moquegua,15.0,56.0,1406.0
-150718,San Damian,Lima,15.0,66.0,440.0
 040809,Tauria,Arequipa,15.0,80.0,785.0
-180302,El Algarrobal,Moquegua,15.0,58.0,11250.0
-050405,Luricocha,Ayacucho,15.0,62.0,94.0
 050112,Socos,Ayacucho,15.0,70.0,108.0
-150509,Mala,Lima,15.0,64.0,292.0
-030307,Sabaino,Apurimac,15.0,57.0,1961.0
-080702,Capacmarca,Cusco,15.0,64.0,1101.0
 050402,Ayahuanco,Ayacucho,15.0,65.0,115.0
-150407,Santa Rosa de Quives,Lima,15.0,85.0,109.0
-021705,Llacllin,Ancash,15.0,60.0,662.0
+050405,Luricocha,Ayacucho,15.0,62.0,94.0
+050512,Union Progreso,Ayacucho,15.0,80.0,152.0
+050801,Pausa,Ayacucho,15.0,54.0,1797.0
+050910,Santiago de Paucaray,Ayacucho,15.0,86.0,61.0
+060102,Asuncion,Cajamarca,15.0,59.0,272.0
+060203,Condebamba,Cajamarca,15.0,59.0,693.0
+061103,Calquis,Cajamarca,15.0,63.0,850.0
+061109,Niepos,Cajamarca,15.0,54.0,625.0
+080606,San Pablo,Cusco,15.0,85.0,157.0
+080702,Capacmarca,Cusco,15.0,64.0,1101.0
+080802,Condoroma,Cusco,15.0,69.0,1777.0
+080915,Kumpirushiato,Cusco,15.0,79.0,402.0
+090311,Santo Tomas de Pata,Huancavelica,15.0,92.0,125.0
 090406,Cocas,Huancavelica,15.0,57.0,288.0
+090504,El Carmen,Huancavelica,15.0,54.0,352.0
+090604,Huayacundo Arma,Huancavelica,15.0,57.0,219.0
+110211,Tambo de Mora,Ica,15.0,76.0,352.0
+110401,Palpa,Ica,15.0,68.0,261.0
+120207,Heroinas Toledo,Junin,15.0,69.0,45.0
+130610,Paranday,La Libertad,15.0,59.0,70.0
+130902,Chugay,La Libertad,15.0,66.0,302.0
+131004,Mollebamba,La Libertad,15.0,52.0,187.0
+150407,Santa Rosa de Quives,Lima,15.0,85.0,109.0
+150509,Mala,Lima,15.0,64.0,292.0
+150603,Atavillos Bajo,Lima,15.0,61.0,172.0
+150718,San Damian,Lima,15.0,66.0,440.0
+151031,Tupe,Lima,15.0,59.0,859.0
+180208,Puquina,Moquegua,15.0,56.0,1406.0
+180302,El Algarrobal,Moquegua,15.0,58.0,11250.0
 190308,Constitucion,Pasco,15.0,58.0,646.0
 200107,Cura Mori,Piura,15.0,70.0,30.0
-090604,Huayacundo Arma,Huancavelica,15.0,57.0,219.0
-080802,Condoroma,Cusco,15.0,69.0,1777.0
-080606,San Pablo,Cusco,15.0,85.0,157.0
 210108,Huata,Puno,15.0,61.0,79.0
-131004,Mollebamba,La Libertad,15.0,52.0,187.0
 210112,Plateria,Puno,15.0,80.0,133.0
-060102,Asuncion,Cajamarca,15.0,59.0,272.0
-050801,Pausa,Ayacucho,15.0,54.0,1797.0
-020602,Acopampa,Ancash,15.0,63.0,502.0
-020111,Pira,Ancash,15.0,65.0,685.0
-021308,Musga,Ancash,15.0,65.0,1114.0
+210501,Ilave,Puno,15.0,74.0,118.0
+210709,Santa Lucia,Puno,15.0,60.0,250.0
+210801,Ayaviri,Puno,15.0,67.0,314.0
+210808,Santa Rosa,Puno,15.0,71.0,465.0
 230301,Locumba,Tacna,15.0,49.0,29790.0
-230403,Estique,Tacna,14.0,86.0,1049.0
+021008,Huantar,Ancash,14.0,55.0,5890.0
+021010,Paucas,Ancash,14.0,52.0,4803.0
 021011,Ponto,Ancash,14.0,52.0,8547.0
-200404,La Matanza,Piura,14.0,81.0,15.0
-080907,Kimbiri,Cusco,14.0,76.0,299.0
 030210,Pampachiri,Apurimac,14.0,57.0,1438.0
-090608,Querco,Huancavelica,14.0,62.0,531.0
-130802,Buldibuyo,La Libertad,14.0,61.0,1490.0
-120909,Yanacancha,Junin,14.0,89.0,99.0
-120502,Carhuamayo,Junin,14.0,76.0,139.0
-060201,Cajabamba,Cajamarca,14.0,67.0,494.0
+030412,Sañayca,Apurimac,14.0,59.0,759.0
+030611,Los Chankas,Apurimac,14.0,59.0,1408.0
+030711,Turpay,Apurimac,14.0,61.0,1389.0
 040110,Miraflores,Arequipa,14.0,63.0,318.0
 040115,Quequeña,Arequipa,14.0,69.0,1722.0
-180207,Matalaque,Moquegua,14.0,82.0,892.0
+040123,Tiabaya,Arequipa,14.0,69.0,2557.0
+040208,Samuel Pastor,Arequipa,14.0,76.0,584.0
+040517,Tisco,Arequipa,14.0,59.0,1331.0
+050110,San Juan Bautista,Ayacucho,14.0,80.0,72.0
 050304,Santiago de Lucanamarca,Ayacucho,14.0,72.0,104.0
 050408,Llochegua,Ayacucho,14.0,80.0,270.0
-190304,Palcazu,Pasco,14.0,63.0,386.0
-030412,Sañayca,Apurimac,14.0,59.0,759.0
+050808,San Javier de Alpabamba,Ayacucho,14.0,54.0,2322.0
+060201,Cajabamba,Cajamarca,14.0,67.0,494.0
+060601,Cutervo,Cajamarca,14.0,70.0,207.0
+060903,Huarango,Cajamarca,14.0,80.0,361.0
+080107,Saylla,Cusco,14.0,83.0,243.0
+080907,Kimbiri,Cusco,14.0,76.0,299.0
+080909,Vilcabamba,Cusco,14.0,77.0,264.0
+081104,Colquepata,Cusco,14.0,72.0,255.0
+090608,Querco,Huancavelica,14.0,62.0,531.0
+110403,Rio Grande,Ica,14.0,69.0,269.0
+120203,Andamarca,Junin,14.0,87.0,176.0
+120422,Paca,Junin,14.0,56.0,220.0
+120502,Carhuamayo,Junin,14.0,76.0,139.0
+120909,Yanacancha,Junin,14.0,89.0,99.0
+130802,Buldibuyo,La Libertad,14.0,61.0,1490.0
 150515,Santa Cruz de Flores,Lima,14.0,79.0,157.0
 150609,San Miguel de Acos,Lima,14.0,59.0,205.0
-050110,San Juan Bautista,Ayacucho,14.0,80.0,72.0
-040517,Tisco,Arequipa,14.0,59.0,1331.0
-120422,Paca,Junin,14.0,56.0,220.0
-040123,Tiabaya,Arequipa,14.0,69.0,2557.0
-030711,Turpay,Apurimac,14.0,61.0,1389.0
-030611,Los Chankas,Apurimac,14.0,59.0,1408.0
-080107,Saylla,Cusco,14.0,83.0,243.0
-040208,Samuel Pastor,Arequipa,14.0,76.0,584.0
-060903,Huarango,Cajamarca,14.0,80.0,361.0
-081104,Colquepata,Cusco,14.0,72.0,255.0
-230203,Camilaca,Tacna,14.0,58.0,2451.0
-050808,San Javier de Alpabamba,Ayacucho,14.0,54.0,2322.0
-021010,Paucas,Ancash,14.0,52.0,4803.0
-021008,Huantar,Ancash,14.0,55.0,5890.0
-080909,Vilcabamba,Cusco,14.0,77.0,264.0
+180207,Matalaque,Moquegua,14.0,82.0,892.0
+190304,Palcazu,Pasco,14.0,63.0,386.0
+200404,La Matanza,Piura,14.0,81.0,15.0
 210802,Antauta,Puno,14.0,70.0,2024.0
-120203,Andamarca,Junin,14.0,87.0,176.0
-110403,Rio Grande,Ica,14.0,69.0,269.0
-060601,Cutervo,Cajamarca,14.0,70.0,207.0
-190306,Puerto Bermudez,Pasco,13.0,61.0,671.0
-060106,Jesus,Cajamarca,13.0,85.0,444.0
-050502,Anco,Ayacucho,13.0,77.0,97.0
-090203,Anta,Huancavelica,13.0,81.0,56.0
-090611,San Francisco de Sangayaico,Huancavelica,13.0,73.0,413.0
-080801,Espinar,Cusco,13.0,73.0,1511.0
-080602,Checacupe,Cusco,13.0,83.0,217.0
+230203,Camilaca,Tacna,14.0,58.0,2451.0
+230403,Estique,Tacna,14.0,86.0,1049.0
+020904,Cusca,Ancash,13.0,60.0,890.0
+021003,Cajay,Ancash,13.0,53.0,8808.0
+021004,Chavin de Huantar,Ancash,13.0,67.0,8494.0
 021805,Moro,Ancash,13.0,71.0,761.0
 030102,Chacoche,Apurimac,13.0,59.0,1507.0
-210204,Asillo,Puno,13.0,78.0,399.0
+040114,Polobaya,Arequipa,13.0,56.0,905.0
+040402,Andagua,Arequipa,13.0,56.0,1013.0
+040607,Salamanca,Arequipa,13.0,73.0,1040.0
+050502,Anco,Ayacucho,13.0,77.0,97.0
 050504,Chilcas,Ayacucho,13.0,69.0,76.0
 050614,Saisa,Ayacucho,13.0,62.0,547.0
-220704,Pilluana,San Martin,13.0,99.0,23.0
-210601,Huancane,Puno,13.0,76.0,153.0
-081205,Ccatca,Cusco,13.0,74.0,319.0
-110206,Grocio Prado,Ica,13.0,80.0,377.0
-040114,Polobaya,Arequipa,13.0,56.0,905.0
-120426,Pomacancha,Junin,13.0,65.0,135.0
-040402,Andagua,Arequipa,13.0,56.0,1013.0
-151015,Huangascar,Lima,13.0,67.0,564.0
-080108,Wanchaq,Cusco,13.0,89.0,31.0
-060806,Las Pirias,Cajamarca,13.0,73.0,302.0
-151008,Catahuasi,Lima,13.0,83.0,561.0
-021003,Cajay,Ancash,13.0,53.0,8808.0
-211101,Juliaca,Puno,13.0,70.0,78.0
-020904,Cusca,Ancash,13.0,60.0,890.0
-081103,Challabamba,Cusco,13.0,77.0,339.0
-090407,Huachos,Huancavelica,13.0,53.0,218.0
-021004,Chavin de Huantar,Ancash,13.0,67.0,8494.0
-120406,Curicaca,Junin,13.0,63.0,225.0
-080918,Union Ashaninka,Cusco,13.0,77.0,478.0
-061003,Eduardo Villanueva,Cajamarca,13.0,79.0,243.0
-120212,Nueve de Julio,Junin,13.0,90.0,130.0
-150707,Huachupampa,Lima,13.0,86.0,376.0
-080207,Sangarara,Cusco,13.0,70.0,232.0
-180211,Yunga,Moquegua,13.0,63.0,1061.0
 051008,Huamanquiquia,Ayacucho,13.0,59.0,257.0
-180202,Chojata,Moquegua,13.0,80.0,582.0
-180102,Carumas,Moquegua,13.0,56.0,3996.0
-040607,Salamanca,Arequipa,13.0,73.0,1040.0
+060106,Jesus,Cajamarca,13.0,85.0,444.0
+060408,Conchan,Cajamarca,13.0,62.0,246.0
+060410,Lajas,Cajamarca,13.0,74.0,368.0
+060806,Las Pirias,Cajamarca,13.0,73.0,302.0
+061003,Eduardo Villanueva,Cajamarca,13.0,79.0,243.0
+080108,Wanchaq,Cusco,13.0,89.0,31.0
+080207,Sangarara,Cusco,13.0,70.0,232.0
+080602,Checacupe,Cusco,13.0,83.0,217.0
+080801,Espinar,Cusco,13.0,73.0,1511.0
+080918,Union Ashaninka,Cusco,13.0,77.0,478.0
+081103,Challabamba,Cusco,13.0,77.0,339.0
+081205,Ccatca,Cusco,13.0,74.0,319.0
+090203,Anta,Huancavelica,13.0,81.0,56.0
+090407,Huachos,Huancavelica,13.0,53.0,218.0
+090611,San Francisco de Sangayaico,Huancavelica,13.0,73.0,413.0
+110206,Grocio Prado,Ica,13.0,80.0,377.0
+120212,Nueve de Julio,Junin,13.0,90.0,130.0
+120406,Curicaca,Junin,13.0,63.0,225.0
+120426,Pomacancha,Junin,13.0,65.0,135.0
+120803,Huay-Huay,Junin,13.0,50.0,8140.0
+120809,Suitucancha,Junin,13.0,55.0,9805.0
 150503,Calango,Lima,13.0,62.0,136.0
 150611,Sumbilca,Lima,13.0,60.0,393.0
-060410,Lajas,Cajamarca,13.0,74.0,368.0
-120809,Suitucancha,Junin,13.0,55.0,9805.0
-060408,Conchan,Cajamarca,13.0,62.0,246.0
-120803,Huay-Huay,Junin,13.0,50.0,8140.0
-030207,Kishuara,Apurimac,12.0,68.0,656.0
-061307,Pulan,Cajamarca,12.0,67.0,233.0
-090510,Pachamarca,Huancavelica,12.0,58.0,364.0
-211201,Sandia,Puno,12.0,71.0,415.0
-130611,Salpo,La Libertad,12.0,78.0,111.0
-230105,Inclan,Tacna,12.0,70.0,2060.0
-090114,Palca,Huancavelica,12.0,63.0,107.0
-081006,Omacha,Cusco,12.0,78.0,289.0
-090502,Anco,Huancavelica,12.0,70.0,447.0
-081210,Ocongate,Cusco,12.0,82.0,298.0
-210902,Conima,Puno,12.0,84.0,126.0
-081003,Ccapi,Cusco,12.0,76.0,195.0
-030714,Curasco,Apurimac,12.0,63.0,1718.0
-030708,Progreso,Apurimac,12.0,52.0,2080.0
-040407,Huancarqui,Arequipa,12.0,74.0,541.0
-080913,Villa Kintiarina,Cusco,12.0,82.0,488.0
-110304,Marcona,Ica,12.0,59.0,4770.0
-130402,Pacanga,La Libertad,12.0,77.0,80.0
-230402,Heroes Albarracin,Tacna,12.0,68.0,2070.0
-020305,Mirgas,Ancash,12.0,65.0,810.0
+150707,Huachupampa,Lima,13.0,86.0,376.0
+151008,Catahuasi,Lima,13.0,83.0,561.0
+151015,Huangascar,Lima,13.0,67.0,564.0
+180102,Carumas,Moquegua,13.0,56.0,3996.0
+180202,Chojata,Moquegua,13.0,80.0,582.0
+180211,Yunga,Moquegua,13.0,63.0,1061.0
+190306,Puerto Bermudez,Pasco,13.0,61.0,671.0
+210204,Asillo,Puno,13.0,78.0,399.0
+210601,Huancane,Puno,13.0,76.0,153.0
+211101,Juliaca,Puno,13.0,70.0,78.0
+220704,Pilluana,San Martin,13.0,99.0,23.0
 020102,Cochabamba,Ancash,12.0,57.0,877.0
-090304,Ccochaccasa,Huancavelica,12.0,68.0,329.0
+020305,Mirgas,Ancash,12.0,65.0,810.0
 021203,Huata,Ancash,12.0,52.0,640.0
-090208,Rosario,Huancavelica,12.0,74.0,78.0
-200608,Salitral,Piura,12.0,88.0,13.0
-060104,Cospan,Cajamarca,12.0,76.0,353.0
-130201,Ascope,La Libertad,12.0,66.0,61.0
-050608,Laramate,Ayacucho,12.0,68.0,531.0
-050705,Pullo,Ayacucho,12.0,86.0,186.0
-130703,Jequetepeque,La Libertad,12.0,68.0,54.0
-090610,San Antonio de Cusicancha,Huancavelica,12.0,71.0,249.0
+030207,Kishuara,Apurimac,12.0,68.0,656.0
 030306,Pachaconas,Apurimac,12.0,66.0,1628.0
-051007,Colca,Ayacucho,12.0,86.0,211.0
-090717,Surcubamba,Huancavelica,12.0,70.0,114.0
 030403,Caraybamba,Apurimac,12.0,55.0,645.0
+030708,Progreso,Apurimac,12.0,52.0,2080.0
+030709,San Antonio,Apurimac,12.0,70.0,990.0
+030714,Curasco,Apurimac,12.0,63.0,1718.0
+040407,Huancarqui,Arequipa,12.0,74.0,541.0
+040410,Pampacolca,Arequipa,12.0,57.0,375.0
 050201,Cangallo,Ayacucho,12.0,76.0,91.0
 050205,Paras,Ayacucho,12.0,78.0,108.0
-150405,Lachaqui,Lima,12.0,88.0,167.0
 050303,Sacsamarca,Ayacucho,12.0,81.0,93.0
-080203,Acos,Cusco,12.0,68.0,175.0
-150404,Huaros,Lima,12.0,72.0,154.0
+050608,Laramate,Ayacucho,12.0,68.0,531.0
+050705,Pullo,Ayacucho,12.0,86.0,186.0
+051007,Colca,Ayacucho,12.0,86.0,211.0
+060104,Cospan,Cajamarca,12.0,76.0,353.0
 060413,Paccha,Cajamarca,12.0,70.0,289.0
+061307,Pulan,Cajamarca,12.0,67.0,233.0
+080203,Acos,Cusco,12.0,68.0,175.0
+080913,Villa Kintiarina,Cusco,12.0,82.0,488.0
+081003,Ccapi,Cusco,12.0,76.0,195.0
+081006,Omacha,Cusco,12.0,78.0,289.0
+081210,Ocongate,Cusco,12.0,82.0,298.0
+090114,Palca,Huancavelica,12.0,63.0,107.0
+090208,Rosario,Huancavelica,12.0,74.0,78.0
+090304,Ccochaccasa,Huancavelica,12.0,68.0,329.0
+090502,Anco,Huancavelica,12.0,70.0,447.0
+090510,Pachamarca,Huancavelica,12.0,58.0,364.0
+090610,San Antonio de Cusicancha,Huancavelica,12.0,71.0,249.0
+090717,Surcubamba,Huancavelica,12.0,70.0,114.0
+110304,Marcona,Ica,12.0,59.0,4770.0
+120205,Cochas,Junin,12.0,59.0,193.0
 120412,Julcan,Junin,12.0,65.0,164.0
+130201,Ascope,La Libertad,12.0,66.0,61.0
+130402,Pacanga,La Libertad,12.0,77.0,80.0
+130611,Salpo,La Libertad,12.0,78.0,111.0
+130703,Jequetepeque,La Libertad,12.0,68.0,54.0
+150404,Huaros,Lima,12.0,72.0,154.0
+150405,Lachaqui,Lima,12.0,88.0,167.0
 150705,Chicla,Lima,12.0,60.0,1901.0
 150712,Laraos,Lima,12.0,78.0,397.0
-120205,Cochas,Junin,12.0,59.0,193.0
-030709,San Antonio,Apurimac,12.0,70.0,990.0
-040410,Pampacolca,Arequipa,12.0,57.0,375.0
-210201,Azangaro,Puno,11.0,77.0,281.0
-090701,Pampas,Huancavelica,11.0,67.0,55.0
-200307,Sondor,Piura,11.0,79.0,18.0
-200604,Lancones,Piura,11.0,79.0,28.0
-080903,Huayopata,Cusco,11.0,86.0,156.0
-050109,San Jose de Ticllas,Ayacucho,11.0,91.0,157.0
-021408,San Cristobal de Rajan,Ancash,11.0,72.0,921.0
-130109,Salaverry,La Libertad,11.0,70.0,124.0
+200608,Salitral,Piura,12.0,88.0,13.0
+210902,Conima,Puno,12.0,84.0,126.0
+211201,Sandia,Puno,12.0,71.0,415.0
+230105,Inclan,Tacna,12.0,70.0,2060.0
+230402,Heroes Albarracin,Tacna,12.0,68.0,2070.0
 020303,Chaccho,Ancash,11.0,75.0,836.0
-211303,Copani,Puno,11.0,77.0,147.0
-230303,Ite,Tacna,11.0,64.0,21219.0
+021408,San Cristobal de Rajan,Ancash,11.0,72.0,921.0
 021410,Santiago de Chilcas,Ancash,11.0,56.0,1468.0
 021501,Cabana,Ancash,11.0,65.0,378.0
 030103,Circa,Apurimac,11.0,57.0,1643.0
-210102,Acora,Puno,11.0,85.0,114.0
-210115,Vilque,Puno,11.0,75.0,195.0
-090716,San Marcos de Rocchac,Huancavelica,11.0,78.0,58.0
-110207,Pueblo Nuevo,Ica,11.0,75.0,347.0
-061107,Llapa,Cajamarca,11.0,61.0,1491.0
-061106,La Florida,Cajamarca,11.0,70.0,520.0
-180203,Coalaque,Moquegua,11.0,67.0,834.0
-180205,La Capilla,Moquegua,11.0,64.0,2161.0
-150708,Huanza,Lima,11.0,60.0,393.0
-120429,San Pedro de Chunan,Junin,11.0,96.0,126.0
-120428,San Lorenzo,Junin,11.0,78.0,105.0
-150608,Pacaraos,Lima,11.0,59.0,381.0
 030416,Toraya,Apurimac,11.0,56.0,707.0
-200207,Paimas,Piura,11.0,82.0,14.0
-101004,Queropalca,Huanuco,11.0,70.0,63.0
-110102,La Tinguiña,Ica,11.0,69.0,221.0
-080202,Acopia,Cusco,11.0,84.0,201.0
-090711,Pazos,Huancavelica,11.0,73.0,48.0
-080404,Lares,Cusco,11.0,77.0,414.0
-120121,Huayucachi,Junin,11.0,78.0,127.0
-120104,Carhuacallanga,Junin,11.0,80.0,60.0
-151026,San Joaquin,Lima,11.0,93.0,211.0
-151027,San Pedro de Pilas,Lima,11.0,94.0,205.0
-170202,Fitzcarrald,Madre de Dios,11.0,63.0,307.0
-151033,Vitis,Lima,11.0,76.0,143.0
+050109,San Jose de Ticllas,Ayacucho,11.0,91.0,157.0
 060901,San Ignacio,Cajamarca,11.0,78.0,290.0
 060906,San Jose de Lourdes,Cajamarca,11.0,70.0,363.0
-110113,Tate,Ica,11.0,79.0,293.0
-151013,Huampara,Lima,11.0,83.0,275.0
-090310,San Antonio de Antaparco,Huancavelica,11.0,79.0,98.0
-210307,Ituata,Puno,11.0,75.0,1108.0
+061106,La Florida,Cajamarca,11.0,70.0,520.0
+061107,Llapa,Cajamarca,11.0,61.0,1491.0
 061112,Tongod,Cajamarca,11.0,58.0,617.0
-090112,Moya,Huancavelica,11.0,67.0,75.0
+080202,Acopia,Cusco,11.0,84.0,201.0
+080404,Lares,Cusco,11.0,77.0,414.0
+080903,Huayopata,Cusco,11.0,86.0,156.0
 090105,Cuenca,Huancavelica,11.0,68.0,79.0
+090112,Moya,Huancavelica,11.0,67.0,75.0
+090310,San Antonio de Antaparco,Huancavelica,11.0,79.0,98.0
+090701,Pampas,Huancavelica,11.0,67.0,55.0
+090711,Pazos,Huancavelica,11.0,73.0,48.0
+090716,San Marcos de Rocchac,Huancavelica,11.0,78.0,58.0
+101004,Queropalca,Huanuco,11.0,70.0,63.0
+110102,La Tinguiña,Ica,11.0,69.0,221.0
+110113,Tate,Ica,11.0,79.0,293.0
+110207,Pueblo Nuevo,Ica,11.0,75.0,347.0
+120104,Carhuacallanga,Junin,11.0,80.0,60.0
+120121,Huayucachi,Junin,11.0,78.0,127.0
+120428,San Lorenzo,Junin,11.0,78.0,105.0
+120429,San Pedro de Chunan,Junin,11.0,96.0,126.0
+130109,Salaverry,La Libertad,11.0,70.0,124.0
+150608,Pacaraos,Lima,11.0,59.0,381.0
+150708,Huanza,Lima,11.0,60.0,393.0
+151013,Huampara,Lima,11.0,83.0,275.0
+151026,San Joaquin,Lima,11.0,93.0,211.0
+151027,San Pedro de Pilas,Lima,11.0,94.0,205.0
+151033,Vitis,Lima,11.0,76.0,143.0
+170202,Fitzcarrald,Madre de Dios,11.0,63.0,307.0
+180203,Coalaque,Moquegua,11.0,67.0,834.0
+180205,La Capilla,Moquegua,11.0,64.0,2161.0
+200207,Paimas,Piura,11.0,82.0,14.0
+200307,Sondor,Piura,11.0,79.0,18.0
+200604,Lancones,Piura,11.0,79.0,28.0
+210102,Acora,Puno,11.0,85.0,114.0
+210115,Vilque,Puno,11.0,75.0,195.0
+210201,Azangaro,Puno,11.0,77.0,281.0
+210307,Ituata,Puno,11.0,75.0,1108.0
 210805,Macari,Puno,11.0,78.0,450.0
-230111,La Yarada los Palos,Tacna,10.0,74.0,3327.0
-020803,Comandante Noel,Ancash,10.0,66.0,698.0
-081212,Quiquijana,Cusco,10.0,83.0,289.0
-210306,Crucero,Puno,10.0,70.0,405.0
-090119,Huando,Huancavelica,10.0,73.0,110.0
-090402,Arma,Huancavelica,10.0,72.0,203.0
-090511,Cosme,Huancavelica,10.0,64.0,280.0
+211303,Copani,Puno,11.0,77.0,147.0
+230303,Ite,Tacna,11.0,64.0,21219.0
+020205,Succha,Ancash,10.0,64.0,1243.0
 020301,Llamellin,Ancash,10.0,64.0,706.0
-050904,Chilcayoc,Ayacucho,10.0,91.0,46.0
-040513,Madrigal,Arequipa,10.0,75.0,802.0
-150902,Andajes,Lima,10.0,80.0,417.0
+020510,Huayllacayan,Ancash,10.0,58.0,1039.0
+020511,La Primavera,Ancash,10.0,68.0,1322.0
+020803,Comandante Noel,Ancash,10.0,66.0,698.0
+021907,Quiches,Ancash,10.0,76.0,505.0
+022002,Cascapara,Ancash,10.0,61.0,409.0
 040105,Characato,Arequipa,10.0,79.0,848.0
-110108,Salas,Ica,10.0,76.0,503.0
-120409,Huaripampa,Junin,10.0,71.0,115.0
+040206,Ocoña,Arequipa,10.0,83.0,534.0
 040305,Bella Union,Arequipa,10.0,70.0,1712.0
-210303,Ayapata,Puno,10.0,68.0,825.0
-081005,Huanoquite,Cusco,10.0,78.0,258.0
+040513,Madrigal,Arequipa,10.0,75.0,802.0
+040608,Yanaquihua,Arequipa,10.0,66.0,1678.0
+040804,Huaynacotas,Arequipa,10.0,65.0,750.0
+040807,Quechualla,Arequipa,10.0,73.0,1077.0
+050604,Carmen Salcedo,Ayacucho,10.0,88.0,105.0
+050621,Santa Lucia,Ayacucho,10.0,72.0,729.0
+050904,Chilcayoc,Ayacucho,10.0,91.0,46.0
+050907,Paico,Ayacucho,10.0,83.0,69.0
+051002,Alcamenca,Ayacucho,10.0,69.0,276.0
+060304,Huasmin,Cajamarca,10.0,68.0,1090.0
+060306,Jose Galvez,Cajamarca,10.0,80.0,496.0
+060415,Querocoto,Cajamarca,10.0,80.0,371.0
 061108,Nanchoc,Cajamarca,10.0,54.0,832.0
 061310,Uticyacu,Cajamarca,10.0,72.0,501.0
-120108,Chongos Alto,Junin,10.0,85.0,96.0
-040206,Ocoña,Arequipa,10.0,83.0,534.0
-120126,Pucara,Junin,10.0,82.0,149.0
-120122,Ingenio,Junin,10.0,88.0,114.0
-050604,Carmen Salcedo,Ayacucho,10.0,88.0,105.0
-090704,Ahuaycha,Huancavelica,10.0,75.0,65.0
 080305,Huarocondo,Cusco,10.0,79.0,200.0
-190303,Huancabamba,Pasco,10.0,71.0,341.0
-040608,Yanaquihua,Arequipa,10.0,66.0,1678.0
 080805,Pallpata,Cusco,10.0,81.0,1726.0
-060306,Jose Galvez,Cajamarca,10.0,80.0,496.0
-060304,Huasmin,Cajamarca,10.0,68.0,1090.0
-040807,Quechualla,Arequipa,10.0,73.0,1077.0
-040804,Huaynacotas,Arequipa,10.0,65.0,750.0
-060415,Querocoto,Cajamarca,10.0,80.0,371.0
-110104,Ocucaje,Ica,10.0,80.0,524.0
+081005,Huanoquite,Cusco,10.0,78.0,258.0
+081203,Camanti,Cusco,10.0,75.0,296.0
+081207,Huaro,Cusco,10.0,80.0,239.0
+081212,Quiquijana,Cusco,10.0,83.0,289.0
+090119,Huando,Huancavelica,10.0,73.0,110.0
+090309,Julcamarca,Huancavelica,10.0,78.0,69.0
+090402,Arma,Huancavelica,10.0,72.0,203.0
+090511,Cosme,Huancavelica,10.0,64.0,280.0
+090704,Ahuaycha,Huancavelica,10.0,75.0,65.0
 090710,Ñahuimpuquio,Huancavelica,10.0,72.0,63.0
 090720,Andaymarca,Huancavelica,10.0,71.0,105.0
 101001,Jesus,Huanuco,10.0,73.0,47.0
-051002,Alcamenca,Ayacucho,10.0,69.0,276.0
-050907,Paico,Ayacucho,10.0,83.0,69.0
+110104,Ocucaje,Ica,10.0,80.0,524.0
+110108,Salas,Ica,10.0,76.0,503.0
 110203,Chavin,Ica,10.0,61.0,4720.0
-081203,Camanti,Cusco,10.0,75.0,296.0
-200507,Vichayal,Piura,10.0,83.0,22.0
-200502,Amotape,Piura,10.0,81.0,19.0
-050621,Santa Lucia,Ayacucho,10.0,72.0,729.0
-022002,Cascapara,Ancash,10.0,61.0,409.0
-021907,Quiches,Ancash,10.0,76.0,505.0
+120108,Chongos Alto,Junin,10.0,85.0,96.0
+120122,Ingenio,Junin,10.0,88.0,114.0
+120126,Pucara,Junin,10.0,82.0,149.0
+120409,Huaripampa,Junin,10.0,71.0,115.0
+150902,Andajes,Lima,10.0,80.0,417.0
+190303,Huancabamba,Pasco,10.0,71.0,341.0
 200308,Sondorillo,Piura,10.0,78.0,18.0
+200502,Amotape,Piura,10.0,81.0,19.0
+200507,Vichayal,Piura,10.0,83.0,22.0
 200805,Vice,Piura,10.0,88.0,212.0
-020511,La Primavera,Ancash,10.0,68.0,1322.0
-020205,Succha,Ancash,10.0,64.0,1243.0
-020510,Huayllacayan,Ancash,10.0,58.0,1039.0
-090309,Julcamarca,Huancavelica,10.0,78.0,69.0
-081207,Huaro,Cusco,10.0,80.0,239.0
-080307,Mollepata,Cusco,9.0,81.0,172.0
-230109,Sama,Tacna,9.0,79.0,3375.0
-230106,Pachia,Tacna,9.0,73.0,1818.0
-040412,Uñon,Arequipa,9.0,67.0,926.0
-060811,San Jose del Alto,Cajamarca,9.0,87.0,324.0
-230110,Coronel Gregorio Albarracin Lanchipa,Tacna,9.0,86.0,1141.0
-230201,Candarave,Tacna,9.0,76.0,1562.0
-090103,Acoria,Huancavelica,9.0,85.0,99.0
-230204,Curibaya,Tacna,9.0,69.0,2363.0
-060802,Bellavista,Cajamarca,9.0,81.0,255.0
-090201,Acobamba,Huancavelica,9.0,86.0,52.0
-061202,San Bernardino,Cajamarca,9.0,72.0,1215.0
-220803,Elias Soplin Vargas,San Martin,9.0,93.0,13.0
-210502,Capazo,Puno,9.0,93.0,119.0
-130604,Charat,La Libertad,9.0,81.0,133.0
-090115,Pilchaca,Huancavelica,9.0,80.0,96.0
-050804,Lampa,Ayacucho,9.0,70.0,2482.0
-021005,Huacachi,Ancash,9.0,70.0,9458.0
-211003,Pedro Vilca Apaza,Puno,9.0,71.0,422.0
-080808,Alto Pichigua,Cusco,9.0,85.0,1033.0
-130805,Huaylillas,La Libertad,9.0,69.0,1182.0
-030401,Chalhuanca,Apurimac,9.0,65.0,972.0
-030214,San Miguel de Chaccrampa,Apurimac,9.0,56.0,1468.0
-021905,Chingalpo,Ancash,9.0,74.0,288.0
-200801,Sechura,Piura,9.0,87.0,368.0
-130110,Simbal,La Libertad,9.0,73.0,78.0
-022006,Ranrahirca,Ancash,9.0,65.0,370.0
+210303,Ayapata,Puno,10.0,68.0,825.0
+210306,Crucero,Puno,10.0,70.0,405.0
+230111,La Yarada los Palos,Tacna,10.0,74.0,3327.0
 020302,Aczo,Ancash,9.0,66.0,408.0
 020505,Cajacay,Ancash,9.0,70.0,1097.0
-081106,Kosñipata,Cusco,9.0,89.0,594.0
-230406,Susapaya,Tacna,9.0,69.0,1585.0
+021005,Huacachi,Ancash,9.0,70.0,9458.0
 021708,Pararin,Ancash,9.0,70.0,2022.0
-050410,Uchuraccay,Ayacucho,9.0,76.0,197.0
-050107,Pacaycasa,Ayacucho,9.0,92.0,135.0
+021905,Chingalpo,Ancash,9.0,74.0,288.0
 021908,Ragash,Ancash,9.0,79.0,421.0
-150706,Cuenca,Lima,9.0,88.0,392.0
-050412,Chaca,Ayacucho,9.0,89.0,141.0
-050113,Tambillo,Ayacucho,9.0,84.0,103.0
-080204,Mosoc Llacta,Cusco,9.0,84.0,327.0
-110106,Parcona,Ica,9.0,84.0,206.0
-150610,Santa Cruz de Andamarca,Lima,9.0,69.0,219.0
-080707,Quiñota,Cusco,9.0,75.0,1626.0
+022006,Ranrahirca,Ancash,9.0,65.0,370.0
+030214,San Miguel de Chaccrampa,Apurimac,9.0,56.0,1468.0
+030401,Chalhuanca,Apurimac,9.0,65.0,972.0
 030606,Ongoy,Apurimac,9.0,69.0,798.0
-050909,San Salvador de Quije,Ayacucho,9.0,76.0,88.0
-150723,San Mateo de Otao,Lima,9.0,79.0,352.0
-060504,Guzmango,Cajamarca,9.0,77.0,311.0
 040108,La Joya,Arequipa,9.0,81.0,1531.0
-080708,Velille,Cusco,9.0,73.0,2603.0
-090721,Roble,Huancavelica,9.0,80.0,81.0
+040412,Uñon,Arequipa,9.0,67.0,926.0
+050107,Pacaycasa,Ayacucho,9.0,92.0,135.0
+050113,Tambillo,Ayacucho,9.0,84.0,103.0
+050410,Uchuraccay,Ayacucho,9.0,76.0,197.0
+050412,Chaca,Ayacucho,9.0,89.0,141.0
+050804,Lampa,Ayacucho,9.0,70.0,2482.0
+050909,San Salvador de Quije,Ayacucho,9.0,76.0,88.0
+060504,Guzmango,Cajamarca,9.0,77.0,311.0
+060802,Bellavista,Cajamarca,9.0,81.0,255.0
 060805,Huabal,Cajamarca,9.0,79.0,427.0
-150504,Cerro Azul,Lima,9.0,91.0,213.0
+060811,San Jose del Alto,Cajamarca,9.0,87.0,324.0
+061202,San Bernardino,Cajamarca,9.0,72.0,1215.0
+080204,Mosoc Llacta,Cusco,9.0,84.0,327.0
+080307,Mollepata,Cusco,9.0,81.0,172.0
+080707,Quiñota,Cusco,9.0,75.0,1626.0
+080708,Velille,Cusco,9.0,73.0,2603.0
 080806,Pichigua,Cusco,9.0,78.0,1226.0
-131003,Cachicadan,La Libertad,8.0,84.0,170.0
-130503,Carabamba,La Libertad,8.0,96.0,105.0
-130614,Usquil,La Libertad,8.0,91.0,132.0
-051106,Independencia,Ayacucho,8.0,92.0,67.0
+080808,Alto Pichigua,Cusco,9.0,85.0,1033.0
+081106,Kosñipata,Cusco,9.0,89.0,594.0
+090103,Acoria,Huancavelica,9.0,85.0,99.0
+090115,Pilchaca,Huancavelica,9.0,80.0,96.0
+090201,Acobamba,Huancavelica,9.0,86.0,52.0
+090721,Roble,Huancavelica,9.0,80.0,81.0
+110106,Parcona,Ica,9.0,84.0,206.0
+130110,Simbal,La Libertad,9.0,73.0,78.0
+130604,Charat,La Libertad,9.0,81.0,133.0
+130805,Huaylillas,La Libertad,9.0,69.0,1182.0
+150504,Cerro Azul,Lima,9.0,91.0,213.0
+150610,Santa Cruz de Andamarca,Lima,9.0,69.0,219.0
+150706,Cuenca,Lima,9.0,88.0,392.0
+150723,San Mateo de Otao,Lima,9.0,79.0,352.0
+200801,Sechura,Piura,9.0,87.0,368.0
+210502,Capazo,Puno,9.0,93.0,119.0
+211003,Pedro Vilca Apaza,Puno,9.0,71.0,422.0
+220803,Elias Soplin Vargas,San Martin,9.0,93.0,13.0
+230106,Pachia,Tacna,9.0,73.0,1818.0
+230109,Sama,Tacna,9.0,79.0,3375.0
+230110,Coronel Gregorio Albarracin Lanchipa,Tacna,9.0,86.0,1141.0
+230201,Candarave,Tacna,9.0,76.0,1562.0
+230204,Curibaya,Tacna,9.0,69.0,2363.0
+230406,Susapaya,Tacna,9.0,69.0,1585.0
 021602,Huayllan,Ancash,8.0,78.0,481.0
-200802,Bellavista de la Union,Piura,8.0,79.0,166.0
-060419,Chalamarca,Cajamarca,8.0,81.0,268.0
-110208,San Juan de Yanac,Ica,8.0,72.0,2046.0
-090707,Huachocolpa,Huancavelica,8.0,86.0,99.0
-060405,Chimban,Cajamarca,8.0,76.0,235.0
-040802,Alca,Arequipa,8.0,94.0,657.0
-080607,San Pedro,Cusco,8.0,82.0,109.0
-060406,Choropampa,Cajamarca,8.0,72.0,268.0
-150304,Huancapon,Lima,8.0,78.0,205.0
-130403,Pueblo Nuevo,La Libertad,8.0,82.0,77.0
-061104,Catilluc,Cajamarca,8.0,69.0,953.0
-180204,Ichuña,Moquegua,8.0,70.0,2172.0
-190105,Ninacaca,Pasco,8.0,71.0,939.0
-060809,Sallique,Cajamarca,8.0,74.0,386.0
 040203,Mariano Nicolas Valcarcel,Arequipa,8.0,90.0,1036.0
 040207,Quilca,Arequipa,8.0,74.0,732.0
 040507,Huambo,Arequipa,8.0,75.0,738.0
-151029,Tauripampa,Lima,8.0,78.0,760.0
-120112,Colca,Junin,8.0,92.0,65.0
+040802,Alca,Arequipa,8.0,94.0,657.0
+051106,Independencia,Ayacucho,8.0,92.0,67.0
+060405,Chimban,Cajamarca,8.0,76.0,235.0
+060406,Choropampa,Cajamarca,8.0,72.0,268.0
+060419,Chalamarca,Cajamarca,8.0,81.0,268.0
+060809,Sallique,Cajamarca,8.0,74.0,386.0
+061104,Catilluc,Cajamarca,8.0,69.0,953.0
+080607,San Pedro,Cusco,8.0,82.0,109.0
+080916,Cielo Punco,Cusco,8.0,86.0,396.0
 081004,Colcha,Cusco,8.0,89.0,97.0
+090401,Castrovirreyna,Huancavelica,8.0,75.0,214.0
+090707,Huachocolpa,Huancavelica,8.0,86.0,99.0
+110208,San Juan de Yanac,Ica,8.0,72.0,2046.0
+110301,Nasca,Ica,8.0,89.0,1802.0
+120112,Colca,Junin,8.0,92.0,65.0
 120402,Acolla,Junin,8.0,92.0,121.0
 120907,San Juan de Jarpa,Junin,8.0,94.0,102.0
-080916,Cielo Punco,Cusco,8.0,86.0,396.0
-090401,Castrovirreyna,Huancavelica,8.0,75.0,214.0
-110301,Nasca,Ica,8.0,89.0,1802.0
-040124,Uchumayo,Arequipa,7.0,93.0,2994.0
+130403,Pueblo Nuevo,La Libertad,8.0,82.0,77.0
+130503,Carabamba,La Libertad,8.0,96.0,105.0
+130614,Usquil,La Libertad,8.0,91.0,132.0
+131003,Cachicadan,La Libertad,8.0,84.0,170.0
+150304,Huancapon,Lima,8.0,78.0,205.0
+151029,Tauripampa,Lima,8.0,78.0,760.0
+180204,Ichuña,Moquegua,8.0,70.0,2172.0
+190105,Ninacaca,Pasco,8.0,71.0,939.0
+200802,Bellavista de la Union,Piura,8.0,79.0,166.0
+020501,Chiquian,Ancash,7.0,89.0,499.0
+020610,Tinco,Ancash,7.0,81.0,500.0
+021013,Rapayan,Ancash,7.0,73.0,5784.0
 021102,Cochapeti,Ancash,7.0,78.0,1086.0
 021401,Ocros,Ancash,7.0,69.0,701.0
 021402,Acas,Ancash,7.0,71.0,997.0
-090305,Chincho,Huancavelica,7.0,87.0,98.0
 021710,Ticapampa,Ancash,7.0,80.0,515.0
-050609,Leoncio Prado,Ayacucho,7.0,92.0,543.0
-200806,Rinconada Llicuar,Piura,7.0,87.0,179.0
-021013,Rapayan,Ancash,7.0,73.0,5784.0
-230401,Tarata,Tacna,7.0,77.0,929.0
-020501,Chiquian,Ancash,7.0,89.0,499.0
-151021,Miraflores,Lima,7.0,84.0,170.0
-030707,Pataypampa,Apurimac,7.0,79.0,1970.0
-090111,Mariscal Caceres,Huancavelica,7.0,83.0,99.0
-210301,Macusani,Puno,7.0,81.0,1021.0
-151020,Madean,Lima,7.0,71.0,561.0
-080503,Kunturkanki,Cusco,7.0,89.0,234.0
-210803,Cupi,Puno,7.0,82.0,381.0
-090508,San Miguel de Mayocc,Huancavelica,7.0,84.0,162.0
-020610,Tinco,Ancash,7.0,81.0,500.0
-110209,San Pedro de Huacarpana,Ica,7.0,82.0,988.0
-060604,Cujillo,Cajamarca,7.0,88.0,244.0
-101005,Rondos,Huanuco,7.0,90.0,50.0
-180201,Omate,Moquegua,7.0,82.0,783.0
-050106,Ocros,Ayacucho,7.0,87.0,142.0
-080206,Rondocan,Cusco,7.0,90.0,133.0
-030505,Mara,Apurimac,7.0,76.0,5228.0
-051102,Accomarca,Ayacucho,7.0,97.0,61.0
-051004,Asquipata,Ayacucho,7.0,88.0,227.0
 030504,Haquira,Apurimac,7.0,88.0,4221.0
+030505,Mara,Apurimac,7.0,76.0,5228.0
+030707,Pataypampa,Apurimac,7.0,79.0,1970.0
+040124,Uchumayo,Arequipa,7.0,93.0,2994.0
+050106,Ocros,Ayacucho,7.0,87.0,142.0
+050609,Leoncio Prado,Ayacucho,7.0,92.0,543.0
+051004,Asquipata,Ayacucho,7.0,88.0,227.0
+051102,Accomarca,Ayacucho,7.0,97.0,61.0
+060604,Cujillo,Cajamarca,7.0,88.0,244.0
+080206,Rondocan,Cusco,7.0,90.0,133.0
+080503,Kunturkanki,Cusco,7.0,89.0,234.0
 080706,Llusco,Cusco,7.0,80.0,1408.0
-061306,Ninabamba,Cajamarca,6.0,84.0,298.0
-021002,Anra,Ancash,6.0,80.0,6152.0
-020203,Huacllan,Ancash,6.0,67.0,1090.0
-090204,Caja,Huancavelica,6.0,90.0,46.0
-230302,Ilabaya,Tacna,6.0,94.0,23584.0
-040204,Mariscal Caceres,Arequipa,6.0,102.0,692.0
-150732,Surco,Lima,6.0,95.0,290.0
-040511,Lluta,Arequipa,6.0,82.0,1111.0
-151006,Cacra,Lima,6.0,97.0,580.0
-061311,Yauyucan,Cajamarca,6.0,88.0,210.0
-150715,San Andres de Tupicocha,Lima,6.0,84.0,390.0
-110114,Yauca del Rosario,Ica,6.0,96.0,591.0
-150402,Arahuay,Lima,6.0,96.0,135.0
-130701,San Pedro de Lloc,La Libertad,6.0,94.0,64.0
-030305,Oropesa,Apurimac,6.0,73.0,1477.0
-050616,San Juan,Ayacucho,6.0,86.0,512.0
-060414,Pion,Cajamarca,6.0,90.0,287.0
-060311,Utco,Cajamarca,6.0,91.0,706.0
-020503,Antonio Raymondi,Ancash,6.0,89.0,925.0
-021510,Santa Rosa,Ancash,6.0,92.0,206.0
-130807,Ongon,La Libertad,6.0,67.0,2075.0
+090111,Mariscal Caceres,Huancavelica,7.0,83.0,99.0
+090305,Chincho,Huancavelica,7.0,87.0,98.0
+090508,San Miguel de Mayocc,Huancavelica,7.0,84.0,162.0
+101005,Rondos,Huanuco,7.0,90.0,50.0
+110209,San Pedro de Huacarpana,Ica,7.0,82.0,988.0
+151020,Madean,Lima,7.0,71.0,561.0
+151021,Miraflores,Lima,7.0,84.0,170.0
+180201,Omate,Moquegua,7.0,82.0,783.0
+200806,Rinconada Llicuar,Piura,7.0,87.0,179.0
+210301,Macusani,Puno,7.0,81.0,1021.0
+210803,Cupi,Puno,7.0,82.0,381.0
+230401,Tarata,Tacna,7.0,77.0,929.0
 020104,Huanchay,Ancash,6.0,76.0,759.0
-030409,Lucre,Apurimac,5.0,81.0,777.0
-151005,Azangaro,Lima,5.0,92.0,513.0
-030702,Curpahuasi,Apurimac,5.0,74.0,1240.0
-110404,Santa Cruz,Ica,5.0,93.0,334.0
-230405,Sitajara,Tacna,5.0,94.0,1482.0
-021012,Rahuapampa,Ancash,5.0,76.0,6169.0
-040603,Cayarani,Arequipa,5.0,87.0,1216.0
-030206,Huayana,Apurimac,5.0,86.0,649.0
+020203,Huacllan,Ancash,6.0,67.0,1090.0
+020503,Antonio Raymondi,Ancash,6.0,89.0,925.0
+021002,Anra,Ancash,6.0,80.0,6152.0
+021510,Santa Rosa,Ancash,6.0,92.0,206.0
+030305,Oropesa,Apurimac,6.0,73.0,1477.0
+040204,Mariscal Caceres,Arequipa,6.0,102.0,692.0
+040511,Lluta,Arequipa,6.0,82.0,1111.0
+050616,San Juan,Ayacucho,6.0,86.0,512.0
+060311,Utco,Cajamarca,6.0,91.0,706.0
+060414,Pion,Cajamarca,6.0,90.0,287.0
+061306,Ninabamba,Cajamarca,6.0,84.0,298.0
+061311,Yauyucan,Cajamarca,6.0,88.0,210.0
+090204,Caja,Huancavelica,6.0,90.0,46.0
+110114,Yauca del Rosario,Ica,6.0,96.0,591.0
+130701,San Pedro de Lloc,La Libertad,6.0,94.0,64.0
+130807,Ongon,La Libertad,6.0,67.0,2075.0
+150402,Arahuay,Lima,6.0,96.0,135.0
+150715,San Andres de Tupicocha,Lima,6.0,84.0,390.0
+150732,Surco,Lima,6.0,95.0,290.0
+151006,Cacra,Lima,6.0,97.0,580.0
+230302,Ilabaya,Tacna,6.0,94.0,23584.0
 020202,Coris,Ancash,5.0,78.0,1858.0
+021012,Rahuapampa,Ancash,5.0,76.0,6169.0
+030206,Huayana,Apurimac,5.0,86.0,649.0
+030409,Lucre,Apurimac,5.0,81.0,777.0
+030702,Curpahuasi,Apurimac,5.0,74.0,1240.0
+040603,Cayarani,Arequipa,5.0,87.0,1216.0
+110404,Santa Cruz,Ica,5.0,93.0,334.0
+151005,Azangaro,Lima,5.0,92.0,513.0
+230405,Sitajara,Tacna,5.0,94.0,1482.0
+030413,Soraya,Apurimac,4.0,82.0,1152.0
 040127,Yarabamba,Arequipa,4.0,90.0,24677.0
 080807,Suyckutambo,Cusco,4.0,91.0,1293.0
-030413,Soraya,Apurimac,4.0,82.0,1152.0

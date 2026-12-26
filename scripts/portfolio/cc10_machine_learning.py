@@ -174,7 +174,7 @@ forecast = pd.DataFrame({
     "probability_2027": (forecast.probability * 100).round(0),
     "budget_spent_nov_2026": (forecast.spent * 100).round(0),
     "canon_pc_2026": forecast.canon_pc.round(0),
-}).sort_values("probability_2027", ascending=False)
+}).rename_axis("code").sort_values(["probability_2027", "code"], ascending=[False, True])  # code breaks ties
 print(f"2027: {len(forecast)} districts, average chance {now.probability.mean():.0%}, "
       f"above 50% in {(now.probability > .5).mean():.0%}")
 print(forecast.head(5).to_string())
