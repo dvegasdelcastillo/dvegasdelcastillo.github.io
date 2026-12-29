@@ -63,22 +63,38 @@ England,All councils,2025-26,Q1,14.98,317
 England,All councils,2025-26,Q2,23.09,317
 England,All councils,2025-26,Q3,24.17,317
 England,All councils,2025-26,Q4,37.75,317
-England,Received EFS,2022-23,Q1,17.41,48
-England,Received EFS,2022-23,Q2,22.88,48
-England,Received EFS,2022-23,Q3,23.19,48
-England,Received EFS,2022-23,Q4,36.51,48
-England,Received EFS,2023-24,Q1,15.57,50
-England,Received EFS,2023-24,Q2,19.38,50
-England,Received EFS,2023-24,Q3,24.48,50
-England,Received EFS,2023-24,Q4,40.57,50
-England,Received EFS,2024-25,Q1,13.82,51
-England,Received EFS,2024-25,Q2,21.58,51
-England,Received EFS,2024-25,Q3,22.04,51
-England,Received EFS,2024-25,Q4,42.56,51
-England,Received EFS,2025-26,Q1,14.73,51
-England,Received EFS,2025-26,Q2,23.51,51
-England,Received EFS,2025-26,Q3,23.41,51
-England,Received EFS,2025-26,Q4,38.36,51
+England,EFS that year or earlier,2022-23,Q1,16.88,10
+England,EFS that year or earlier,2022-23,Q2,19.5,10
+England,EFS that year or earlier,2022-23,Q3,19.6,10
+England,EFS that year or earlier,2022-23,Q4,44.02,10
+England,EFS that year or earlier,2023-24,Q1,13.01,13
+England,EFS that year or earlier,2023-24,Q2,19.87,13
+England,EFS that year or earlier,2023-24,Q3,21.91,13
+England,EFS that year or earlier,2023-24,Q4,45.21,13
+England,EFS that year or earlier,2024-25,Q1,14.23,24
+England,EFS that year or earlier,2024-25,Q2,22.5,24
+England,EFS that year or earlier,2024-25,Q3,19.33,24
+England,EFS that year or earlier,2024-25,Q4,43.94,24
+England,EFS that year or earlier,2025-26,Q1,14.49,37
+England,EFS that year or earlier,2025-26,Q2,22.98,37
+England,EFS that year or earlier,2025-26,Q3,23.15,37
+England,EFS that year or earlier,2025-26,Q4,39.37,37
+England,EFS only in later years,2022-23,Q1,17.51,38
+England,EFS only in later years,2022-23,Q2,23.52,38
+England,EFS only in later years,2022-23,Q3,23.86,38
+England,EFS only in later years,2022-23,Q4,35.11,38
+England,EFS only in later years,2023-24,Q1,16.25,37
+England,EFS only in later years,2023-24,Q2,19.25,37
+England,EFS only in later years,2023-24,Q3,25.16,37
+England,EFS only in later years,2023-24,Q4,39.34,37
+England,EFS only in later years,2024-25,Q1,13.48,27
+England,EFS only in later years,2024-25,Q2,20.84,27
+England,EFS only in later years,2024-25,Q3,24.25,27
+England,EFS only in later years,2024-25,Q4,41.43,27
+England,EFS only in later years,2025-26,Q1,15.33,14
+England,EFS only in later years,2025-26,Q2,24.84,14
+England,EFS only in later years,2025-26,Q3,24.06,14
+England,EFS only in later years,2025-26,Q4,35.76,14
 England,Never received EFS,2022-23,Q1,15.62,283
 England,Never received EFS,2022-23,Q2,22.8,283
 England,Never received EFS,2022-23,Q3,24.04,283

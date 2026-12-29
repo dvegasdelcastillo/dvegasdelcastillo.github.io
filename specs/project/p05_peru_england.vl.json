@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Bar chart of local government investment by fiscal quarter in Peru and England, average of four years. The last quarter holds about 39 percent of the year in Peru and 38 percent in England.",
+  "description": "Bar chart of local government investment by fiscal quarter in Peru and England, average of four years. The last quarter holds about 39 percent of the year in Peru and 38 percent in England. Menus change the group of municipalities and of councils. Councils are grouped by whether they had received Exceptional Financial Support (EFS) by the year observed.",
   "title": {
     "text": "Local investment by fiscal quarter",
     "subtitle": [
@@ -53,7 +53,8 @@
         "name": "England",
         "options": [
           "All councils",
-          "Received EFS",
+          "EFS that year or earlier",
+          "EFS only in later years",
           "Never received EFS"
         ]
       }
@@ -177,7 +178,7 @@
           },
           {
             "field": "n",
-            "title": "Local governments",
+            "title": "Local governments (yearly average)",
             "format": ".0f"
           }
         ]

@@ -46,8 +46,10 @@ for lab,sel in (('All municipalities',x.ano>0),('Almost no canon',x.group=='Unde
     base=o[o.ano.between(2022,2025)] if lab=='All municipalities' else x[sel&x.ano.between(2022,2025)]
     for y,t in base.groupby('ano'):
         for k in (1,2,3,4): r.append(('Peru',lab,str(y),f'Q{k}',share(t,Q(k)),t.ub.nunique()))
-e=pd.read_csv('../../data/raw/t1/eng_cap_trim.csv'); ev=pd.read_pickle('ev.pkl'); z=e.pivot_table(index=['fy','id'],columns='q',values='cap_q').dropna().reset_index(); z['efs']=z.id.isin(ev.index)
-for lab,sel in (('All councils',z.efs|~z.efs),('Received EFS',z.efs),('Never received EFS',~z.efs)):
+e=pd.read_csv('../../data/raw/t1/eng_cap_trim.csv'); ev=pd.read_pickle('ev.pkl'); z=e.pivot_table(index=['fy','id'],columns='q',values='cap_q').dropna().reset_index()
+# EFS status in the year observed: ev holds the financial year (ending year) of the first EFS, so support that came later does not count as already received
+z['first']=z.id.map(ev).fillna(9999); z['end']=z.fy.str[:4].astype(int)+1
+for lab,sel in (('All councils',z.end>0),('EFS that year or earlier',z['first']<=z.end),('EFS only in later years',(z['first']>z.end)&(z['first']<9999)),('Never received EFS',z['first']==9999)):
     for y,t in z[sel].groupby('fy'):
         for k in (1,2,3,4): r.append(('England',lab,y,f'Q{k}',t[k].sum()/t[[1,2,3,4]].sum().sum()*100,len(t)))
 f5=pd.DataFrame(r,columns=['country','group','fiscal_year','quarter','share','governments']); f5['share']=f5.share.round(2); save('peru_england_investment_by_quarter_2022-2025.csv',f5)

@@ -16,6 +16,7 @@
   "data": {
     "url": "https://api.economicsobservatory.com/egy/infl?vega"
   },
+  "transform": [{ "calculate": "utcFormat(datum.date, '%B %Y')", "as": "month" }],
   "layer": [
     {
       "mark": {
@@ -58,10 +59,9 @@
         },
         "tooltip": [
           {
-            "field": "date",
-            "type": "temporal",
-            "title": "Date",
-            "format": "%B %Y"
+            "field": "month",
+            "type": "nominal",
+            "title": "Date"
           },
           {
             "field": "value",

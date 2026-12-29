@@ -1,7 +1,7 @@
 # AI-assisted: Claude (Anthropic), 2026-12-22. Codigo de analisis; datos: MEF, INEI, MHCLG (panel armado con los scripts previos del proyecto)
 from base import *
 W=load(); A=pd.read_pickle('anual.pkl')
-mxc=A.groupby('ub')[['cap','c']].max(); good=mxc[(mxc.cap<=mxc.cap.quantile(.99))&(mxc.c<=mxc.c.quantile(.99))].index
+mxc=A[A.ano<=2025].groupby('ub')[['cap','c']].max(); good=mxc[(mxc.cap<=mxc.cap.quantile(.99))&(mxc.c<=mxc.c.quantile(.99))].index
 print('municipios',len(mxc),'incluidos',len(good))
 B=A.set_index(['ub','ano']).c
 W['ca']=[B.get(k,np.nan) for k in zip(W.ub,W.ano)]

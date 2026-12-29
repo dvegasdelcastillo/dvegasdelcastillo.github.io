@@ -18,6 +18,7 @@
     "url": "https://api.economicsobservatory.com/idn/infl?vega",
     "format": { "type": "json" }
   },
+  "transform": [{ "calculate": "utcFormat(datum.date, '%b %Y')", "as": "month" }],
   "layer": [
     {
       "mark": { 
@@ -56,10 +57,9 @@
           },
         "tooltip": [
           { 
-            "field": "date", 
-            "type": "temporal", 
-            "title": "Date", 
-            "format": "%b %Y" 
+            "field": "month", 
+            "type": "nominal", 
+            "title": "Date" 
           },
           { 
             "field": "value", 

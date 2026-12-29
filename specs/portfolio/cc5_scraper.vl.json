@@ -11,7 +11,7 @@
   "autosize": { "type": "fit", "contains": "padding" },
   "data": {
     "url": "https://raw.githubusercontent.com/dvegasdelcastillo/dvegasdelcastillo.github.io/main/data/portfolio/cc5/gmml_weekly_prices.csv",
-    "format": { "type": "csv", "parse": { "date": "date", "price": "number", "price_kg": "number", "kg_per_unit": "number", "volume_t": "number" } }
+    "format": { "type": "csv", "parse": { "date": "date:'%Y-%m-%d'", "price": "number", "price_kg": "number", "kg_per_unit": "number", "volume_t": "number" } }
   },
   "params": [
     {

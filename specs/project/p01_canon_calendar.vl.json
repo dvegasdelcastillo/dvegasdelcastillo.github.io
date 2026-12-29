@@ -172,6 +172,7 @@
           "scale": {
             "domain": [
               0,
+              50,
               100
             ],
             "range": [
@@ -211,10 +212,10 @@
         },
         "color": {
           "condition": {
-            "test": "datum.share_year > 32",
+            "test": "datum.share_year > 37",
             "value": "#ffffff"
           },
-          "value": "#15172b"
+          "value": "#000000"
         }
       }
     }

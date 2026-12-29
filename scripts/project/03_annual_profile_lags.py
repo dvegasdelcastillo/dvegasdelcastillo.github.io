@@ -20,7 +20,7 @@ A=A.sort_values(['ub','ano'])
 
 B=A.set_index(['ub','ano']).c
 for k in(1,2,3,-1): A['c_'+('l' if k>0 else 'f')+str(abs(k))]=[B.get((u,y-k),np.nan) for u,y in zip(A.ub,A.ano)]
-A['dy']=A.dep+A.ano.astype(str); mxc=A.groupby('ub')[['cap','c']].max(); good=mxc[(mxc.cap<=mxc.cap.quantile(.99))&(mxc.c<=mxc.c.quantile(.99))].index
+A['dy']=A.dep+A.ano.astype(str); mxc=A[A.ano<=2025].groupby('ub')[['cap','c']].max(); good=mxc[(mxc.cap<=mxc.cap.quantile(.99))&(mxc.c<=mxc.c.quantile(.99))].index
 def go(F,y,xs,fe,lab,w=None,cl='dep'):
     m=pf.feols(f"{y} ~ {'+'.join(xs)} | {fe}",data=F,vcov={'CRV1':cl},weights=w); L=[x for x in xs if not x.startswith('c_f')]; b,s=lin(m,L)
     print(f"{lab:52s} N={len(F)} "+' '.join(f"{x}={lin(m,[x])[0]:.3f}({lin(m,[x])[1]:.3f})" for x in xs)+f" | acumulado={b:.3f} ({s:.3f})",flush=True)

@@ -12,7 +12,8 @@ def build():
     o=o.reset_index(); B=o.set_index(K).c
     for k,n in((1,'cl1'),(2,'cl2'),(-1,'cf1')): o[n]=[B.get((u,y-k),np.nan) for u,y in zip(o.ub,o.ano)]
     o['dy']=o.dep+o.ano.astype(str); o['post']=(o.ano>=2019)*1.; o['up']=o.ub+o.post.astype(str)
-    mx=o.groupby('ub')[['cap_an','c']].max(); o['ok']=o.ub.map((mx.cap_an<=mx.cap_an.quantile(.99))&(mx.c<=mx.c.quantile(.99)))
+    # top 1% of investment or canon per inhabitant, measured on complete years only (2026 is still open)
+    mx=o[o.ano<=2025].groupby('ub')[['cap_an','c']].max(); o['ok']=o.ub.isin(mx.index[(mx.cap_an<=mx.cap_an.quantile(.99))&(mx.c<=mx.c.quantile(.99))])
     return o
 def reg(D,y,xs,fe='ub+ano',cl='dep',w=None): return pf.feols(f"{y} ~ {'+'.join(xs)} | {fe}",data=D,vcov={'CRV1':cl},weights=w)
 f=lambda t:f"{t[0]:.3f} ({t[1]:.3f})"

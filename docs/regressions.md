@@ -8,18 +8,18 @@ Model: `investment(i,t) = b0·canon(i,t) + b1·canon(i,t-1) + b2·canon(i,t-2) +
 
 - Unit: municipality and year. All amounts in soles per inhabitant.
 - Royalties and other transfers enter with the same two lags (not shown). Other transfers: oil, gas, hydropower and customs revenue shared by formula.
-- Municipalities in the top 1% of investment or canon per inhabitant are left out.
+- Municipalities in the top 1% of yearly investment or canon per inhabitant in any year from 2012 to 2025 are left out.
 - Standard errors in brackets, clustered by department (25). Stars use a t distribution with 24 degrees of freedom: * 10%, ** 5%, *** 1%.
 
 ### 1.1 Investment made in the year the canon arrives, 2014–2025
 
 | | (1) All investment | (2) All investment | (3) All investment | (4) Paid with canon and royalties | (5) Paid with canon and royalties | (6) Paid with canon and royalties |
 |---|---|---|---|---|---|---|
-| Canon, same year | 0.855***<br>(0.077) | 0.751***<br>(0.113) | 0.693***<br>(0.096) | 0.892***<br>(0.060) | 0.699***<br>(0.063) | 0.687***<br>(0.061) |
-| Canon, one year before | 0.026<br>(0.092) | -0.153<br>(0.137) | -0.023<br>(0.098) | 0.098<br>(0.062) | 0.049<br>(0.064) | 0.070<br>(0.074) |
-| Canon, two years before | 0.233<br>(0.144) | 0.197<br>(0.123) | 0.160<br>(0.115) | 0.179*<br>(0.089) | 0.184**<br>(0.079) | 0.214**<br>(0.086) |
-| Mining royalties, same year |  | -0.028<br>(0.248) | 0.170<br>(0.201) |  | 0.364***<br>(0.078) | 0.389***<br>(0.107) |
-| Other transfers, same year |  | 0.629***<br>(0.083) | 0.660***<br>(0.083) |  | 0.593***<br>(0.061) | 0.618***<br>(0.066) |
+| Canon, same year | 0.816***<br>(0.082) | 0.714***<br>(0.106) | 0.651***<br>(0.089) | 0.827***<br>(0.050) | 0.649***<br>(0.042) | 0.632***<br>(0.028) |
+| Canon, one year before | 0.039<br>(0.065) | -0.106<br>(0.107) | -0.009<br>(0.058) | 0.138***<br>(0.038) | 0.086**<br>(0.035) | 0.108***<br>(0.033) |
+| Canon, two years before | 0.246**<br>(0.098) | 0.201**<br>(0.082) | 0.165**<br>(0.077) | 0.175***<br>(0.047) | 0.159***<br>(0.045) | 0.179***<br>(0.049) |
+| Mining royalties, same year |  | -0.021<br>(0.237) | 0.183<br>(0.138) |  | 0.311***<br>(0.057) | 0.325***<br>(0.058) |
+| Other transfers, same year |  | 0.576***<br>(0.102) | 0.580***<br>(0.115) |  | 0.544***<br>(0.079) | 0.547***<br>(0.091) |
 | Municipality effects | Yes | Yes | Yes | Yes | Yes | Yes |
 | Year effects | Year | Year | Department × year | Year | Year | Department × year |
 | Observations | 22,029 | 22,029 | 22,029 | 22,029 | 22,029 | 22,029 |
@@ -31,28 +31,28 @@ Soles invested per sol of canon in each part of the year: value in 2014–2018 a
 
 | Investment | Part of the year | 2014–2018 | Change since 2019 | Bootstrap p |
 |---|---|---|---|---|
-| All investment | January to June | -0.053<br>(0.058) | 0.336***<br>(0.073) | 0.009 |
-| All investment | July to November | 0.229***<br>(0.074) | 0.131<br>(0.087) | not computed |
-| All investment | December | 0.254***<br>(0.052) | -0.039<br>(0.061) | 0.639 |
-| All investment | Whole year | 0.430***<br>(0.149) | 0.428**<br>(0.171) | 0.129 |
-| Paid with canon and royalties | January to June | 0.028<br>(0.039) | 0.163***<br>(0.039) | 0.003 |
-| Paid with canon and royalties | July to November | 0.276***<br>(0.042) | 0.048<br>(0.037) | not computed |
-| Paid with canon and royalties | December | 0.307***<br>(0.028) | -0.110**<br>(0.042) | 0.043 |
-| Paid with canon and royalties | Whole year | 0.611***<br>(0.075) | 0.101<br>(0.068) | 0.267 |
+| All investment | January to June | -0.097*<br>(0.049) | 0.346***<br>(0.060) | 0.002 |
+| All investment | July to November | 0.223***<br>(0.061) | 0.122<br>(0.076) | not computed |
+| All investment | December | 0.200***<br>(0.046) | 0.018<br>(0.042) | 0.714 |
+| All investment | Whole year | 0.325**<br>(0.119) | 0.486***<br>(0.126) | 0.027 |
+| Paid with canon and royalties | January to June | 0.007<br>(0.037) | 0.136***<br>(0.029) | 0.005 |
+| Paid with canon and royalties | July to November | 0.269***<br>(0.040) | 0.032<br>(0.038) | not computed |
+| Paid with canon and royalties | December | 0.283***<br>(0.031) | -0.065*<br>(0.033) | 0.181 |
+| Paid with canon and royalties | Whole year | 0.559***<br>(0.081) | 0.103<br>(0.072) | 0.250 |
 
 ### 1.3 Robustness of the same-year effect
 
 | Model | All investment | Paid with canon and royalties |
 |---|---|---|
-| Main model, column (2) and (5) | 0.751***<br>(0.113) | 0.699***<br>(0.063) |
-| Province × year effects | 0.504***<br>(0.104) | 0.503***<br>(0.086) |
-| Weighted by population | 0.701***<br>(0.106) | 0.648***<br>(0.090) |
+| Main model, column (2) and (5) | 0.714***<br>(0.106) | 0.649***<br>(0.042) |
+| Province × year effects | 0.515***<br>(0.078) | 0.517***<br>(0.060) |
+| Weighted by population | 0.653***<br>(0.089) | 0.589***<br>(0.072) |
 | Including the top 1% | 0.887***<br>(0.189) | 0.879***<br>(0.190) |
-| Without 2020 | 0.771***<br>(0.121) | 0.760***<br>(0.082) |
-| District municipalities only | 0.753***<br>(0.108) | 0.702***<br>(0.059) |
-| Placebo: canon of the following year | 0.141<br>(0.111) | -0.091**<br>(0.035) |
+| Without 2020 | 0.726***<br>(0.118) | 0.695***<br>(0.060) |
+| District municipalities only | 0.712***<br>(0.102) | 0.647***<br>(0.037) |
+| Placebo: canon of the following year | 0.101<br>(0.096) | -0.064*<br>(0.033) |
 
-The placebo should be zero. It is not significant for all investment; for investment paid with canon and royalties it is small, negative and significant, without a clear explanation.
+The placebo should be zero. It is not significant for all investment; for investment paid with canon and royalties it is small, negative and significant only at the 10% level, without a clear explanation.
 
 ## 2. First-time Exceptional Financial Support, England (behind figure 6)
 
